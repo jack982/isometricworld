@@ -35,12 +35,18 @@ const ASPHALT: Record<string, string> = { highway: "#6c7077", street: "#7b7e85",
 const PATHS: Record<string, string> = { path: "#ebe5d6", cycle: "#c98e6c", plaza: "#e6e0d4" };
 const SIDEWALK = "#e4ded2", KERB = "#c9c4b9";
 const SHADOW_DIR: P2 = [0.84, 0.54]; // away from the renderer's sun (-0.55, -0.35, 0.76)
+let previewStone:CanvasPattern|undefined;
+function stonePattern(ctx:CanvasRenderingContext2D){
+  if(!previewStone){const cv=document.createElement("canvas");cv.width=64;cv.height=32;const c=cv.getContext("2d")!;c.fillStyle="#e4d9c5";c.fillRect(0,0,64,32);c.strokeStyle="rgba(112,100,79,.13)";c.lineWidth=1.2;c.beginPath();c.moveTo(0,32);c.lineTo(0,0);c.lineTo(64,0);c.stroke();previewStone=ctx.createPattern(cv,"repeat")!;previewStone.setTransform(new DOMMatrix().scale(.025));}return previewStone;
+}
 
 export function drawGround(
   ctx: CanvasRenderingContext2D, features: Feature[], [x0, y0, x1, y1]: number[], mpt: number,
-  objects: Objects, ground: (x: number, y: number) => number, shadowDir: P2 = SHADOW_DIR,
+  objects: Objects, ground: (x: number, y: number) => number, shadowDir: P2 = SHADOW_DIR, bolognaPreview=false,
 ) {
   const SHADOW_DIR = shadowDir;
+  const fills=bolognaPreview?{...FILL,paving:"#e4d9c5",park:"#9db67f",wood:"#859f70",flowerbed:"#91a678"}:FILL;
+  const roadColors=bolognaPreview?{...ASPHALT,street:"#7d7b77",lane:"#8d8a84",highway:"#6d6d6a"}:ASPHALT;
   const W = ctx.canvas.width, H = ctx.canvas.height;
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.fillStyle = BASE;
@@ -54,7 +60,7 @@ export function drawGround(
     for (const r of rings) { r.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.closePath(); }
   };
   const line = (l: P2[]) => { ctx.beginPath(); l.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); };
-  const stroke = (l: P2[], w: number, c: string, dash?: number[]) => {
+  const stroke = (l: P2[], w: number, c: string|CanvasPattern, dash?: number[]) => {
     line(l); ctx.lineWidth = w; ctx.strokeStyle = c; ctx.setLineDash(dash ?? []); ctx.stroke();
   };
   const of = (k: string) => features.filter((f) => f.k === k);
@@ -71,7 +77,11 @@ export function drawGround(
   }
   for (const f of areas) {
     const k = f.k;
-    path(f.r!); ctx.fillStyle = (k === "farm" || k === "meadow") && f.v !== undefined ? FIELD[f.v] ?? FILL[k] : FILL[k]; ctx.fill("evenodd");
+    path(f.r!); ctx.fillStyle = (k === "farm" || k === "meadow") && f.v !== undefined ? FIELD[f.v] ?? fills[k] : fills[k]; ctx.fill("evenodd");
+    if(bolognaPreview&&k==="paving"){
+      ctx.save();ctx.clip("evenodd");const [a,b,c,d]=bounds(f.r!);ctx.lineWidth=.04;ctx.strokeStyle="rgba(112,100,79,.13)";ctx.setLineDash([]);ctx.beginPath();
+      for(let x=Math.floor(a/1.6)*1.6;x<c;x+=1.6){ctx.moveTo(x,b);ctx.lineTo(x,d);}for(let y=Math.floor(b/.8)*.8;y<d;y+=.8){ctx.moveTo(a,y);ctx.lineTo(c,y);}ctx.stroke();ctx.restore();
+    }
     if (k === "farm" && f.v !== undefined) { // tramlines / furrows: faint parallel lines, own angle per field
       ctx.save(); ctx.clip("evenodd");
       const [bx0, by0, bx1, by1] = bounds(f.r!), cx = (bx0 + bx1) / 2, cy = (by0 + by1) / 2, R = Math.hypot(bx1 - bx0, by1 - by0) / 2;
@@ -170,7 +180,7 @@ export function drawGround(
   void ground;
 
   // 4. paths and plazas, then pavements under streets
-  for (const f of [...of("path"), ...of("plaza"), ...of("cycle")]) stroke(f.l!, f.w!, PATHS[f.k]);
+  for (const f of [...of("path"), ...of("plaza"), ...of("cycle")]) stroke(f.l!, f.w!, bolognaPreview&&f.k==="plaza"?stonePattern(ctx):PATHS[f.k]);
   for (const f of of("pier")) stroke(f.l!, f.w!, "#d8d2c4");
   // Roads have butt ends: a round cap on a bridge end or a wide road's end bulges over whatever it
   // meets. Joins between ways are filled by junction disks instead, drawn in the junction's layer.
@@ -181,7 +191,7 @@ export function drawGround(
   const disks = (js: number[][], grow: number, c?: string) => {
     for (const [x, y, r, , k] of js) {
       ctx.beginPath(); ctx.arc(x, y, r - 3 + grow, 0, Math.PI * 2);
-      ctx.fillStyle = c ?? ASPHALT[CLASS[k] ?? "street"]; ctx.fill();
+      ctx.fillStyle = c ?? roadColors[CLASS[k] ?? "street"]; ctx.fill();
     }
   };
   for (const layer of layers) {
@@ -199,7 +209,7 @@ export function drawGround(
     disks(streetJs, 3, KERB);
     for (const f of streets) stroke(f.l!, f.w! + 5.4, SIDEWALK);
     disks(streetJs, 2.7, SIDEWALK);
-    for (const f of rs) stroke(f.l!, f.w!, ASPHALT[f.k]);
+    for (const f of rs) stroke(f.l!, f.w!, roadColors[f.k]);
     disks(js, 0);
     // 5. markings, kept out of junctions (lines of crossing roads would scribble over each other)
     ctx.save();

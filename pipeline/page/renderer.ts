@@ -11,12 +11,15 @@ import { deckHeight } from "../src/bridges.ts";
 import type { BuildingMetadata, PorticoPlan } from "../src/bologna-metadata.ts";
 import { appendArchitecturalBuilding, appendPortico, architectureBuffers, architectureMesh } from "./architecture.ts";
 import { neutralBuildingMaterial } from "./neutral.ts";
+import { identitySeed, profileEnabled, seedAttributes } from "../src/bologna-materials.ts";
+import { bolognaBuildingMaterial } from "./bologna-materials.ts";
 
 const params = new URLSearchParams(location.search);
 const REGION = params.get("region") ?? "israel-center";
 useRegion(REGION); // before any projection below
 /** LGL regions (Baden-Württemberg) get the finished procedural look (no paint step): LoD2 roofs, hillshade, outlines. */
 const STYLED = REGIONS[REGION].sources === "lgl";
+const BOLOGNA_MATERIALS = profileEnabled(REGION, params.get("materials"));
 /** Ellipsoid height the height pass counts from (heights.ts). */
 const HEIGHT_BASE = REGIONS[REGION].heightBase ?? 0;
 const SS = Number(params.get("ss") ?? 2); // supersampling
@@ -144,7 +147,7 @@ function buildGround(tx: number, ty: number, data?: TileObjects) {
   // LoD2 footprints cast the same contact shadows as extruded buildings
   const shadows = { b: [...(data?.b ?? []), ...(data?.m ?? []).filter((m) => !m[9] || m[9] < 2).map((m) => [m[4], m[5], m[0], null] as [P2[], number, number, null])], t: data?.t ?? [] };
   const ctx = cv.getContext("2d")!;
-  drawGround(ctx, bridges.length ? visible.filter((f) => !bridges.includes(f)) : visible, [x0, y0, x1, y1], GROUND_MPT, shadows, ground, STYLED ? SHADOW : undefined);
+  drawGround(ctx, bridges.length ? visible.filter((f) => !bridges.includes(f)) : visible, [x0, y0, x1, y1], GROUND_MPT, shadows, ground, STYLED ? SHADOW : undefined, BOLOGNA_MATERIALS);
   buildDecks(ctx, bridges, [x0, y0, x1, y1], w, h);
   if (STYLED) deckShadows(ctx, data);
   groundTexture.needsUpdate = true;
@@ -513,16 +516,17 @@ const treeMaterial = new THREE.ShaderMaterial({
       gl_Position = projectionMatrix * viewMatrix * modelMatrix * instanceMatrix * vec4(position, 1.0);
     }`,
   fragmentShader: /* glsl */ `
-    uniform vec3 sun; uniform bool styled;
+    uniform vec3 sun; uniform bool styled; uniform bool bologna;
     varying vec3 vNormal; varying float vShade; varying vec3 vColor;
     void main() {
       vec3 n = normalize(vNormal);
       float light = 0.55 + 0.45 * max(dot(n, sun), 0.0);
       vec3 c = vColor * (0.9 + 0.2 * vShade);
       if (styled) { light = 0.50 + 0.62 * max(dot(n, sun), 0.0) + 0.08 * n.z; c *= 1.0 + 0.12 * (vShade - 0.5); }
+      if (bologna) { light = .64 + .36 * max(dot(n, sun), 0.0); c = mix(vec3(.23,.37,.16),vec3(.38,.51,.25),vShade) * (.98+.02*n.z); }
       gl_FragColor = vec4(c * light, 1.0);
     }`,
-  uniforms: { sun: { value: SUN }, styled: { value: STYLED } },
+  uniforms: { sun: { value: SUN }, styled: { value: STYLED }, bologna: { value: BOLOGNA_MATERIALS } },
 });
 
 /** Lumpy crown: an icosphere pushed in and out per vertex, so crowns read as foliage, not balls. */
@@ -799,11 +803,14 @@ function addMeshes(data: TileObjects, pos: number[], nor: number[], col: number[
   }
 }
 
+const bolognaGenericMaterial = BOLOGNA_MATERIALS ? bolognaBuildingMaterial(SUN) : null;
+const bolognaArchitectureMaterial = BOLOGNA_MATERIALS ? bolognaBuildingMaterial(SUN,true) : null;
 function buildObjects(data: TileObjects) {
   objects.children.forEach((o: any) => o.geometry?.dispose());
   objects.clear();
   const pos: number[] = [], nor: number[] = [], col: number[] = [], fac: number[] = [], tow: number[] = [];
   const architectural = architectureBuffers();
+  const genericSeeds:number[]=[],architecturalSeeds:number[]=[];
   /** axis-aligned box on a roof (rooftop clutter), no facade pattern */
   const box = (x: number, y: number, z: number, sx: number, sy: number, sz: number, c: number[]) => {
     const X = [x - sx / 2, x + sx / 2], Y = [y - sy / 2, y + sy / 2], Z = [z, z + sz];
@@ -820,7 +827,11 @@ function buildObjects(data: TileObjects) {
   };
   const rnd = (seed: number) => () => ((seed = Math.imul(seed ^ (seed >>> 15), 0x2c1b3c6d) + 0x9e3779b9 | 0) >>> 0) / 2 ** 32;
   data.b.forEach(([ring, h, style, , holes = [], metadata]) => {
-    if (metadata && appendArchitecturalBuilding(architectural, ring, holes, h, metadata, ground)) return;
+    const archStart=architectural.position.length/3,genStart=pos.length/3;
+    if (metadata && appendArchitecturalBuilding(architectural, ring, holes, h, metadata, ground)) {
+      if(BOLOGNA_MATERIALS)seedAttributes(archStart,architectural.position.length/3,identitySeed(metadata,ring,holes,h),architecturalSeeds);
+      return;
+    }
     // sit on the highest ground under the footprint; walls reach 1 m below the lowest so slopes never show a gap
     const gs = [...ring, ...holes.flat()].map(([x, y]) => ground(x, y));
     const top = Math.max(...gs) + h, g = Math.min(...gs) - 1;
@@ -866,6 +877,7 @@ function buildObjects(data: TileObjects) {
         }
       }
     }
+    if(BOLOGNA_MATERIALS)seedAttributes(genStart,pos.length/3,identitySeed(metadata,ring,holes,h),genericSeeds);
   });
   if (STYLED) addMeshes(data, pos, nor, col, fac, tow);
   if (pos.length) {
@@ -875,11 +887,12 @@ function buildObjects(data: TileObjects) {
     geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
     geo.setAttribute("facade", new THREE.Float32BufferAttribute(fac, 2));
     geo.setAttribute("kind", new THREE.Float32BufferAttribute(tow, 1));
-    objects.add(new THREE.Mesh(geo, buildingMaterial));
+    if(BOLOGNA_MATERIALS)geo.setAttribute("bolognaSeed",new THREE.Float32BufferAttribute(genericSeeds,1));
+    objects.add(new THREE.Mesh(geo, bolognaGenericMaterial ?? buildingMaterial));
   }
-  for (const portico of data.p ?? []) appendPortico(architectural, portico, ground);
+  for (const portico of data.p ?? []) {const start=architectural.position.length/3;appendPortico(architectural, portico, ground);if(BOLOGNA_MATERIALS)seedAttributes(start,architectural.position.length/3,identitySeed(undefined,portico.poly[0],[],portico.relativeEaveM),architecturalSeeds);}
   const architecturalMesh = architectureMesh(architectural, SUN);
-  if (architecturalMesh) objects.add(architecturalMesh);
+  if (architecturalMesh) {if(BOLOGNA_MATERIALS){architecturalMesh.geometry.setAttribute("bolognaSeed",new THREE.Float32BufferAttribute(architecturalSeeds,1));architecturalMesh.material.dispose();architecturalMesh.material=bolognaArchitectureMaterial!;}objects.add(architecturalMesh);}
   if (data.t.length) {
     const crowns = new THREE.InstancedMesh(STYLED ? CROWN : new THREE.IcosahedronGeometry(1, 2), treeMaterial, data.t.length);
     const trunks = new THREE.InstancedMesh(new THREE.CylinderGeometry(1, 1, 1, 6).rotateX(Math.PI / 2).translate(0, 0, 0.5), treeMaterial, data.t.length);
@@ -1036,5 +1049,11 @@ declare global {
   }
 }
 window.renderTile = renderTile;
+/** Read-only diagnostics for isolated material regression checks; never changes rendering. */
+(window as unknown as {materialsDiagnostics:()=>unknown}).materialsDiagnostics=()=>{
+  const digest=(array:ArrayLike<number>)=>{let h=2166136261;const buffer=new Float32Array(Array.from(array));const b=new Uint8Array(buffer.buffer);for(const v of b){h^=v;h=Math.imul(h,16777619);}return(h>>>0).toString(16);};
+  const geometry:unknown[]=[],materials=new Set<THREE.Material>();scene.traverse(o=>{if(o instanceof THREE.Mesh){const g=o.geometry;geometry.push({positions:digest(g.attributes.position.array),vertices:g.attributes.position.count,index:g.index?digest(g.index.array):null,instances:o instanceof THREE.InstancedMesh?{count:o.count,matrix:digest(o.instanceMatrix.array)}:null});for(const m of Array.isArray(o.material)?o.material:[o.material])materials.add(m);}});
+  return{profile:BOLOGNA_MATERIALS,geometry,materialInstances:materials.size,textures:renderer.info.memory.textures,geometries:renderer.info.memory.geometries,shaderPrograms:renderer.info.programs?.length,renderer:renderer.getContext().getParameter(renderer.getContext().RENDERER)};
+};
 window.ready = true;
 

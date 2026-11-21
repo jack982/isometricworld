@@ -1,0 +1,4272 @@
+{
+  "schema": "BO-006P1/v1",
+  "status": "READY_FOR_HUMAN_REVIEW",
+  "HUMAN_VISUAL_ACCEPTANCE": "PENDING",
+  "gates": {
+    "reproducibility": "PASS",
+    "geometry": "PASS",
+    "manifestTiles": "PASS",
+    "seams": "PASS",
+    "localViewer": "PASS",
+    "regressions": "PASS",
+    "humanVisual": "PENDING"
+  },
+  "baseline": {
+    "source": "data/bo-003f-landmarks/derived/piazza-maggiore",
+    "manifest": {
+      "area": "piazza-maggiore",
+      "title": "Bologna · Piazza Maggiore",
+      "bbox": [
+        44.4893,
+        11.337,
+        44.4983,
+        11.349
+      ],
+      "camera": {
+        "region": "bologna",
+        "origin": {
+          "lat": 44.4938,
+          "lon": 11.343,
+          "h": 0
+        },
+        "headingDeg": 315,
+        "pitchDeg": 45,
+        "mpp": 0.25,
+        "tile": 1024
+      },
+      "tiles": [
+        {
+          "x": -1,
+          "y": -2
+        },
+        {
+          "x": 0,
+          "y": -2
+        },
+        {
+          "x": -2,
+          "y": -1
+        },
+        {
+          "x": -1,
+          "y": -1
+        },
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": 1,
+          "y": -1
+        },
+        {
+          "x": -2,
+          "y": 0
+        },
+        {
+          "x": -1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        }
+      ],
+      "attributions": [
+        "© OpenStreetMap contributors (ODbL)",
+        "Copernicus DEM GLO-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA",
+        "Comune di Bologna – SIT · CTC Edifici volumetrici · CC BY 4.0 (projected, filtered and extruded)",
+        "https://opendata.comune.bologna.it/explore/dataset/c_a944ctc_edifici_pl/ · https://creativecommons.org/licenses/by/4.0/",
+        "Comune di Bologna – Settore Ambiente e Verde · Alberi in manutenzione · CC BY 4.0 (projected, filtered; class-based estimates)",
+        "https://opendata.comune.bologna.it/explore/dataset/alberi-manutenzioni/ · https://creativecommons.org/licenses/by/4.0/",
+        "BO-003 procedural pilot: estimated roofs and portico clearance; no measured ridge/column claim",
+        "BO-003F appearance references: Zairon (roof, 2022), Congolandia.g (facade, 2019), Raffacossa (clock, 2017) · CC BY-SA 4.0 · appearance only; estimated geometry, no photo pixels",
+        "https://commons.wikimedia.org/wiki/File:Bologna_Torre_degli_Asinelli_Vista_su_Basilica_di_San_Petronio_2.jpg · https://commons.wikimedia.org/wiki/File:Basilica_di_San_Petronio,_facciata.jpg · https://commons.wikimedia.org/wiki/File:Torre_dell%27Orologio_(Bologna).jpg · https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "credits": [
+        "Map data © OpenStreetMap contributors",
+        "Terrain: Copernicus DEM © DLR, Airbus DS",
+        "Comune di Bologna – SIT · CTC Edifici volumetrici · CC BY 4.0 (projected, filtered and extruded)",
+        "https://opendata.comune.bologna.it/explore/dataset/c_a944ctc_edifici_pl/ · https://creativecommons.org/licenses/by/4.0/",
+        "Comune di Bologna – Settore Ambiente e Verde · Alberi in manutenzione · CC BY 4.0 (projected, filtered; class-based estimates)",
+        "https://opendata.comune.bologna.it/explore/dataset/alberi-manutenzioni/ · https://creativecommons.org/licenses/by/4.0/",
+        "BO-003F appearance references: Zairon (roof, 2022), Congolandia.g (facade, 2019), Raffacossa (clock, 2017) · CC BY-SA 4.0 · appearance only; estimated geometry, no photo pixels",
+        "https://commons.wikimedia.org/wiki/File:Bologna_Torre_degli_Asinelli_Vista_su_Basilica_di_San_Petronio_2.jpg · https://commons.wikimedia.org/wiki/File:Basilica_di_San_Petronio,_facciata.jpg · https://commons.wikimedia.org/wiki/File:Torre_dell%27Orologio_(Bologna).jpg · https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "buildingSource": "ctc-trees",
+      "fidelityMode": "appearance-only-shed-proposal",
+      "measuredFidelity": false
+    },
+    "files": {
+      "data/bo-003f-landmarks/derived/piazza-maggiore/ground/bridge-ends.json": {
+        "sha256": "d5a3fae5822e5b949c5c78f23733c9b7802937a72cff76a96612980e3d18dcb4",
+        "bytes": 1588
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/ground/features.json": {
+        "sha256": "3f65246a3e2a81f4bcec40dca7b3b00197004c0217237f9bf2560ce5912ed241",
+        "bytes": 2220242
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/ground/height.bin": {
+        "sha256": "e0c2f81f77d66881a45701a6b6def1a87a003946afeb1282eb05e5ff82d795aa",
+        "bytes": 908020
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/ground/meta.json": {
+        "sha256": "0917346d3186b526d4c5bee60c8d90598628687ff6bb36e3670638ec698a3276",
+        "bytes": 51
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/-1_-1.png": {
+        "sha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+        "bytes": 75502
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/-1_-2.png": {
+        "sha256": "cd383e262cb5e5d3a02d2a49e5eb97b6462670853f0541021d8c6965a9f73e6b",
+        "bytes": 76568
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/-1_0.png": {
+        "sha256": "825c620ae83a69cf81d69611a2980ae58d77b5d74c1555629be706dac73ba757",
+        "bytes": 67370
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/-2_-1.png": {
+        "sha256": "a94f6f89d7b38d77d610009731aaa42ea03aaabacec46cc4fdcffb4ed217ea8b",
+        "bytes": 63261
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/-2_0.png": {
+        "sha256": "351208014175caa3a73910d75ff5e9a323663084d5ab4588ff8090fed56f18c3",
+        "bytes": 64811
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/0_-1.png": {
+        "sha256": "e439a7b596ddb7134f8d7508ddaf3f4790e8abaf1c2b2d582e743527cc648fd2",
+        "bytes": 71640
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/0_-2.png": {
+        "sha256": "9bddc0911a5cf0325d6e98bcf3c51dd9ea864d4297cba62d4a7827e38f3cad22",
+        "bytes": 71663
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/0_0.png": {
+        "sha256": "30a18e71ae2004ec5ddb629350e30eeb2ec678cd2a6da84e0220c926ed3b234a",
+        "bytes": 67615
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/1_-1.png": {
+        "sha256": "deeffaaa207560561d9241dfd6bf1e444f33abd465b2d62cbe88084844cc30fe",
+        "bytes": 68147
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/height/1_0.png": {
+        "sha256": "3f803457ed6cfa8540d55b57a064e8dd9d9218476ebffa81a6e78007ee796380",
+        "bytes": 67874
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/manifest.json": {
+        "sha256": "db35c6235740548041eea730c6d4ae2c965e3d5517785ead3287da2f00421b09",
+        "bytes": 3349
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/-1_-1.png": {
+        "sha256": "2fd3a01c0ad901ae21cd0b6af759355a524b6058b893a6df3d2e0b895098ba1a",
+        "bytes": 1173612
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/-1_-2.png": {
+        "sha256": "acfcde6913fc709c6250bba9e04c31b79d3056a73f20624a144612722b93845b",
+        "bytes": 1374102
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/-1_0.png": {
+        "sha256": "c4f8989463b2739dec608a114b011f84c52d87dbdd90bd04483a91c5aaddb3d6",
+        "bytes": 1264871
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/-2_-1.png": {
+        "sha256": "c97a9e1cba286695b515310134e55cf2fd316fbd5a6e1cea9a175fe2ff7b987c",
+        "bytes": 1214013
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/-2_0.png": {
+        "sha256": "d598841e4cd073f97ef138f697a56bd34aa89d208b0281b6a7943031ac895db5",
+        "bytes": 1218677
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/0_-1.png": {
+        "sha256": "525a0ebb2bb5604864fb3170d5412ac3b07b8a50826bd97af447d251ad38adfc",
+        "bytes": 1232494
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/0_-2.png": {
+        "sha256": "ef33af4bdf286660496d358da6ae1b5200c62df3d66dd95712bac78b820bf8b1",
+        "bytes": 1324201
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/0_0.png": {
+        "sha256": "03c7307c01becabc24711b101aeb240234346002ecb7e93ae7f0674660cd5e1f",
+        "bytes": 1269475
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/1_-1.png": {
+        "sha256": "80c3d8cb792c9677db62fc1c513071b7537da31eccd6758f3b09c7234b21034b",
+        "bytes": 1295782
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/render/1_0.png": {
+        "sha256": "777fad7b95c059ab49d9a2a81ec24e6eba6491f18bcf0db0b3395028d68db5fa",
+        "bytes": 1268287
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-1_-1.json": {
+        "sha256": "0473ee566543f7bff6b8e8104b82ebe673c82e787e4020fd06761b05d411cdf0",
+        "bytes": 679752
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-1_-2.json": {
+        "sha256": "877cf95cc919e8b179b7678af39f0ac9edc2b03d6cc6e261c1a011144879cc25",
+        "bytes": 473528
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-1_-3.json": {
+        "sha256": "964816c6cedb2bfba508471c6d568eaca196569ce09d0fac9e32629291390923",
+        "bytes": 155489
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-1_0.json": {
+        "sha256": "276b1c57c52558202751e4dcdcbd5867b4c6fb751268738bdc1df02531adced0",
+        "bytes": 523440
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-1_1.json": {
+        "sha256": "83965adf4ed7b98c0019f249d671c4c20915b987bed0ddcd9c3bf13af197bc68",
+        "bytes": 403054
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-1_2.json": {
+        "sha256": "fd850e86c527a7fdd65126fd19da1ca07c6b2f465f078366e6c946048280fcd4",
+        "bytes": 38951
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-2_-1.json": {
+        "sha256": "95e99a7a4280e4756ce117cc908feb8fe8d358c30939e364a11b8c3e23968ed2",
+        "bytes": 576495
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-2_-2.json": {
+        "sha256": "33dff55e1c24b1ee208507fb26956aea42ffe96cafbf9e9781937a94ba2f1909",
+        "bytes": 328048
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-2_-3.json": {
+        "sha256": "3ebb1f2c7b547094b7a246228bbba3fea572277f9369f9ad7b93d23194570e97",
+        "bytes": 15614
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-2_0.json": {
+        "sha256": "2a98d84c4ad3af722dab3c9eb3c24e8dc0fe1066f9258ed336c37353ca3d7759",
+        "bytes": 442023
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-2_1.json": {
+        "sha256": "10ff6e60fdeccda56306532b872f6fe2cb58d7e38442c4e42c2325e79963f586",
+        "bytes": 97528
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-3_-1.json": {
+        "sha256": "d858f0c68eef5a74f9bda6070d1610054d3e54ace8518d5f5151d670c6fff4db",
+        "bytes": 318704
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-3_-2.json": {
+        "sha256": "e0db03274113dd872a9343b0608c19140fadc4ee3b2a5f69944b7179aa80c096",
+        "bytes": 82998
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-3_0.json": {
+        "sha256": "ae856bc5cbbed9b0e00849e201efd64d3ffe18c941acb6c5093846d540aef717",
+        "bytes": 184648
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-3_1.json": {
+        "sha256": "0cd4347c7c5dcefbff3f3f80665f140f3e6fb55462b231c696133d5acf4ae775",
+        "bytes": 9663
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-4_-1.json": {
+        "sha256": "43df75368cf1fa69931a12f198e3ad7ced887f69cff953b1649a01639accdea6",
+        "bytes": 41694
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/-4_0.json": {
+        "sha256": "9a68c7a918e138ab8db68e9ca32fd46a020908aa5242843727fcfd9f0293b07f",
+        "bytes": 20385
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/0_-1.json": {
+        "sha256": "15078b8e1f9c431712d7a9fcbbdb27e39038494ee77d5331b2dd4336fb91e9f4",
+        "bytes": 594922
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/0_-2.json": {
+        "sha256": "59a5fac34486428c3ac7d35d43388cdf6b850df9b3f413bdeebe4a725deb5e12",
+        "bytes": 512432
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/0_-3.json": {
+        "sha256": "8ea123031964ce1ec3cadde445a03e083480c032d8c9f477212b8c90c67ab5b8",
+        "bytes": 155965
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/0_-4.json": {
+        "sha256": "64d6f1856eb34394cf4f44b1b7954f2c8d2cff02dca4cf5602ca3b317a2e220f",
+        "bytes": 5270
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/0_0.json": {
+        "sha256": "c2bec7c74a3af5ab9c7176ad3c8a571c635ddb3b334001df3e0024e612bee46f",
+        "bytes": 604555
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/0_1.json": {
+        "sha256": "793873fe8fae360703974ccf658646e0d0913c17a4f1914c8d39167e9ae04111",
+        "bytes": 377237
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/0_2.json": {
+        "sha256": "4512386ae88a7879c3067f62cc2fa3a5c72c4cfc33dc0e50a12d409e32d3a4a1",
+        "bytes": 7625
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/1_-1.json": {
+        "sha256": "3fe22ad69b0c675011853ec3afeb3320a5630486db030e0ebcc3b14257532fad",
+        "bytes": 632305
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/1_-2.json": {
+        "sha256": "37830016351228c02b9b2f578253ff766ce011a5ed5a01c015c1bcb519357315",
+        "bytes": 374439
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/1_-3.json": {
+        "sha256": "e3d7d49751b596c112d9f5aafe71a614ea989a8e32e88dc883f21d5c1d696c5c",
+        "bytes": 59442
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/1_0.json": {
+        "sha256": "2345d2243c03fbdf01bc9c4e68a4337a63dccef640c686322096ba336144abb7",
+        "bytes": 523142
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/1_1.json": {
+        "sha256": "111c6b0bb3ae0e88758840823b71e5940629ae66b616fcd8696a9ecf272cdf57",
+        "bytes": 86815
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/2_-1.json": {
+        "sha256": "d0cc2600f10f66cefc95dc5c46d480d46fc01adc10cec68b977a0ee41b4bf32e",
+        "bytes": 482670
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/2_-2.json": {
+        "sha256": "5882c2006208602f5c760a61bb2e416aea0e4e27cf64b884e8063e331c7a8d11",
+        "bytes": 116571
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/2_0.json": {
+        "sha256": "7cb651c36e4f869c6bae8b36840748f77eecbbd4b038c1d9b8f959daa4ebccfa",
+        "bytes": 169359
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/3_-1.json": {
+        "sha256": "811a7f4547133f08d99328690f5d630ac01918a3392a2d89af468bf216aa5508",
+        "bytes": 179214
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/3_-2.json": {
+        "sha256": "ac8b612cc440b1d57834bab404062afc2debf8560b53b944b34b09f612680c34",
+        "bytes": 1991
+      },
+      "data/bo-003f-landmarks/derived/piazza-maggiore/scene/3_0.json": {
+        "sha256": "66d49084d7ef2fa3b560ef565d912261e64d26d5c52c0f18fbe3ada1b71966c2",
+        "bytes": 18846
+      }
+    },
+    "expectedColorTiles": 10,
+    "expectedHeightTiles": 10,
+    "intentionalBlankCells": [
+      [
+        -2,
+        -2
+      ],
+      [
+        1,
+        -2
+      ]
+    ],
+    "existingViewer": "data/bo-005p-viewer/web",
+    "newRoot": "data/bo-006p1-materials"
+  },
+  "profile": "bologna-early",
+  "tileQA": {
+    "tiles": [
+      {
+        "x": -1,
+        "y": -2,
+        "color": {
+          "sha256": "d3e793e0a4d81d8efe0c3ac5c1246af7b0bc9b08844fd2bf17f90df26bcaa538",
+          "bytes": 1648131
+        },
+        "height": {
+          "sha256": "cd383e262cb5e5d3a02d2a49e5eb97b6462670853f0541021d8c6965a9f73e6b",
+          "bytes": 76568
+        },
+        "decodedHeightSha256": "c7d3fe485a51ca219f4c2313b9d819c46cccbfda451ad53d74dcb7fcb59501b0",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": 0,
+        "y": -2,
+        "color": {
+          "sha256": "5b4b14067ec19aff6d512b9eabb61e09640df2a0d5e24246354d27f3a5af1e04",
+          "bytes": 1601288
+        },
+        "height": {
+          "sha256": "9bddc0911a5cf0325d6e98bcf3c51dd9ea864d4297cba62d4a7827e38f3cad22",
+          "bytes": 71663
+        },
+        "decodedHeightSha256": "f307a75ebdf3648b00925df14432e66cb7fc88bfe69dd8aab995dee289c64761",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": -2,
+        "y": -1,
+        "color": {
+          "sha256": "9d472b3b5600c159de2f425f3764c4d57b24541606baa8de3154ce4ff33ddb39",
+          "bytes": 1457870
+        },
+        "height": {
+          "sha256": "a94f6f89d7b38d77d610009731aaa42ea03aaabacec46cc4fdcffb4ed217ea8b",
+          "bytes": 63261
+        },
+        "decodedHeightSha256": "b1f97d7e5181ce7e311bc771ce98b77f49f983638a2b930a890eab559119074a",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": -1,
+        "y": -1,
+        "color": {
+          "sha256": "ec7d4b5c4c92a07dc417a666870173c208642ceb813cc73d3b0cecfbc09ea155",
+          "bytes": 1479594
+        },
+        "height": {
+          "sha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+          "bytes": 75502
+        },
+        "decodedHeightSha256": "e2b429c31c03240a1b13a1be6d704c21b4e541c91889d626391a2a398e92a8a1",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "color": {
+          "sha256": "c656fd93413c842ddfe148b459866810d0f2118d5ac29f5d01eb38137fd78081",
+          "bytes": 1504606
+        },
+        "height": {
+          "sha256": "e439a7b596ddb7134f8d7508ddaf3f4790e8abaf1c2b2d582e743527cc648fd2",
+          "bytes": 71640
+        },
+        "decodedHeightSha256": "5e6dba53b7d3a42cf484412319d6966efdd47e2b2158b882ce60c7ef4d62d81b",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": 1,
+        "y": -1,
+        "color": {
+          "sha256": "e75615d54a9b87bc5c386d61ee381a1507a5768545925a52c62a44a6049b7105",
+          "bytes": 1540862
+        },
+        "height": {
+          "sha256": "deeffaaa207560561d9241dfd6bf1e444f33abd465b2d62cbe88084844cc30fe",
+          "bytes": 68147
+        },
+        "decodedHeightSha256": "e3164fa863cf4035318356efe618a7355ba4a3c5e4b87956d00597fb9c61a130",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": -2,
+        "y": 0,
+        "color": {
+          "sha256": "90720a7c7c672bbeb834f977575c192f5f94a0215c5029bcb884745c931e897c",
+          "bytes": 1456663
+        },
+        "height": {
+          "sha256": "351208014175caa3a73910d75ff5e9a323663084d5ab4588ff8090fed56f18c3",
+          "bytes": 64811
+        },
+        "decodedHeightSha256": "6a030504579235b785f08a12b0fb0974a88097e8b62abe19925499d4da9994e0",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "color": {
+          "sha256": "1f4ace468383576cb1a28cb60a319584f1324f5dd7c864718cd59075c56dda34",
+          "bytes": 1523248
+        },
+        "height": {
+          "sha256": "825c620ae83a69cf81d69611a2980ae58d77b5d74c1555629be706dac73ba757",
+          "bytes": 67370
+        },
+        "decodedHeightSha256": "50c2204e30526e57868ff6c2c508c980026d5066cd70b489695892c6eae43576",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "color": {
+          "sha256": "c4ef0db605707d8d80086940975c41e3bfd98b176893b1d062cc0c10ff26dad7",
+          "bytes": 1516466
+        },
+        "height": {
+          "sha256": "30a18e71ae2004ec5ddb629350e30eeb2ec678cd2a6da84e0220c926ed3b234a",
+          "bytes": 67615
+        },
+        "decodedHeightSha256": "336719cfef1881a6ab3f57226b097718b7eeba9ed0c9edfaba353b0eaecbd455",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "color": {
+          "sha256": "8ee411dc3178913a729fdc55c049e4749a220dff70b90095e7b6f0974bf8cab3",
+          "bytes": 1508482
+        },
+        "height": {
+          "sha256": "3f803457ed6cfa8540d55b57a064e8dd9d9218476ebffa81a6e78007ee796380",
+          "bytes": 67874
+        },
+        "decodedHeightSha256": "68039fc8c1fd1daa0789853da9a97120f699dae9cdf1ffdea33fdca8e7183c97",
+        "heightPixelsEqual": true,
+        "heightContainerEqual": true
+      }
+    ],
+    "seams": [
+      {
+        "from": [
+          -1,
+          -2
+        ],
+        "to": [
+          0,
+          -2
+        ],
+        "edgeMae": 7.463541666666654,
+        "interiorMae": 9.021972656249998,
+        "threshold": 27.065917968749993,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -2
+        ],
+        "to": [
+          -1,
+          -1
+        ],
+        "edgeMae": 9.878580729166664,
+        "interiorMae": 8.961914062500005,
+        "threshold": 26.885742187500014,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -2
+        ],
+        "to": [
+          0,
+          -1
+        ],
+        "edgeMae": 7.19270833333332,
+        "interiorMae": 7.091634114583348,
+        "threshold": 21.274902343750043,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -1
+        ],
+        "to": [
+          -1,
+          -1
+        ],
+        "edgeMae": 8.814453124999982,
+        "interiorMae": 7.90934244791667,
+        "threshold": 23.728027343750007,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -1
+        ],
+        "to": [
+          -2,
+          0
+        ],
+        "edgeMae": 7.297851562499995,
+        "interiorMae": 7.352050781249997,
+        "threshold": 22.056152343749993,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -1
+        ],
+        "to": [
+          0,
+          -1
+        ],
+        "edgeMae": 5.214843749999987,
+        "interiorMae": 5.711263020833334,
+        "threshold": 17.1337890625,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -1
+        ],
+        "to": [
+          -1,
+          0
+        ],
+        "edgeMae": 7.770182291666654,
+        "interiorMae": 7.73583984375001,
+        "threshold": 23.20751953125003,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -1
+        ],
+        "to": [
+          1,
+          -1
+        ],
+        "edgeMae": 9.960611979166682,
+        "interiorMae": 9.075846354166659,
+        "threshold": 27.22753906249998,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -1
+        ],
+        "to": [
+          0,
+          0
+        ],
+        "edgeMae": 7.265625000000003,
+        "interiorMae": 7.4864908854166625,
+        "threshold": 22.459472656249986,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          -1
+        ],
+        "to": [
+          1,
+          0
+        ],
+        "edgeMae": 5.064127604166663,
+        "interiorMae": 5.892089843750015,
+        "threshold": 17.676269531250046,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          0
+        ],
+        "to": [
+          -1,
+          0
+        ],
+        "edgeMae": 7.321289062499992,
+        "interiorMae": 7.345377604166666,
+        "threshold": 22.0361328125,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          0
+        ],
+        "to": [
+          0,
+          0
+        ],
+        "edgeMae": 7.133138020833323,
+        "interiorMae": 7.840494791666686,
+        "threshold": 23.521484375000057,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          1,
+          0
+        ],
+        "edgeMae": 11.479166666666675,
+        "interiorMae": 9.005696614583327,
+        "threshold": 27.01708984374998,
+        "passed": true
+      }
+    ],
+    "seamPassed": true,
+    "heightPixelsEqual": true,
+    "preservedFiles": 2181,
+    "intentionalBlankCells": [
+      [
+        -2,
+        -2
+      ],
+      [
+        1,
+        -2
+      ]
+    ],
+    "camera": {
+      "region": "bologna",
+      "origin": {
+        "lat": 44.4938,
+        "lon": 11.343,
+        "h": 0
+      },
+      "headingDeg": 315,
+      "pitchDeg": 45,
+      "mpp": 0.25,
+      "tile": 1024
+    }
+  },
+  "reproducibility": {
+    "chromium": "151.0.7922.34",
+    "results": [
+      {
+        "profile": "normal",
+        "tile": [
+          -1,
+          -1
+        ],
+        "ms": 3246.691906,
+        "colorSha256": "2fd3a01c0ad901ae21cd0b6af759355a524b6058b893a6df3d2e0b895098ba1a",
+        "heightSha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+        "stats": {
+          "profile": false,
+          "geometry": [
+            {
+              "positions": "ed3213a2",
+              "vertices": 9409,
+              "index": "f86f6cb1",
+              "instances": null
+            },
+            {
+              "positions": "da9d382d",
+              "vertices": 78474,
+              "index": null,
+              "instances": null
+            },
+            {
+              "positions": "c16f87e1",
+              "vertices": 4626,
+              "index": null,
+              "instances": null
+            },
+            {
+              "positions": "33ed5a79",
+              "vertices": 540,
+              "index": null,
+              "instances": {
+                "count": 42,
+                "matrix": "9c1a46d5"
+              }
+            },
+            {
+              "positions": "3324f391",
+              "vertices": 40,
+              "index": "a36b0509",
+              "instances": {
+                "count": 42,
+                "matrix": "7d4a38e8"
+              }
+            }
+          ],
+          "materialInstances": 4,
+          "textures": 3,
+          "geometries": 5,
+          "shaderPrograms": 7,
+          "renderer": "WebKit WebGL"
+        }
+      },
+      {
+        "profile": "bologna-early",
+        "tile": [
+          -1,
+          -1
+        ],
+        "ms": 3306.110218,
+        "colorSha256": "ec7d4b5c4c92a07dc417a666870173c208642ceb813cc73d3b0cecfbc09ea155",
+        "heightSha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+        "stats": {
+          "profile": true,
+          "geometry": [
+            {
+              "positions": "ed3213a2",
+              "vertices": 9409,
+              "index": "f86f6cb1",
+              "instances": null
+            },
+            {
+              "positions": "da9d382d",
+              "vertices": 78474,
+              "index": null,
+              "instances": null
+            },
+            {
+              "positions": "c16f87e1",
+              "vertices": 4626,
+              "index": null,
+              "instances": null
+            },
+            {
+              "positions": "33ed5a79",
+              "vertices": 540,
+              "index": null,
+              "instances": {
+                "count": 42,
+                "matrix": "9c1a46d5"
+              }
+            },
+            {
+              "positions": "3324f391",
+              "vertices": 40,
+              "index": "a36b0509",
+              "instances": {
+                "count": 42,
+                "matrix": "7d4a38e8"
+              }
+            }
+          ],
+          "materialInstances": 4,
+          "textures": 3,
+          "geometries": 5,
+          "shaderPrograms": 6,
+          "renderer": "WebKit WebGL"
+        }
+      },
+      {
+        "profile": "bologna-early",
+        "tile": [
+          0,
+          -1
+        ],
+        "ms": 2894.7437339999997,
+        "colorSha256": "c656fd93413c842ddfe148b459866810d0f2118d5ac29f5d01eb38137fd78081",
+        "heightSha256": "e439a7b596ddb7134f8d7508ddaf3f4790e8abaf1c2b2d582e743527cc648fd2",
+        "stats": {
+          "profile": true,
+          "geometry": [
+            {
+              "positions": "8a34f22f",
+              "vertices": 9604,
+              "index": "14b7423f",
+              "instances": null
+            },
+            {
+              "positions": "b0c9bb99",
+              "vertices": 85656,
+              "index": null,
+              "instances": null
+            },
+            {
+              "positions": "6ba5f4b3",
+              "vertices": 2007,
+              "index": null,
+              "instances": null
+            },
+            {
+              "positions": "33ed5a79",
+              "vertices": 540,
+              "index": null,
+              "instances": {
+                "count": 10,
+                "matrix": "2f610d32"
+              }
+            },
+            {
+              "positions": "3324f391",
+              "vertices": 40,
+              "index": "a36b0509",
+              "instances": {
+                "count": 10,
+                "matrix": "44e93970"
+              }
+            }
+          ],
+          "materialInstances": 4,
+          "textures": 3,
+          "geometries": 5,
+          "shaderPrograms": 6,
+          "renderer": "WebKit WebGL"
+        }
+      },
+      {
+        "profile": "bologna-early",
+        "tile": [
+          -1,
+          -1
+        ],
+        "ms": 3416.782601000001,
+        "colorSha256": "ec7d4b5c4c92a07dc417a666870173c208642ceb813cc73d3b0cecfbc09ea155",
+        "heightSha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+        "stats": {
+          "profile": true,
+          "geometry": [
+            {
+              "positions": "ed3213a2",
+              "vertices": 9409,
+              "index": "f86f6cb1",
+              "instances": null
+            },
+            {
+              "positions": "da9d382d",
+              "vertices": 78474,
+              "index": null,
+              "instances": null
+            },
+            {
+              "positions": "c16f87e1",
+              "vertices": 4626,
+              "index": null,
+              "instances": null
+            },
+            {
+              "positions": "33ed5a79",
+              "vertices": 540,
+              "index": null,
+              "instances": {
+                "count": 42,
+                "matrix": "9c1a46d5"
+              }
+            },
+            {
+              "positions": "3324f391",
+              "vertices": 40,
+              "index": "a36b0509",
+              "instances": {
+                "count": 42,
+                "matrix": "7d4a38e8"
+              }
+            }
+          ],
+          "materialInstances": 4,
+          "textures": 3,
+          "geometries": 5,
+          "shaderPrograms": 6,
+          "renderer": "WebKit WebGL"
+        }
+      }
+    ],
+    "defaultPixelEquivalent": true,
+    "candidateHashesRepeat": true,
+    "geometryEquivalent": true,
+    "normalVsWarmRenderMs": {
+      "baseline": 3246.691906,
+      "candidateFirst": 3306.110218,
+      "candidateRepeat": 3416.782601000001,
+      "limitation": "Single representative tile, compilation/cache effects; not a full-city performance benchmark"
+    },
+    "preservedFiles": 2181
+  },
+  "viewer": {
+    "automatedPassed": true,
+    "checks": [
+      {
+        "name": "candidate route and Early Preview notice",
+        "status": "PASS",
+        "details": {
+          "firstFullyLoadedMs": 1979.7924709999988
+        }
+      },
+      {
+        "name": "mouse drag",
+        "status": "PASS",
+        "details": {
+          "before": {
+            "x": 0.5,
+            "y": 0.4921875,
+            "zoom": 13.653333333333334,
+            "hash": "#@0,-512,13.65"
+          },
+          "after": {
+            "x": 0.48631918701061144,
+            "y": 0.4848910639433312,
+            "zoom": 13.653333333333334,
+            "hash": "#@0,-512,13.65"
+          }
+        }
+      },
+      {
+        "name": "wheel zoom",
+        "status": "PASS"
+      },
+      {
+        "name": "deep link reload",
+        "status": "PASS",
+        "details": {
+          "link": "http://127.0.0.1:4376/bologna#@-324,-151,110.59",
+          "before": {
+            "x": 0.49505376619566605,
+            "y": 0.4976892039609054,
+            "zoom": 110.59200000000001,
+            "hash": "#@-324,-151,110.59"
+          },
+          "after": {
+            "x": 0.49505615234375,
+            "y": 0.4976959228515625,
+            "zoom": 110.59,
+            "hash": "#@-324,-151,110.59"
+          }
+        }
+      },
+      {
+        "name": "credits, static map and no animations",
+        "status": "PASS",
+        "details": {
+          "credit": "© OpenStreetMap contributors · Comune di Bologna – SIT, CC BY 4.0 (projected, filtered and extruded) · Comune di Bologna – Settore Ambiente e Verde, CC BY 4.0 (class-based estimates) · Appearance references: Zairon (roof), Congolandia.g (facade), Raffacossa (clock), CC BY-SA 4.0 (appearance only; estimated geometry) · Copernicus DEM · Terrain: © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved · Source · Made by Dmytro Krasun"
+        }
+      },
+      {
+        "name": "emulated touch pinch",
+        "status": "PASS",
+        "details": {
+          "before": {
+            "x": 0.49999999999999395,
+            "y": 0.495684162712474,
+            "zoom": 32.768,
+            "hash": "#@0,-283,32.77"
+          },
+          "after": {
+            "x": 0.4997935348449402,
+            "y": 0.4940008337652928,
+            "zoom": 64.22528000000004,
+            "hash": "#@-14,-393,64.23"
+          }
+        }
+      },
+      {
+        "name": "emulated touch drag",
+        "status": "PASS"
+      },
+      {
+        "name": "all assets local, no console errors or production requests",
+        "status": "PASS"
+      }
+    ],
+    "pyramid": [
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -2,
+        "y": -4,
+        "sha256": "d27f3ed9cef7bc3fc1a672c494621d4187fded2e50ef0c7c863b9d322f63ac14",
+        "bytes": 25208
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -1,
+        "y": -4,
+        "sha256": "c56d424b86cfd043edee24241861cb09096e97d363956fe11ae7964edd75d4a5",
+        "bytes": 26932
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -2,
+        "y": -3,
+        "sha256": "997b57095bbc001000ec0c64789ac56e9b989595c55f6b4d156aecd2591ce77f",
+        "bytes": 24753
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -1,
+        "y": -3,
+        "sha256": "09457aacf86b88edc6a177d99d80aa80a097e0d5388348b9ecf4248bb562c0d9",
+        "bytes": 25575
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 0,
+        "y": -4,
+        "sha256": "1330b6bf6823e6b1ecb0a4a534ec2a192ac092859a437df35069d877e55ef85a",
+        "bytes": 26637
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 1,
+        "y": -4,
+        "sha256": "d53b509b554753fc5a3405323a72084047a904067eda461569764a9a38919453",
+        "bytes": 25250
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 0,
+        "y": -3,
+        "sha256": "40d4b5a1dfc669efcfac5c5fabd71ad1c4d8e45ab9c43ea702987d1e402879df",
+        "bytes": 24509
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 1,
+        "y": -3,
+        "sha256": "f1faa4e8e442197cf1b1d82e8bb5b40cc33265020f8efd1349389d7b1c1ca06b",
+        "bytes": 23750
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -4,
+        "y": -2,
+        "sha256": "3763de4cf08ff39b635cd0ded041e14283da7922b912e31f9ad162d52c5e2b99",
+        "bytes": 20991
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -3,
+        "y": -2,
+        "sha256": "ca339df5b9385c7f21834a1caea7297c74812090d94d234653166035a7bb4b28",
+        "bytes": 22281
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -4,
+        "y": -1,
+        "sha256": "f57730045e0331f2ff88092cd6f0a6b474d2a3ee3dc521337ce581943ce74064",
+        "bytes": 21388
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -3,
+        "y": -1,
+        "sha256": "aceada3321220af34c37bec36d928acbd4ee1f6875c55f25f662daa2b42382f6",
+        "bytes": 22746
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -2,
+        "y": -2,
+        "sha256": "1b2a5855634270d0ba842080caff7914a1eb5bd11266c6dfac287842c4c9b961",
+        "bytes": 24288
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -1,
+        "y": -2,
+        "sha256": "18590dcb92a54e212fd0cf075c01de13a85e3ffaea8a8f34a24f9cf7ec5b61ce",
+        "bytes": 22385
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -2,
+        "y": -1,
+        "sha256": "11eea3160f3468c0049bdb41dc860988d5cb114ba7854f3e793ea50c759da8cf",
+        "bytes": 23046
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -1,
+        "y": -1,
+        "sha256": "0a83dca42a661f272bfac88e67c37addb78230b716767f24ce177debcabb4102",
+        "bytes": 15813
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 0,
+        "y": -2,
+        "sha256": "4f96166b19c46d44fa0272e2a13307507e0767706a5dd820f324ca5121768b67",
+        "bytes": 22464
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 1,
+        "y": -2,
+        "sha256": "cf01103d20e37894363506fb298865d4e9a8cfd159bf8e0942a0dde499648f37",
+        "bytes": 23803
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 0,
+        "y": -1,
+        "sha256": "2ceba1be588c1614c2291cf9e71825aa3164a654d99ba767019bb009ab4f8a57",
+        "bytes": 20129
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 1,
+        "y": -1,
+        "sha256": "fadcc711ddd0635b94e54828e49c1121f66b1a0b1952c38450366d8fc42327ca",
+        "bytes": 24252
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 2,
+        "y": -2,
+        "sha256": "06bfe9bd05d22deb078a26d74520e7e8f0101f376d0992bc0d62f2a3e80fb594",
+        "bytes": 25306
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 3,
+        "y": -2,
+        "sha256": "90e3331746c5d8a4d9c47a83b51778dcd13bf8b43308a9d18350f82c3383c755",
+        "bytes": 23987
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 2,
+        "y": -1,
+        "sha256": "b1edfe4073ebab964f7df7f5ee04279541f86aee8fcdc1f34365093025156ca7",
+        "bytes": 23560
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 3,
+        "y": -1,
+        "sha256": "53f8dee6fea06714aae2f6b584fa94657500d2a842774cb2d976a3dd0371bb03",
+        "bytes": 23033
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -4,
+        "y": 0,
+        "sha256": "6a269411c7f660c619cd38ff40e3b09ce7e0c4d4f658ab964bc2f6b0e8b302b9",
+        "bytes": 23244
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -3,
+        "y": 0,
+        "sha256": "cb645f770cfb006f6668e9e68d18e010ac26da8bc33179ec585728ae00b6e3e0",
+        "bytes": 23203
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -4,
+        "y": 1,
+        "sha256": "8b4ecdd6d2fd51b3b48eee974e112714523c408652a9de265595ede324b177d5",
+        "bytes": 23137
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -3,
+        "y": 1,
+        "sha256": "e5efe8dff5043646e63622cfc6598e981f5d6f5146eea068f40efe9004b00a0e",
+        "bytes": 20098
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -2,
+        "y": 0,
+        "sha256": "61680119b8639a7cfe50dee2adba4d83fd5e554946373515e00034193a03633c",
+        "bytes": 23101
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -1,
+        "y": 0,
+        "sha256": "c7ce64435820007b089dba5110bfc7852c04d7885888433e6176c95079993472",
+        "bytes": 22429
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -2,
+        "y": 1,
+        "sha256": "4ec2042653f5d52ac278e9b58cc0633f49278d0cc64fbf297a1a02f7e119152c",
+        "bytes": 24279
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": -1,
+        "y": 1,
+        "sha256": "97e471a257d94806260b450508ed2f427113038f9a4219b4186e2745901fd46e",
+        "bytes": 23064
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 0,
+        "y": 0,
+        "sha256": "b2b0384d02f613cf1a5eb0db3b850b4a86cfde4d0f114b0cdd0df992e4df946c",
+        "bytes": 22956
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 1,
+        "y": 0,
+        "sha256": "af32bb1504563514c87f3e845687e318cb0bb5852193708fb6e16d067118e751",
+        "bytes": 24313
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 0,
+        "y": 1,
+        "sha256": "9588c548532877e62ec265fe352f47d888ca1b98b7bbebf850574ad1ebd9014c",
+        "bytes": 23380
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 1,
+        "y": 1,
+        "sha256": "8fff10daaad41da82ab419be79adab251f222a166f21f2230e408ed0a7ade128",
+        "bytes": 21332
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 2,
+        "y": 0,
+        "sha256": "3bf0ad585da375c03f8ba9991a1fd2f5cb5b61e3f3d283ae656946f25041a618",
+        "bytes": 23350
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 3,
+        "y": 0,
+        "sha256": "a8c7dd1880dcc79e91ad873bdfcfd454592536cc69c75b2f7955ec43eff15a61",
+        "bytes": 22073
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 2,
+        "y": 1,
+        "sha256": "f7892ceeff9d6459539bec27a7a5c706db86dd4da3e02afc88ca78150605428a",
+        "bytes": 23480
+      },
+      {
+        "layer": "map",
+        "z": 8,
+        "x": 3,
+        "y": 1,
+        "sha256": "97f26b000eb40620e4356384906571768cda0772abde71e647cb57ee87cd1945",
+        "bytes": 24265
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": -1,
+        "y": -2,
+        "sha256": "7642102ad54c92d06d0b424e5156e492ecefc3983623dbc0aea2f9d04a2c7beb",
+        "bytes": 34034
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": 0,
+        "y": -2,
+        "sha256": "c5dd767dc51b75770447a0d6e949f2e0b57cb2f0296922957284c45d20c4acf3",
+        "bytes": 33320
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": -2,
+        "y": -1,
+        "sha256": "0f27de93886efac624bc3b5d5867a59c1a1805a4adebda96dc24584ea907779c",
+        "bytes": 29537
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": -1,
+        "y": -1,
+        "sha256": "4b580e5afbee8d187d87141a1ab6066e5b89a74f62408f99591d478ce3b1db76",
+        "bytes": 29052
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": 0,
+        "y": -1,
+        "sha256": "c9a9fb0c8d0e6b13a1754eaffa25c655a3e07942431b03c709a915fcbfb3eb03",
+        "bytes": 30082
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": 1,
+        "y": -1,
+        "sha256": "a7c25a6a045fd25a9777c98880c1ab366ee0e5a010ade4fb9d4d3d85fcd5331a",
+        "bytes": 31994
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": -2,
+        "y": 0,
+        "sha256": "e4296b243e99ce6714bb631c088681239b6b2e126478cc9653f16be774fb28c8",
+        "bytes": 30099
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": -1,
+        "y": 0,
+        "sha256": "875bc71655137ccfa0b99cab0782a65cd30c472a130eaf678af7447579ac8e46",
+        "bytes": 31271
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": 0,
+        "y": 0,
+        "sha256": "5c33a9d6c336832242141702ab95ae20a868d99f51670edd0871f66fe111e87e",
+        "bytes": 30208
+      },
+      {
+        "layer": "map",
+        "z": 7,
+        "x": 1,
+        "y": 0,
+        "sha256": "68595d8dc9fa05d8eab10f749eb120c4b3234a7f2de505ff740cc06f0c84dac2",
+        "bytes": 31122
+      },
+      {
+        "layer": "map",
+        "z": 6,
+        "x": -1,
+        "y": -1,
+        "sha256": "6dfa38469de82be48f6a0bc1844869d010f5e56745a1fd5ef15fdeffd6a38947",
+        "bytes": 26737
+      },
+      {
+        "layer": "map",
+        "z": 6,
+        "x": 0,
+        "y": -1,
+        "sha256": "6a57c57f4a87b3a38f5782cc6f839891bd09742296d487c03acf8c8b7d8223ab",
+        "bytes": 26610
+      },
+      {
+        "layer": "map",
+        "z": 6,
+        "x": -1,
+        "y": 0,
+        "sha256": "b6f4b35862144d1f0b204f954caeb393f03d1f0623f63187dcfa619f80dadf1b",
+        "bytes": 17181
+      },
+      {
+        "layer": "map",
+        "z": 6,
+        "x": 0,
+        "y": 0,
+        "sha256": "420933da368b310fdad6602324484d60ef8383e9f375129dd02bd6ae0bb8b2a0",
+        "bytes": 17152
+      },
+      {
+        "layer": "map",
+        "z": 5,
+        "x": -1,
+        "y": -1,
+        "sha256": "e7df823d3c2e283f479576da0f36e9a22d2a6e7c607da7eff11bdf2fdce0ff51",
+        "bytes": 7037
+      },
+      {
+        "layer": "map",
+        "z": 5,
+        "x": 0,
+        "y": -1,
+        "sha256": "822b1fd239afc2d91b079307e3daa5440ba2094a0f2f5f5bb49599e195c609fa",
+        "bytes": 6988
+      },
+      {
+        "layer": "map",
+        "z": 5,
+        "x": -1,
+        "y": 0,
+        "sha256": "f365cb1e82165bf7a56be2e3b414b1e756269f3f5f2419aada4e0747f05f74cd",
+        "bytes": 4841
+      },
+      {
+        "layer": "map",
+        "z": 5,
+        "x": 0,
+        "y": 0,
+        "sha256": "0db4f7c8addb271dc7028d05cfe966660127eaa03b5a306291d965158b3683c8",
+        "bytes": 4741
+      },
+      {
+        "layer": "map",
+        "z": 4,
+        "x": -1,
+        "y": -1,
+        "sha256": "cb5a19fd5dc81a42384ca35f41dd2e7072c78d536f3f17dd8ccf841a18e80df1",
+        "bytes": 2197
+      },
+      {
+        "layer": "map",
+        "z": 4,
+        "x": 0,
+        "y": -1,
+        "sha256": "a16f825380c9cc6631144fc04a782bf1791eba0a6e4a02497625cd20970afe08",
+        "bytes": 2201
+      },
+      {
+        "layer": "map",
+        "z": 4,
+        "x": -1,
+        "y": 0,
+        "sha256": "4d239d611da66291181fbafc4db3688467b090edfcb15d2be483be5731c2d04c",
+        "bytes": 1589
+      },
+      {
+        "layer": "map",
+        "z": 4,
+        "x": 0,
+        "y": 0,
+        "sha256": "4d228ef85881885db564f3f61662aa5f14e6a7b91ab9a36ccb1e0dcf4eab5297",
+        "bytes": 1547
+      },
+      {
+        "layer": "map",
+        "z": 3,
+        "x": -1,
+        "y": -1,
+        "sha256": "9d3ff8249bdc5b34b4aa2404a3940e4fea6154dfec4aa4d0d79eb98cfcfa74ac",
+        "bytes": 843
+      },
+      {
+        "layer": "map",
+        "z": 3,
+        "x": 0,
+        "y": -1,
+        "sha256": "1b3d7c9db23505e73d42961491d7ba27ecd33585039a851f179d71f881137454",
+        "bytes": 820
+      },
+      {
+        "layer": "map",
+        "z": 3,
+        "x": -1,
+        "y": 0,
+        "sha256": "45d087addd9e5d43e11728997ac71a77ab15d038d4b54ae85494f80d9e201ce9",
+        "bytes": 687
+      },
+      {
+        "layer": "map",
+        "z": 3,
+        "x": 0,
+        "y": 0,
+        "sha256": "864408fae3ca842095db1b0d4da1d84487e722035fc8a0de71c4e255eb2e3ad3",
+        "bytes": 667
+      },
+      {
+        "layer": "map",
+        "z": 2,
+        "x": -1,
+        "y": -1,
+        "sha256": "6ae2824ddf73f36b86a3d491a56e5619cc95655b4f865700b807143d231a6958",
+        "bytes": 524
+      },
+      {
+        "layer": "map",
+        "z": 2,
+        "x": 0,
+        "y": -1,
+        "sha256": "166c899ad1795ad43a9d231abd7e0e56a5bb13b94d9152b9950f3b0be16dd76f",
+        "bytes": 497
+      },
+      {
+        "layer": "map",
+        "z": 2,
+        "x": -1,
+        "y": 0,
+        "sha256": "2fd60290c814f5fb71992b49695b2c3b2372ad6070a8c925daa5c5601aa845e4",
+        "bytes": 452
+      },
+      {
+        "layer": "map",
+        "z": 2,
+        "x": 0,
+        "y": 0,
+        "sha256": "141c8f3cc99540be9157a6e0e3a4588efeb73b5af1a0cf71f2e106ff2a2a63bb",
+        "bytes": 435
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -2,
+        "y": -4,
+        "sha256": "d27f3ed9cef7bc3fc1a672c494621d4187fded2e50ef0c7c863b9d322f63ac14",
+        "bytes": 25208
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -1,
+        "y": -4,
+        "sha256": "c56d424b86cfd043edee24241861cb09096e97d363956fe11ae7964edd75d4a5",
+        "bytes": 26932
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -2,
+        "y": -3,
+        "sha256": "997b57095bbc001000ec0c64789ac56e9b989595c55f6b4d156aecd2591ce77f",
+        "bytes": 24753
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -1,
+        "y": -3,
+        "sha256": "09457aacf86b88edc6a177d99d80aa80a097e0d5388348b9ecf4248bb562c0d9",
+        "bytes": 25575
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 0,
+        "y": -4,
+        "sha256": "1330b6bf6823e6b1ecb0a4a534ec2a192ac092859a437df35069d877e55ef85a",
+        "bytes": 26637
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 1,
+        "y": -4,
+        "sha256": "d53b509b554753fc5a3405323a72084047a904067eda461569764a9a38919453",
+        "bytes": 25250
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 0,
+        "y": -3,
+        "sha256": "40d4b5a1dfc669efcfac5c5fabd71ad1c4d8e45ab9c43ea702987d1e402879df",
+        "bytes": 24509
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 1,
+        "y": -3,
+        "sha256": "f1faa4e8e442197cf1b1d82e8bb5b40cc33265020f8efd1349389d7b1c1ca06b",
+        "bytes": 23750
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -4,
+        "y": -2,
+        "sha256": "3763de4cf08ff39b635cd0ded041e14283da7922b912e31f9ad162d52c5e2b99",
+        "bytes": 20991
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -3,
+        "y": -2,
+        "sha256": "ca339df5b9385c7f21834a1caea7297c74812090d94d234653166035a7bb4b28",
+        "bytes": 22281
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -4,
+        "y": -1,
+        "sha256": "f57730045e0331f2ff88092cd6f0a6b474d2a3ee3dc521337ce581943ce74064",
+        "bytes": 21388
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -3,
+        "y": -1,
+        "sha256": "aceada3321220af34c37bec36d928acbd4ee1f6875c55f25f662daa2b42382f6",
+        "bytes": 22746
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -2,
+        "y": -2,
+        "sha256": "1b2a5855634270d0ba842080caff7914a1eb5bd11266c6dfac287842c4c9b961",
+        "bytes": 24288
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -1,
+        "y": -2,
+        "sha256": "18590dcb92a54e212fd0cf075c01de13a85e3ffaea8a8f34a24f9cf7ec5b61ce",
+        "bytes": 22385
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -2,
+        "y": -1,
+        "sha256": "11eea3160f3468c0049bdb41dc860988d5cb114ba7854f3e793ea50c759da8cf",
+        "bytes": 23046
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -1,
+        "y": -1,
+        "sha256": "0a83dca42a661f272bfac88e67c37addb78230b716767f24ce177debcabb4102",
+        "bytes": 15813
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 0,
+        "y": -2,
+        "sha256": "4f96166b19c46d44fa0272e2a13307507e0767706a5dd820f324ca5121768b67",
+        "bytes": 22464
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 1,
+        "y": -2,
+        "sha256": "cf01103d20e37894363506fb298865d4e9a8cfd159bf8e0942a0dde499648f37",
+        "bytes": 23803
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 0,
+        "y": -1,
+        "sha256": "2ceba1be588c1614c2291cf9e71825aa3164a654d99ba767019bb009ab4f8a57",
+        "bytes": 20129
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 1,
+        "y": -1,
+        "sha256": "fadcc711ddd0635b94e54828e49c1121f66b1a0b1952c38450366d8fc42327ca",
+        "bytes": 24252
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 2,
+        "y": -2,
+        "sha256": "06bfe9bd05d22deb078a26d74520e7e8f0101f376d0992bc0d62f2a3e80fb594",
+        "bytes": 25306
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 3,
+        "y": -2,
+        "sha256": "90e3331746c5d8a4d9c47a83b51778dcd13bf8b43308a9d18350f82c3383c755",
+        "bytes": 23987
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 2,
+        "y": -1,
+        "sha256": "b1edfe4073ebab964f7df7f5ee04279541f86aee8fcdc1f34365093025156ca7",
+        "bytes": 23560
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 3,
+        "y": -1,
+        "sha256": "53f8dee6fea06714aae2f6b584fa94657500d2a842774cb2d976a3dd0371bb03",
+        "bytes": 23033
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -4,
+        "y": 0,
+        "sha256": "6a269411c7f660c619cd38ff40e3b09ce7e0c4d4f658ab964bc2f6b0e8b302b9",
+        "bytes": 23244
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -3,
+        "y": 0,
+        "sha256": "cb645f770cfb006f6668e9e68d18e010ac26da8bc33179ec585728ae00b6e3e0",
+        "bytes": 23203
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -4,
+        "y": 1,
+        "sha256": "8b4ecdd6d2fd51b3b48eee974e112714523c408652a9de265595ede324b177d5",
+        "bytes": 23137
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -3,
+        "y": 1,
+        "sha256": "e5efe8dff5043646e63622cfc6598e981f5d6f5146eea068f40efe9004b00a0e",
+        "bytes": 20098
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -2,
+        "y": 0,
+        "sha256": "61680119b8639a7cfe50dee2adba4d83fd5e554946373515e00034193a03633c",
+        "bytes": 23101
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -1,
+        "y": 0,
+        "sha256": "c7ce64435820007b089dba5110bfc7852c04d7885888433e6176c95079993472",
+        "bytes": 22429
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -2,
+        "y": 1,
+        "sha256": "4ec2042653f5d52ac278e9b58cc0633f49278d0cc64fbf297a1a02f7e119152c",
+        "bytes": 24279
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": -1,
+        "y": 1,
+        "sha256": "97e471a257d94806260b450508ed2f427113038f9a4219b4186e2745901fd46e",
+        "bytes": 23064
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 0,
+        "y": 0,
+        "sha256": "b2b0384d02f613cf1a5eb0db3b850b4a86cfde4d0f114b0cdd0df992e4df946c",
+        "bytes": 22956
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 1,
+        "y": 0,
+        "sha256": "af32bb1504563514c87f3e845687e318cb0bb5852193708fb6e16d067118e751",
+        "bytes": 24313
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 0,
+        "y": 1,
+        "sha256": "9588c548532877e62ec265fe352f47d888ca1b98b7bbebf850574ad1ebd9014c",
+        "bytes": 23380
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 1,
+        "y": 1,
+        "sha256": "8fff10daaad41da82ab419be79adab251f222a166f21f2230e408ed0a7ade128",
+        "bytes": 21332
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 2,
+        "y": 0,
+        "sha256": "3bf0ad585da375c03f8ba9991a1fd2f5cb5b61e3f3d283ae656946f25041a618",
+        "bytes": 23350
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 3,
+        "y": 0,
+        "sha256": "a8c7dd1880dcc79e91ad873bdfcfd454592536cc69c75b2f7955ec43eff15a61",
+        "bytes": 22073
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 2,
+        "y": 1,
+        "sha256": "f7892ceeff9d6459539bec27a7a5c706db86dd4da3e02afc88ca78150605428a",
+        "bytes": 23480
+      },
+      {
+        "layer": "photo",
+        "z": 8,
+        "x": 3,
+        "y": 1,
+        "sha256": "97f26b000eb40620e4356384906571768cda0772abde71e647cb57ee87cd1945",
+        "bytes": 24265
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": -1,
+        "y": -2,
+        "sha256": "7642102ad54c92d06d0b424e5156e492ecefc3983623dbc0aea2f9d04a2c7beb",
+        "bytes": 34034
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": 0,
+        "y": -2,
+        "sha256": "c5dd767dc51b75770447a0d6e949f2e0b57cb2f0296922957284c45d20c4acf3",
+        "bytes": 33320
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": -2,
+        "y": -1,
+        "sha256": "0f27de93886efac624bc3b5d5867a59c1a1805a4adebda96dc24584ea907779c",
+        "bytes": 29537
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": -1,
+        "y": -1,
+        "sha256": "4b580e5afbee8d187d87141a1ab6066e5b89a74f62408f99591d478ce3b1db76",
+        "bytes": 29052
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": 0,
+        "y": -1,
+        "sha256": "c9a9fb0c8d0e6b13a1754eaffa25c655a3e07942431b03c709a915fcbfb3eb03",
+        "bytes": 30082
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": 1,
+        "y": -1,
+        "sha256": "a7c25a6a045fd25a9777c98880c1ab366ee0e5a010ade4fb9d4d3d85fcd5331a",
+        "bytes": 31994
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": -2,
+        "y": 0,
+        "sha256": "e4296b243e99ce6714bb631c088681239b6b2e126478cc9653f16be774fb28c8",
+        "bytes": 30099
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": -1,
+        "y": 0,
+        "sha256": "875bc71655137ccfa0b99cab0782a65cd30c472a130eaf678af7447579ac8e46",
+        "bytes": 31271
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": 0,
+        "y": 0,
+        "sha256": "5c33a9d6c336832242141702ab95ae20a868d99f51670edd0871f66fe111e87e",
+        "bytes": 30208
+      },
+      {
+        "layer": "photo",
+        "z": 7,
+        "x": 1,
+        "y": 0,
+        "sha256": "68595d8dc9fa05d8eab10f749eb120c4b3234a7f2de505ff740cc06f0c84dac2",
+        "bytes": 31122
+      },
+      {
+        "layer": "photo",
+        "z": 6,
+        "x": -1,
+        "y": -1,
+        "sha256": "6dfa38469de82be48f6a0bc1844869d010f5e56745a1fd5ef15fdeffd6a38947",
+        "bytes": 26737
+      },
+      {
+        "layer": "photo",
+        "z": 6,
+        "x": 0,
+        "y": -1,
+        "sha256": "6a57c57f4a87b3a38f5782cc6f839891bd09742296d487c03acf8c8b7d8223ab",
+        "bytes": 26610
+      },
+      {
+        "layer": "photo",
+        "z": 6,
+        "x": -1,
+        "y": 0,
+        "sha256": "b6f4b35862144d1f0b204f954caeb393f03d1f0623f63187dcfa619f80dadf1b",
+        "bytes": 17181
+      },
+      {
+        "layer": "photo",
+        "z": 6,
+        "x": 0,
+        "y": 0,
+        "sha256": "420933da368b310fdad6602324484d60ef8383e9f375129dd02bd6ae0bb8b2a0",
+        "bytes": 17152
+      },
+      {
+        "layer": "photo",
+        "z": 5,
+        "x": -1,
+        "y": -1,
+        "sha256": "e7df823d3c2e283f479576da0f36e9a22d2a6e7c607da7eff11bdf2fdce0ff51",
+        "bytes": 7037
+      },
+      {
+        "layer": "photo",
+        "z": 5,
+        "x": 0,
+        "y": -1,
+        "sha256": "822b1fd239afc2d91b079307e3daa5440ba2094a0f2f5f5bb49599e195c609fa",
+        "bytes": 6988
+      },
+      {
+        "layer": "photo",
+        "z": 5,
+        "x": -1,
+        "y": 0,
+        "sha256": "f365cb1e82165bf7a56be2e3b414b1e756269f3f5f2419aada4e0747f05f74cd",
+        "bytes": 4841
+      },
+      {
+        "layer": "photo",
+        "z": 5,
+        "x": 0,
+        "y": 0,
+        "sha256": "0db4f7c8addb271dc7028d05cfe966660127eaa03b5a306291d965158b3683c8",
+        "bytes": 4741
+      },
+      {
+        "layer": "photo",
+        "z": 4,
+        "x": -1,
+        "y": -1,
+        "sha256": "cb5a19fd5dc81a42384ca35f41dd2e7072c78d536f3f17dd8ccf841a18e80df1",
+        "bytes": 2197
+      },
+      {
+        "layer": "photo",
+        "z": 4,
+        "x": 0,
+        "y": -1,
+        "sha256": "a16f825380c9cc6631144fc04a782bf1791eba0a6e4a02497625cd20970afe08",
+        "bytes": 2201
+      },
+      {
+        "layer": "photo",
+        "z": 4,
+        "x": -1,
+        "y": 0,
+        "sha256": "4d239d611da66291181fbafc4db3688467b090edfcb15d2be483be5731c2d04c",
+        "bytes": 1589
+      },
+      {
+        "layer": "photo",
+        "z": 4,
+        "x": 0,
+        "y": 0,
+        "sha256": "4d228ef85881885db564f3f61662aa5f14e6a7b91ab9a36ccb1e0dcf4eab5297",
+        "bytes": 1547
+      },
+      {
+        "layer": "photo",
+        "z": 3,
+        "x": -1,
+        "y": -1,
+        "sha256": "9d3ff8249bdc5b34b4aa2404a3940e4fea6154dfec4aa4d0d79eb98cfcfa74ac",
+        "bytes": 843
+      },
+      {
+        "layer": "photo",
+        "z": 3,
+        "x": 0,
+        "y": -1,
+        "sha256": "1b3d7c9db23505e73d42961491d7ba27ecd33585039a851f179d71f881137454",
+        "bytes": 820
+      },
+      {
+        "layer": "photo",
+        "z": 3,
+        "x": -1,
+        "y": 0,
+        "sha256": "45d087addd9e5d43e11728997ac71a77ab15d038d4b54ae85494f80d9e201ce9",
+        "bytes": 687
+      },
+      {
+        "layer": "photo",
+        "z": 3,
+        "x": 0,
+        "y": 0,
+        "sha256": "864408fae3ca842095db1b0d4da1d84487e722035fc8a0de71c4e255eb2e3ad3",
+        "bytes": 667
+      },
+      {
+        "layer": "photo",
+        "z": 2,
+        "x": -1,
+        "y": -1,
+        "sha256": "6ae2824ddf73f36b86a3d491a56e5619cc95655b4f865700b807143d231a6958",
+        "bytes": 524
+      },
+      {
+        "layer": "photo",
+        "z": 2,
+        "x": 0,
+        "y": -1,
+        "sha256": "166c899ad1795ad43a9d231abd7e0e56a5bb13b94d9152b9950f3b0be16dd76f",
+        "bytes": 497
+      },
+      {
+        "layer": "photo",
+        "z": 2,
+        "x": -1,
+        "y": 0,
+        "sha256": "2fd60290c814f5fb71992b49695b2c3b2372ad6070a8c925daa5c5601aa845e4",
+        "bytes": 452
+      },
+      {
+        "layer": "photo",
+        "z": 2,
+        "x": 0,
+        "y": 0,
+        "sha256": "141c8f3cc99540be9157a6e0e3a4588efeb73b5af1a0cf71f2e106ff2a2a63bb",
+        "bytes": 435
+      }
+    ],
+    "nativeMae": [
+      {
+        "x": -2,
+        "y": -4,
+        "mae": 4.064043680826823
+      },
+      {
+        "x": -1,
+        "y": -4,
+        "mae": 4.3421630859375
+      },
+      {
+        "x": -2,
+        "y": -3,
+        "mae": 3.8535448710123696
+      },
+      {
+        "x": -1,
+        "y": -3,
+        "mae": 4.15310796101888
+      },
+      {
+        "x": 0,
+        "y": -4,
+        "mae": 4.3366241455078125
+      },
+      {
+        "x": 1,
+        "y": -4,
+        "mae": 4.167666117350261
+      },
+      {
+        "x": 0,
+        "y": -3,
+        "mae": 3.931072235107422
+      },
+      {
+        "x": 1,
+        "y": -3,
+        "mae": 3.6219520568847656
+      },
+      {
+        "x": -4,
+        "y": -2,
+        "mae": 3.1720186869303384
+      },
+      {
+        "x": -3,
+        "y": -2,
+        "mae": 3.617212931315104
+      },
+      {
+        "x": -4,
+        "y": -1,
+        "mae": 3.248967488606771
+      },
+      {
+        "x": -3,
+        "y": -1,
+        "mae": 3.6880200703938804
+      },
+      {
+        "x": -2,
+        "y": -2,
+        "mae": 3.8174260457356772
+      },
+      {
+        "x": -1,
+        "y": -2,
+        "mae": 3.7688929239908853
+      },
+      {
+        "x": -2,
+        "y": -1,
+        "mae": 3.6457252502441406
+      },
+      {
+        "x": -1,
+        "y": -1,
+        "mae": 2.6446863810221353
+      },
+      {
+        "x": 0,
+        "y": -2,
+        "mae": 3.7023328145345054
+      },
+      {
+        "x": 1,
+        "y": -2,
+        "mae": 3.696863810221354
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "mae": 3.3122711181640625
+      },
+      {
+        "x": 1,
+        "y": -1,
+        "mae": 3.9230728149414062
+      },
+      {
+        "x": 2,
+        "y": -2,
+        "mae": 3.966461181640625
+      },
+      {
+        "x": 3,
+        "y": -2,
+        "mae": 3.7811915079752603
+      },
+      {
+        "x": 2,
+        "y": -1,
+        "mae": 3.592108408610026
+      },
+      {
+        "x": 3,
+        "y": -1,
+        "mae": 3.6282030741373696
+      },
+      {
+        "x": -4,
+        "y": 0,
+        "mae": 3.5940259297688804
+      },
+      {
+        "x": -3,
+        "y": 0,
+        "mae": 3.545673370361328
+      },
+      {
+        "x": -4,
+        "y": 1,
+        "mae": 3.4973297119140625
+      },
+      {
+        "x": -3,
+        "y": 1,
+        "mae": 2.905567169189453
+      },
+      {
+        "x": -2,
+        "y": 0,
+        "mae": 3.7473538716634116
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "mae": 3.513891855875651
+      },
+      {
+        "x": -2,
+        "y": 1,
+        "mae": 3.693537394205729
+      },
+      {
+        "x": -1,
+        "y": 1,
+        "mae": 3.6203091939290366
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "mae": 3.616680145263672
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "mae": 3.949560801188151
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "mae": 3.840745290120443
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "mae": 3.1278597513834634
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "mae": 3.712212880452474
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "mae": 3.2781219482421875
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "mae": 3.645172119140625
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "mae": 3.750443776448568
+      }
+    ],
+    "seams": [
+      {
+        "from": [
+          -2,
+          -4
+        ],
+        "to": [
+          -1,
+          -4
+        ],
+        "edgeMae": 13.174479166666659,
+        "threshold": 37.493164062500014,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -4
+        ],
+        "to": [
+          -2,
+          -3
+        ],
+        "edgeMae": 18.990234374999996,
+        "threshold": 47.42871093750003,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -4
+        ],
+        "to": [
+          0,
+          -4
+        ],
+        "edgeMae": 10.767578125000004,
+        "threshold": 27.640625,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -4
+        ],
+        "to": [
+          -1,
+          -3
+        ],
+        "edgeMae": 10.977213541666657,
+        "threshold": 24.66796875000003,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -3
+        ],
+        "to": [
+          -1,
+          -3
+        ],
+        "edgeMae": 13.66796875000001,
+        "threshold": 34.75,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -3
+        ],
+        "to": [
+          -2,
+          -2
+        ],
+        "edgeMae": 12.533854166666655,
+        "threshold": 26.86328125,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -3
+        ],
+        "to": [
+          0,
+          -3
+        ],
+        "edgeMae": 9.49609375,
+        "threshold": 24.470703125000025,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -3
+        ],
+        "to": [
+          -1,
+          -2
+        ],
+        "edgeMae": 14.35677083333335,
+        "threshold": 29.615234375,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -4
+        ],
+        "to": [
+          1,
+          -4
+        ],
+        "edgeMae": 11.982421875000014,
+        "threshold": 21.555664062500007,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -4
+        ],
+        "to": [
+          0,
+          -3
+        ],
+        "edgeMae": 13.968749999999988,
+        "threshold": 26.792968750000014,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          -4
+        ],
+        "to": [
+          1,
+          -3
+        ],
+        "edgeMae": 8.459635416666673,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -3
+        ],
+        "to": [
+          1,
+          -3
+        ],
+        "edgeMae": 15.61848958333334,
+        "threshold": 33.68847656249998,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -3
+        ],
+        "to": [
+          0,
+          -2
+        ],
+        "edgeMae": 10.06380208333335,
+        "threshold": 22.634765624999993,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          -3
+        ],
+        "to": [
+          1,
+          -2
+        ],
+        "edgeMae": 10.134114583333341,
+        "threshold": 20.946289062500004,
+        "passed": true
+      },
+      {
+        "from": [
+          -4,
+          -2
+        ],
+        "to": [
+          -3,
+          -2
+        ],
+        "edgeMae": 11.05013020833335,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -4,
+          -2
+        ],
+        "to": [
+          -4,
+          -1
+        ],
+        "edgeMae": 7.88997395833335,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -3,
+          -2
+        ],
+        "to": [
+          -2,
+          -2
+        ],
+        "edgeMae": 11.442708333333336,
+        "threshold": 23.646484374999993,
+        "passed": true
+      },
+      {
+        "from": [
+          -3,
+          -2
+        ],
+        "to": [
+          -3,
+          -1
+        ],
+        "edgeMae": 12.828125,
+        "threshold": 28.234375,
+        "passed": true
+      },
+      {
+        "from": [
+          -4,
+          -1
+        ],
+        "to": [
+          -3,
+          -1
+        ],
+        "edgeMae": 9.077473958333337,
+        "threshold": 22.9775390625,
+        "passed": true
+      },
+      {
+        "from": [
+          -4,
+          -1
+        ],
+        "to": [
+          -4,
+          0
+        ],
+        "edgeMae": 10.58854166666667,
+        "threshold": 23.475585937500014,
+        "passed": true
+      },
+      {
+        "from": [
+          -3,
+          -1
+        ],
+        "to": [
+          -2,
+          -1
+        ],
+        "edgeMae": 10.845052083333341,
+        "threshold": 20.564453125000004,
+        "passed": true
+      },
+      {
+        "from": [
+          -3,
+          -1
+        ],
+        "to": [
+          -3,
+          0
+        ],
+        "edgeMae": 9.749999999999988,
+        "threshold": 20.66601562499999,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -2
+        ],
+        "to": [
+          -1,
+          -2
+        ],
+        "edgeMae": 7.9713541666666705,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -2
+        ],
+        "to": [
+          -2,
+          -1
+        ],
+        "edgeMae": 12.695963541666627,
+        "threshold": 28.677734374999986,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -2
+        ],
+        "to": [
+          0,
+          -2
+        ],
+        "edgeMae": 10.729817708333327,
+        "threshold": 21.389648437499986,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -2
+        ],
+        "to": [
+          -1,
+          -1
+        ],
+        "edgeMae": 11.07552083333333,
+        "threshold": 23.468750000000004,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -1
+        ],
+        "to": [
+          -1,
+          -1
+        ],
+        "edgeMae": 7.86653645833334,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          -1
+        ],
+        "to": [
+          -2,
+          0
+        ],
+        "edgeMae": 11.998697916666663,
+        "threshold": 25.451171874999975,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -1
+        ],
+        "to": [
+          0,
+          -1
+        ],
+        "edgeMae": 3.190104166666664,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          -1
+        ],
+        "to": [
+          -1,
+          0
+        ],
+        "edgeMae": 8.249348958333341,
+        "threshold": 21.286132812500007,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -2
+        ],
+        "to": [
+          1,
+          -2
+        ],
+        "edgeMae": 7.6777343750000195,
+        "threshold": 23.370117187500004,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -2
+        ],
+        "to": [
+          0,
+          -1
+        ],
+        "edgeMae": 9.312499999999993,
+        "threshold": 20.5,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          -2
+        ],
+        "to": [
+          2,
+          -2
+        ],
+        "edgeMae": 16.18359375,
+        "threshold": 32.40722656249999,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          -2
+        ],
+        "to": [
+          1,
+          -1
+        ],
+        "edgeMae": 9.246744791666679,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -1
+        ],
+        "to": [
+          1,
+          -1
+        ],
+        "edgeMae": 13.67057291666665,
+        "threshold": 32.085937499999986,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          -1
+        ],
+        "to": [
+          0,
+          0
+        ],
+        "edgeMae": 8.001953125000002,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          -1
+        ],
+        "to": [
+          2,
+          -1
+        ],
+        "edgeMae": 8.552734375000005,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          -1
+        ],
+        "to": [
+          1,
+          0
+        ],
+        "edgeMae": 12.806640625000005,
+        "threshold": 27.567382812500004,
+        "passed": true
+      },
+      {
+        "from": [
+          2,
+          -2
+        ],
+        "to": [
+          3,
+          -2
+        ],
+        "edgeMae": 9.545572916666679,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          2,
+          -2
+        ],
+        "to": [
+          2,
+          -1
+        ],
+        "edgeMae": 10.210937500000016,
+        "threshold": 25.2783203125,
+        "passed": true
+      },
+      {
+        "from": [
+          3,
+          -2
+        ],
+        "to": [
+          3,
+          -1
+        ],
+        "edgeMae": 10.06575520833333,
+        "threshold": 21.9150390625,
+        "passed": true
+      },
+      {
+        "from": [
+          2,
+          -1
+        ],
+        "to": [
+          3,
+          -1
+        ],
+        "edgeMae": 18.464192708333318,
+        "threshold": 35.265624999999986,
+        "passed": true
+      },
+      {
+        "from": [
+          2,
+          -1
+        ],
+        "to": [
+          2,
+          0
+        ],
+        "edgeMae": 9.336588541666679,
+        "threshold": 23.559570312499993,
+        "passed": true
+      },
+      {
+        "from": [
+          3,
+          -1
+        ],
+        "to": [
+          3,
+          0
+        ],
+        "edgeMae": 5.183593750000013,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -4,
+          0
+        ],
+        "to": [
+          -3,
+          0
+        ],
+        "edgeMae": 9.819661458333336,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -4,
+          0
+        ],
+        "to": [
+          -4,
+          1
+        ],
+        "edgeMae": 13.958333333333337,
+        "threshold": 31.800781250000004,
+        "passed": true
+      },
+      {
+        "from": [
+          -3,
+          0
+        ],
+        "to": [
+          -2,
+          0
+        ],
+        "edgeMae": 10.394531250000009,
+        "threshold": 20.79296875,
+        "passed": true
+      },
+      {
+        "from": [
+          -3,
+          0
+        ],
+        "to": [
+          -3,
+          1
+        ],
+        "edgeMae": 8.775390625,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -4,
+          1
+        ],
+        "to": [
+          -3,
+          1
+        ],
+        "edgeMae": 17.070312500000014,
+        "threshold": 32.16308593749999,
+        "passed": true
+      },
+      {
+        "from": [
+          -3,
+          1
+        ],
+        "to": [
+          -2,
+          1
+        ],
+        "edgeMae": 10.205078124999993,
+        "threshold": 23.565429687500004,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          0
+        ],
+        "to": [
+          -1,
+          0
+        ],
+        "edgeMae": 13.246744791666632,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          0
+        ],
+        "to": [
+          -2,
+          1
+        ],
+        "edgeMae": 10.024088541666654,
+        "threshold": 22.698242187499993,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          0
+        ],
+        "to": [
+          0,
+          0
+        ],
+        "edgeMae": 10.723307291666647,
+        "threshold": 20.871093750000014,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          0
+        ],
+        "to": [
+          -1,
+          1
+        ],
+        "edgeMae": 6.2194010416666625,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          -2,
+          1
+        ],
+        "to": [
+          -1,
+          1
+        ],
+        "edgeMae": 12.445312500000007,
+        "threshold": 32.07031249999999,
+        "passed": true
+      },
+      {
+        "from": [
+          -1,
+          1
+        ],
+        "to": [
+          0,
+          1
+        ],
+        "edgeMae": 8.824218750000014,
+        "threshold": 24.549804687499982,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          1,
+          0
+        ],
+        "edgeMae": 11.772135416666659,
+        "threshold": 25.50878906250001,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          0,
+          1
+        ],
+        "edgeMae": 12.131510416666645,
+        "threshold": 28.521484374999996,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          0
+        ],
+        "to": [
+          2,
+          0
+        ],
+        "edgeMae": 16.146484374999986,
+        "threshold": 25.55273437500001,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          0
+        ],
+        "to": [
+          1,
+          1
+        ],
+        "edgeMae": 17.298177083333346,
+        "threshold": 41.83593749999995,
+        "passed": true
+      },
+      {
+        "from": [
+          0,
+          1
+        ],
+        "to": [
+          1,
+          1
+        ],
+        "edgeMae": 10.074869791666679,
+        "threshold": 20,
+        "passed": true
+      },
+      {
+        "from": [
+          1,
+          1
+        ],
+        "to": [
+          2,
+          1
+        ],
+        "edgeMae": 11.727213541666668,
+        "threshold": 26.879882812500007,
+        "passed": true
+      },
+      {
+        "from": [
+          2,
+          0
+        ],
+        "to": [
+          3,
+          0
+        ],
+        "edgeMae": 13.94921875000002,
+        "threshold": 27.214843749999993,
+        "passed": true
+      },
+      {
+        "from": [
+          2,
+          0
+        ],
+        "to": [
+          2,
+          1
+        ],
+        "edgeMae": 11.042317708333329,
+        "threshold": 23.366210937500007,
+        "passed": true
+      },
+      {
+        "from": [
+          3,
+          0
+        ],
+        "to": [
+          3,
+          1
+        ],
+        "edgeMae": 12.242838541666684,
+        "threshold": 28.9169921875,
+        "passed": true
+      },
+      {
+        "from": [
+          2,
+          1
+        ],
+        "to": [
+          3,
+          1
+        ],
+        "edgeMae": 11.697265624999988,
+        "threshold": 25.510742187499993,
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      {
+        "name": "overview",
+        "path": "docs/bologna-materials-viewer-overview.png",
+        "sha256": "d0b44808c717c720a4d1142f2e428c4c7fee724745350d777d3940a186ea7e77",
+        "bytes": 1450972,
+        "pose": {
+          "x": 0.5,
+          "y": 0.4921875,
+          "zoom": 13.653333333333334,
+          "hash": "#@0,-512,13.65"
+        }
+      },
+      {
+        "name": "medium",
+        "path": "docs/bologna-materials-viewer-medium.png",
+        "sha256": "d2016b88562526a1f762fc0eaa2abee13987dbc1cb11e4879c0d71e5e7911090",
+        "bytes": 1866249,
+        "pose": {
+          "x": 0.49755859375,
+          "y": 0.4957275390625,
+          "zoom": 31.50769230769231,
+          "hash": "#@-160,-280,31.51"
+        }
+      },
+      {
+        "name": "close",
+        "path": "docs/bologna-materials-viewer-close.png",
+        "sha256": "a43dc43e837e4cdc70ccfa4a5ee6d883c96d1a0c612a61ae26458eb1513e8e90",
+        "bytes": 1069479,
+        "pose": {
+          "x": 0.49481201171875,
+          "y": 0.497711181640625,
+          "zoom": 81.92,
+          "hash": "#@-340,-150,81.92"
+        }
+      },
+      {
+        "name": "touch",
+        "path": "docs/bologna-materials-viewer-touch.png",
+        "sha256": "76bdb9775da26122d5b3c8d76e25775005706a7dafc11f4cfd75c3980b3b0e0d",
+        "bytes": 425096
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "failed": [],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:4376/bologna",
+        "status": 200,
+        "bytes": 6989
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/world.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 3288
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/tiles-map.248896e2d2.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 1448
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/borders.97d170e155.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 2
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/preview/bologna-land.77029a1b8e.avif",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 21384
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/components/MapPage.astro?astro&type=style&index=0&lang.css",
+        "status": 200,
+        "bytes": 4058
+      },
+      {
+        "url": "http://127.0.0.1:4376/@vite/client",
+        "status": 200,
+        "bytes": 337692
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/components/MapPage.astro?astro&type=script&index=0&lang.ts",
+        "status": 200,
+        "bytes": 490
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/node_modules/vite/dist/client/env.mjs",
+        "status": 200,
+        "bytes": 4010
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/scripts/map.ts",
+        "status": 200,
+        "bytes": 58185
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/pipeline/src/camera.ts",
+        "status": 200,
+        "bytes": 18739
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/pipeline/src/places.ts",
+        "status": 200,
+        "bytes": 18898
+      },
+      {
+        "url": "http://127.0.0.1:4376/node_modules/.vite/deps/openseadragon.js?v=1ed02bd2",
+        "status": 200,
+        "bytes": 3321905
+      },
+      {
+        "url": "http://127.0.0.1:4376/node_modules/.vite/deps/rolldown-runtime-B8NLbhFH.js?v=1ed02bd2",
+        "status": 200,
+        "bytes": 1264
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/-1/-1.avif?v=6145662b7a",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 524
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/0/-1.avif?v=21319aa01a",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 497
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/-1/0.avif?v=0fbe1d322e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 452
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/0/0.avif?v=6c00d74f37",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 435
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/-1/-1.avif?v=19a1e27236",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 843
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/0/-1.avif?v=66071bfb4e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 820
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/-1/0.avif?v=786cdf4343",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 687
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/0/0.avif?v=c8fe893a0e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 667
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/-1/-1.avif?v=2a5fce634f",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 2197
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/0/-1.avif?v=dbbc4b1038",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 2201
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/-1/0.avif?v=d9af67c0d3",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 1589
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/0/0.avif?v=5e1d101d8e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 1547
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/-1/-1.avif?v=afb85a81a6",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 7037
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/0/-1.avif?v=1a303f0f0f",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 6988
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/-1/0.avif?v=bb9a27bebb",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 4841
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/0/0.avif?v=5c026378a2",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 4741
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/-1/-1.avif?v=9359fe5852",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 26737
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/0/-1.avif?v=74e97bfe74",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 26610
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/-1/0.avif?v=0424c44d3c",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 17181
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/0/0.avif?v=7117af36ce",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 17152
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/-1/-1.avif?v=ca1ef48d1f",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 29052
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/-1/-2.avif?v=28e9adbc4b",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 34034
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/-2/-1.avif?v=df18a9139b",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 29537
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/0/-1.avif?v=d679fc5b92",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 30082
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/0/-2.avif?v=a30721a22b",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 33320
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/-1/0.avif?v=f13d966755",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 31271
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/-2/0.avif?v=160d3d0114",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 30099
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/0/0.avif?v=0f4bb7edca",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 30208
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/-1/-1.avif?v=f6f2dc0745",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 15813
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/-1/0.avif?v=668ebcb9ee",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 22429
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/-2/-1.avif?v=6f472ae2e0",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 23046
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/-2/0.avif?v=10940dbc1b",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 23101
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/0/-1.avif?v=8df60274e3",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 20129
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/0/0.avif?v=374c4cb065",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 22956
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/bologna",
+        "status": 200,
+        "bytes": 6989
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/world.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 3288
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/tiles-map.248896e2d2.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 1448
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/borders.97d170e155.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 2
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/preview/bologna-land.77029a1b8e.avif",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 21384
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/components/MapPage.astro?astro&type=script&index=0&lang.ts",
+        "status": 200,
+        "bytes": 490
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/components/MapPage.astro?astro&type=style&index=0&lang.css",
+        "status": 200,
+        "bytes": 4058
+      },
+      {
+        "url": "http://127.0.0.1:4376/@vite/client",
+        "status": 200,
+        "bytes": 337692
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/node_modules/vite/dist/client/env.mjs",
+        "status": 200,
+        "bytes": 4010
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/scripts/map.ts",
+        "status": 200,
+        "bytes": 58185
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/pipeline/src/camera.ts",
+        "status": 200,
+        "bytes": 18739
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/pipeline/src/places.ts",
+        "status": 200,
+        "bytes": 18898
+      },
+      {
+        "url": "http://127.0.0.1:4376/node_modules/.vite/deps/openseadragon.js?v=1ed02bd2",
+        "status": 200,
+        "bytes": 3321905
+      },
+      {
+        "url": "http://127.0.0.1:4376/node_modules/.vite/deps/rolldown-runtime-B8NLbhFH.js?v=1ed02bd2",
+        "status": 200,
+        "bytes": 1264
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/-1/-1.avif?v=6145662b7a",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 524
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/-1/0.avif?v=0fbe1d322e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 452
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/-1/-1.avif?v=19a1e27236",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 843
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/-1/0.avif?v=786cdf4343",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 687
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/-1/-1.avif?v=2a5fce634f",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 2197
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/-1/0.avif?v=d9af67c0d3",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 1589
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/-1/-1.avif?v=afb85a81a6",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 7037
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/-1/0.avif?v=bb9a27bebb",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 4841
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/-1/-1.avif?v=9359fe5852",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 26737
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/-1/0.avif?v=0424c44d3c",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 17181
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/-1/-1.avif?v=ca1ef48d1f",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 29052
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/7/-1/0.avif?v=f13d966755",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 31271
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/-1/-1.avif?v=f6f2dc0745",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 15813
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/-1/0.avif?v=668ebcb9ee",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 22429
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/-2/-1.avif?v=6f472ae2e0",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 23046
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/8/-2/0.avif?v=10940dbc1b",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 23101
+      },
+      {
+        "url": "http://127.0.0.1:4376/bologna?at=44.4938,11.343,0.5",
+        "status": 200,
+        "bytes": 6989
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/world.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 3288
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/tiles-map.248896e2d2.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 1448
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/data/borders.97d170e155.json",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 2
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/preview/bologna-port.8297b91b5a.avif",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 8980
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/components/MapPage.astro?astro&type=style&index=0&lang.css",
+        "status": 200,
+        "bytes": 4058
+      },
+      {
+        "url": "http://127.0.0.1:4376/@vite/client",
+        "status": 200,
+        "bytes": 337692
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/components/MapPage.astro?astro&type=script&index=0&lang.ts",
+        "status": 200,
+        "bytes": 490
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/node_modules/vite/dist/client/env.mjs",
+        "status": 200,
+        "bytes": 4010
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/src/scripts/map.ts",
+        "status": 200,
+        "bytes": 58185
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/pipeline/src/camera.ts",
+        "status": 200,
+        "bytes": 18739
+      },
+      {
+        "url": "http://127.0.0.1:4376/@fs/home/jacopo/projects/isometricworld/pipeline/src/places.ts",
+        "status": 200,
+        "bytes": 18898
+      },
+      {
+        "url": "http://127.0.0.1:4376/node_modules/.vite/deps/openseadragon.js?v=1ed02bd2",
+        "status": 200,
+        "bytes": 3321905
+      },
+      {
+        "url": "http://127.0.0.1:4376/node_modules/.vite/deps/rolldown-runtime-B8NLbhFH.js?v=1ed02bd2",
+        "status": 200,
+        "bytes": 1264
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/-1/-1.avif?v=6145662b7a",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 524
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/0/-1.avif?v=21319aa01a",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 497
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/-1/0.avif?v=0fbe1d322e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 452
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/2/0/0.avif?v=6c00d74f37",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 435
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/0/-1.avif?v=66071bfb4e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 820
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/-1/-1.avif?v=19a1e27236",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 843
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/-1/0.avif?v=786cdf4343",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 687
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/3/0/0.avif?v=c8fe893a0e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 667
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/-1/-1.avif?v=2a5fce634f",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 2197
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/0/-1.avif?v=dbbc4b1038",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 2201
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/-1/0.avif?v=d9af67c0d3",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 1589
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/4/0/0.avif?v=5e1d101d8e",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 1547
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/-1/-1.avif?v=afb85a81a6",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 7037
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/0/-1.avif?v=1a303f0f0f",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 6988
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/-1/0.avif?v=bb9a27bebb",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 4841
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/5/0/0.avif?v=5c026378a2",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 4741
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/-1/-1.avif?v=9359fe5852",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 26737
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/0/-1.avif?v=74e97bfe74",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 26610
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/-1/0.avif?v=0424c44d3c",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 17181
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/regions/bologna/tiles/map/6/0/0.avif?v=7117af36ce",
+        "status": 200,
+        "source": "local-cache",
+        "bytes": 17152
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      },
+      {
+        "url": "http://127.0.0.1:4376/favicon.svg",
+        "status": 200,
+        "bytes": 829
+      }
+    ],
+    "receivedBodyBytes": 12233575,
+    "physicalTouchDevice": "NOT_TESTED; Chrome CDP emulation only",
+    "url": "http://127.0.0.1:4376/bologna",
+    "preservedFiles": 2181,
+    "humanVisualAcceptance": "PENDING"
+  },
+  "engineering": {
+    "results": [
+      {
+        "name": "pipeline-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "tests": null,
+        "command": [
+          "node_modules/.bin/tsc",
+          "--noEmit",
+          "-p",
+          "pipeline"
+        ],
+        "log": "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/pipeline-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "web-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "tests": null,
+        "command": [
+          "node_modules/.bin/tsc",
+          "--noEmit",
+          "-p",
+          "web"
+        ],
+        "log": "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/web-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "materials-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "tests": null,
+        "command": [
+          "node_modules/.bin/tsc",
+          "--noEmit",
+          "--target",
+          "es2022",
+          "--module",
+          "esnext",
+          "--moduleResolution",
+          "bundler",
+          "--allowImportingTsExtensions",
+          "--strict",
+          "--skipLibCheck",
+          "--types",
+          "node",
+          "--lib",
+          "ES2023,DOM,DOM.Iterable",
+          "docs/bologna-materials-check.ts",
+          "docs/bologna-materials-common.ts",
+          "docs/bologna-materials-prepare.ts",
+          "docs/bologna-materials-probe.ts",
+          "docs/bologna-materials-tiles.ts",
+          "docs/bologna-materials-viewer.ts",
+          "docs/bologna-materials-visuals.ts",
+          "docs/bologna-materials.test.ts"
+        ],
+        "log": "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/materials-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "regressions-and-materials",
+        "status": "PASS",
+        "exitCode": 0,
+        "tests": 168,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "--test",
+          "--test-reporter=spec",
+          "--test-skip-pattern=^(new manifest and staged references validate; dry-run cannot start Codex|new execution validates without changing or reopening prior evidence|canonical preflight revalidates four source images and all old pins without HTTP|read-only preflight validates all preservation pins and does not mutate input files|preflight runs with Node filesystem writes and child-process execution forbidden|even hash-matched approval cannot bypass unverified native tool-call cap|all historical source, painting and production artifacts remain pinned)$",
+          "pipeline/src/bologna.test.ts",
+          "pipeline/src/bologna-architecture.test.ts",
+          "pipeline/src/bologna-fidelity.test.ts",
+          "docs/bologna-coverage-qa.test.ts",
+          "docs/bologna-architecture-qa.test.ts",
+          "docs/bologna-viewer.test.ts",
+          "docs/bologna-paint.test.ts",
+          "docs/bologna-paint-api.test.ts",
+          "docs/bologna-paint-codex.test.ts",
+          "docs/bologna-paint-codex-recovery.test.ts",
+          "docs/bologna-paint-offline-qa.test.ts",
+          "docs/bologna-roof-qa.test.ts",
+          "docs/bologna-materials.test.ts"
+        ],
+        "log": "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/regressions-and-materials.log",
+        "sha256": "1038ec792dad4c96b457b1991f379dd69d3c14a280f07d927665c92f680c1027"
+      },
+      {
+        "name": "diff-check",
+        "status": "PASS",
+        "exitCode": 0,
+        "tests": null,
+        "command": [
+          "git",
+          "diff",
+          "--check"
+        ],
+        "log": "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/diff-check.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "exemptions": [
+      "new manifest and staged references validate; dry-run cannot start Codex",
+      "new execution validates without changing or reopening prior evidence",
+      "canonical preflight revalidates four source images and all old pins without HTTP",
+      "read-only preflight validates all preservation pins and does not mutate input files",
+      "preflight runs with Node filesystem writes and child-process execution forbidden",
+      "even hash-matched approval cannot bypass unverified native tool-call cap",
+      "all historical source, painting and production artifacts remain pinned"
+    ],
+    "exemptionReasons": [
+      "Two consumed-root positive tests are inapplicable; negative one-shot guards remain selected.",
+      "Five old whole-checkpoint preflights require historical renderer/ground/render.ts source bytes. Those three source edits are intentional for P1; frozen data/docs still verify via current preservation gate. No old manifest/hash is modified."
+    ],
+    "preservedFiles": 2181,
+    "astroBuild": "NOT_TESTED: LOCAL_MAP_ROOT is intentionally dev-only; build would require disabling the local-only guard. No production build/fallback requested."
+  },
+  "preservation": {
+    "initialPaths": 2184,
+    "protectedUnchanged": 2181,
+    "intentionalSourceChanges": [
+      {
+        "path": "pipeline/page/renderer.ts",
+        "before": {
+          "sha256": "11127c422016a23cd6b10bce7153483ded83975f07cadd16895bc7a5efbb923b",
+          "bytes": 58675
+        },
+        "after": {
+          "sha256": "1740c33fe6327f7f96790c88f3c019032c94737b0d9961c9bff63d13fcdb2f6a",
+          "bytes": 61436
+        },
+        "reason": "Intentional opt-in material integration; historical source snapshot retained by Git HEAD"
+      },
+      {
+        "path": "pipeline/page/ground.ts",
+        "before": {
+          "sha256": "9de88d52175646e5ab600498a588aeb9b9bd11560a2020b7b664331a8077d5f9",
+          "bytes": 14644
+        },
+        "after": {
+          "sha256": "085e8b20ebf7e029ca51ed622eec82d5270845b04279516671fdfb73bb90c692",
+          "bytes": 15844
+        },
+        "reason": "Intentional opt-in material integration; historical source snapshot retained by Git HEAD"
+      },
+      {
+        "path": "pipeline/src/render.ts",
+        "before": {
+          "sha256": "577245c17297bfd454888cedd02a86d75784d22b057153e2dd4c944659e7b1a4",
+          "bytes": 6645
+        },
+        "after": {
+          "sha256": "713c07ee277c63c948cb5b5759b7d916f6565baedad3aea2c42a7378d019023b",
+          "bytes": 7263
+        },
+        "reason": "Intentional opt-in material integration; historical source snapshot retained by Git HEAD"
+      }
+    ],
+    "allPreviousDataAndProofsUnchanged": true
+  },
+  "resources": {
+    "newSharedBuildingMaterials": 2,
+    "newThreeImageTextures": 0,
+    "reusedCpuPavingPattern": {
+      "width": 64,
+      "height": 32,
+      "rgbaBytes": 8192
+    },
+    "plasterVariants": 6,
+    "renderedMaterialInstances": 4,
+    "liveTextures": 3,
+    "shaderProgramsCandidate": 6,
+    "sourceColorBytes": 12635514,
+    "candidateColorBytes": 15237210,
+    "candidateHeightBytes": 694451,
+    "exportPyramidFiles": 140,
+    "exportRegionFiles": 146
+  },
+  "timings": {
+    "render-full.log": {
+      "birth": "2026-11-21T16:49:19.795Z",
+      "lastWrite": "2026-11-21T16:49:48.121Z",
+      "spanMs": 28326.5498046875,
+      "basis": "Observed CLI tee-log creation to last write; approximate command span, not a calibrated benchmark"
+    },
+    "render-final.log": {
+      "birth": "2026-11-21T16:54:26.593Z",
+      "lastWrite": "2026-11-21T16:55:00.654Z",
+      "spanMs": 34061.283203125,
+      "basis": "Observed CLI tee-log creation to last write; approximate command span, not a calibrated benchmark"
+    },
+    "export.log": {
+      "birth": "2026-11-21T16:58:05.371Z",
+      "lastWrite": "2026-11-21T16:58:31.351Z",
+      "spanMs": 25980.50244140625,
+      "basis": "Observed CLI tee-log creation to last write; approximate command span, not a calibrated benchmark"
+    }
+  },
+  "physicalMobileDevice": "NOT_TESTED; CDP touch emulation passed",
+  "fullOtherCityRerenders": "NOT_TESTED; other city datasets not invoked, opt-in tests and exact normal Bologna control passed",
+  "productionBuild": "NOT_TESTED: local-map guard is intentionally dev-only; no fallback to production for a build",
+  "candidateOnlyNotice": "world.localPreview.areaTitles changed after backing up unlabelled export metadata; viewer code unchanged",
+  "newProviderImageRequests": 0,
+  "aiPaintingRegistered": false,
+  "commits": 0,
+  "publishing": 0,
+  "followUpsStarted": false
+}

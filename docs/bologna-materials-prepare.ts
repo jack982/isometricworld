@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import { cpSync, existsSync, mkdirSync, readdirSync } from "node:fs";
+import { abs, ALLOWED, CANDIDATE, inventory, pin, read, ROOT, save, SOURCE, verify } from "./bologna-materials-common.ts";
+assert.equal(process.version,"v24.22.3");assert(!existsSync(abs(ROOT)),"PRESERVE_EXISTING_MATERIALS_ROOT");
+const previous=read("data/bo-006p0/preservation.json").files,roof=read("docs/bologna-roof-checksums.json").files;verify(previous);verify(roof);
+const files={...previous,...roof,...inventory(["data/bo-005p-viewer","docs/bologna-roof-checksums.json","pipeline/page","pipeline/src/render.ts","README.md","ATTRIBUTION.md"])};
+const m=read(SOURCE+"/manifest.json");assert.equal(m.camera.region,"bologna");assert.equal(m.tiles.length,10);
+mkdirSync(abs(ROOT));save(ROOT+"/preservation.json",{files,intentionalSourceEdits:ALLOWED,baseline:SOURCE,manifest:pin(SOURCE+"/manifest.json"),head:"3f580b2075d3adaa13025a0112a494f1962b7e8a",branch:"feature/bo-006pq-visual-polish",node:process.version});
+mkdirSync(abs(CANDIDATE),{recursive:true});for(const d of ["scene","ground"])cpSync(abs(SOURCE+"/"+d),abs(CANDIDATE+"/"+d),{recursive:true,force:false,errorOnExist:true});cpSync(abs(SOURCE+"/manifest.json"),abs(CANDIDATE+"/manifest.json"),{force:false,errorOnExist:true});
+save(ROOT+"/baseline.json",{source:SOURCE,manifest:m,files:inventory([SOURCE]),expectedColorTiles:10,expectedHeightTiles:10,intentionalBlankCells:[[-2,-2],[1,-2]],existingViewer:"data/bo-005p-viewer/web",newRoot:ROOT});console.log({protectedFiles:Object.keys(files).length,manifest:pin(SOURCE+"/manifest.json"),sourceCopiedWithoutRerender:true});

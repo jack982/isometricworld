@@ -1,0 +1,14 @@
+{
+	"pid": 44008,
+	"port": 4376,
+	"url": "http://127.0.0.1:4376",
+	"urls": {
+		"local": [
+			"http://127.0.0.1:4376/"
+		],
+		"network": [],
+		"networkInterfaceNames": []
+	},
+	"background": true,
+	"startedAt": "2026-11-21T17:02:28.195Z"
+}

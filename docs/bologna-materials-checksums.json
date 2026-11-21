@@ -1,0 +1,1417 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "data/bo-006p1-materials/baseline.json": {
+      "sha256": "cb5ac5fcedd40ab07c4ab42b026466aed32b11f76d12a290c8fc4e0b54ff4ca9",
+      "bytes": 14954
+    },
+    "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/diff-check.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/materials-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/pipeline-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/regressions-and-materials.log": {
+      "sha256": "1038ec792dad4c96b457b1991f379dd69d3c14a280f07d927665c92f680c1027",
+      "bytes": 14832
+    },
+    "data/bo-006p1-materials/checks/2026-11-21T17-08-42.423Z/web-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-006p1-materials/controls/1-height.png": {
+      "sha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+      "bytes": 75502
+    },
+    "data/bo-006p1-materials/controls/1-normal--1_-1.png": {
+      "sha256": "2fd3a01c0ad901ae21cd0b6af759355a524b6058b893a6df3d2e0b895098ba1a",
+      "bytes": 1173612
+    },
+    "data/bo-006p1-materials/controls/2-bologna-early--1_-1.png": {
+      "sha256": "ec7d4b5c4c92a07dc417a666870173c208642ceb813cc73d3b0cecfbc09ea155",
+      "bytes": 1479594
+    },
+    "data/bo-006p1-materials/controls/2-height.png": {
+      "sha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+      "bytes": 75502
+    },
+    "data/bo-006p1-materials/controls/3-bologna-early-0_-1.png": {
+      "sha256": "c656fd93413c842ddfe148b459866810d0f2118d5ac29f5d01eb38137fd78081",
+      "bytes": 1504606
+    },
+    "data/bo-006p1-materials/controls/3-height.png": {
+      "sha256": "e439a7b596ddb7134f8d7508ddaf3f4790e8abaf1c2b2d582e743527cc648fd2",
+      "bytes": 71640
+    },
+    "data/bo-006p1-materials/controls/4-bologna-early--1_-1.png": {
+      "sha256": "ec7d4b5c4c92a07dc417a666870173c208642ceb813cc73d3b0cecfbc09ea155",
+      "bytes": 1479594
+    },
+    "data/bo-006p1-materials/controls/4-height.png": {
+      "sha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+      "bytes": 75502
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/ground/bridge-ends.json": {
+      "sha256": "d5a3fae5822e5b949c5c78f23733c9b7802937a72cff76a96612980e3d18dcb4",
+      "bytes": 1588
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/ground/features.json": {
+      "sha256": "3f65246a3e2a81f4bcec40dca7b3b00197004c0217237f9bf2560ce5912ed241",
+      "bytes": 2220242
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/ground/height.bin": {
+      "sha256": "e0c2f81f77d66881a45701a6b6def1a87a003946afeb1282eb05e5ff82d795aa",
+      "bytes": 908020
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/ground/meta.json": {
+      "sha256": "0917346d3186b526d4c5bee60c8d90598628687ff6bb36e3670638ec698a3276",
+      "bytes": 51
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/-1_-1.png": {
+      "sha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+      "bytes": 75502
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/-1_-2.png": {
+      "sha256": "cd383e262cb5e5d3a02d2a49e5eb97b6462670853f0541021d8c6965a9f73e6b",
+      "bytes": 76568
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/-1_0.png": {
+      "sha256": "825c620ae83a69cf81d69611a2980ae58d77b5d74c1555629be706dac73ba757",
+      "bytes": 67370
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/-2_-1.png": {
+      "sha256": "a94f6f89d7b38d77d610009731aaa42ea03aaabacec46cc4fdcffb4ed217ea8b",
+      "bytes": 63261
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/-2_0.png": {
+      "sha256": "351208014175caa3a73910d75ff5e9a323663084d5ab4588ff8090fed56f18c3",
+      "bytes": 64811
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/0_-1.png": {
+      "sha256": "e439a7b596ddb7134f8d7508ddaf3f4790e8abaf1c2b2d582e743527cc648fd2",
+      "bytes": 71640
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/0_-2.png": {
+      "sha256": "9bddc0911a5cf0325d6e98bcf3c51dd9ea864d4297cba62d4a7827e38f3cad22",
+      "bytes": 71663
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/0_0.png": {
+      "sha256": "30a18e71ae2004ec5ddb629350e30eeb2ec678cd2a6da84e0220c926ed3b234a",
+      "bytes": 67615
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/1_-1.png": {
+      "sha256": "deeffaaa207560561d9241dfd6bf1e444f33abd465b2d62cbe88084844cc30fe",
+      "bytes": 68147
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/height/1_0.png": {
+      "sha256": "3f803457ed6cfa8540d55b57a064e8dd9d9218476ebffa81a6e78007ee796380",
+      "bytes": 67874
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/manifest.json": {
+      "sha256": "68dcf8b9775174ae2606de4fd9342be0b5859b859902b55f3650cdc9950ffc89",
+      "bytes": 3422
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/-1_-1.png": {
+      "sha256": "ec7d4b5c4c92a07dc417a666870173c208642ceb813cc73d3b0cecfbc09ea155",
+      "bytes": 1479594
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/-1_-2.png": {
+      "sha256": "d3e793e0a4d81d8efe0c3ac5c1246af7b0bc9b08844fd2bf17f90df26bcaa538",
+      "bytes": 1648131
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/-1_0.png": {
+      "sha256": "1f4ace468383576cb1a28cb60a319584f1324f5dd7c864718cd59075c56dda34",
+      "bytes": 1523248
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/-2_-1.png": {
+      "sha256": "9d472b3b5600c159de2f425f3764c4d57b24541606baa8de3154ce4ff33ddb39",
+      "bytes": 1457870
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/-2_0.png": {
+      "sha256": "90720a7c7c672bbeb834f977575c192f5f94a0215c5029bcb884745c931e897c",
+      "bytes": 1456663
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/0_-1.png": {
+      "sha256": "c656fd93413c842ddfe148b459866810d0f2118d5ac29f5d01eb38137fd78081",
+      "bytes": 1504606
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/0_-2.png": {
+      "sha256": "5b4b14067ec19aff6d512b9eabb61e09640df2a0d5e24246354d27f3a5af1e04",
+      "bytes": 1601288
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/0_0.png": {
+      "sha256": "c4ef0db605707d8d80086940975c41e3bfd98b176893b1d062cc0c10ff26dad7",
+      "bytes": 1516466
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/1_-1.png": {
+      "sha256": "e75615d54a9b87bc5c386d61ee381a1507a5768545925a52c62a44a6049b7105",
+      "bytes": 1540862
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/render/1_0.png": {
+      "sha256": "8ee411dc3178913a729fdc55c049e4749a220dff70b90095e7b6f0974bf8cab3",
+      "bytes": 1508482
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-1_-1.json": {
+      "sha256": "0473ee566543f7bff6b8e8104b82ebe673c82e787e4020fd06761b05d411cdf0",
+      "bytes": 679752
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-1_-2.json": {
+      "sha256": "877cf95cc919e8b179b7678af39f0ac9edc2b03d6cc6e261c1a011144879cc25",
+      "bytes": 473528
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-1_-3.json": {
+      "sha256": "964816c6cedb2bfba508471c6d568eaca196569ce09d0fac9e32629291390923",
+      "bytes": 155489
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-1_0.json": {
+      "sha256": "276b1c57c52558202751e4dcdcbd5867b4c6fb751268738bdc1df02531adced0",
+      "bytes": 523440
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-1_1.json": {
+      "sha256": "83965adf4ed7b98c0019f249d671c4c20915b987bed0ddcd9c3bf13af197bc68",
+      "bytes": 403054
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-1_2.json": {
+      "sha256": "fd850e86c527a7fdd65126fd19da1ca07c6b2f465f078366e6c946048280fcd4",
+      "bytes": 38951
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-2_-1.json": {
+      "sha256": "95e99a7a4280e4756ce117cc908feb8fe8d358c30939e364a11b8c3e23968ed2",
+      "bytes": 576495
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-2_-2.json": {
+      "sha256": "33dff55e1c24b1ee208507fb26956aea42ffe96cafbf9e9781937a94ba2f1909",
+      "bytes": 328048
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-2_-3.json": {
+      "sha256": "3ebb1f2c7b547094b7a246228bbba3fea572277f9369f9ad7b93d23194570e97",
+      "bytes": 15614
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-2_0.json": {
+      "sha256": "2a98d84c4ad3af722dab3c9eb3c24e8dc0fe1066f9258ed336c37353ca3d7759",
+      "bytes": 442023
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-2_1.json": {
+      "sha256": "10ff6e60fdeccda56306532b872f6fe2cb58d7e38442c4e42c2325e79963f586",
+      "bytes": 97528
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-3_-1.json": {
+      "sha256": "d858f0c68eef5a74f9bda6070d1610054d3e54ace8518d5f5151d670c6fff4db",
+      "bytes": 318704
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-3_-2.json": {
+      "sha256": "e0db03274113dd872a9343b0608c19140fadc4ee3b2a5f69944b7179aa80c096",
+      "bytes": 82998
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-3_0.json": {
+      "sha256": "ae856bc5cbbed9b0e00849e201efd64d3ffe18c941acb6c5093846d540aef717",
+      "bytes": 184648
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-3_1.json": {
+      "sha256": "0cd4347c7c5dcefbff3f3f80665f140f3e6fb55462b231c696133d5acf4ae775",
+      "bytes": 9663
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-4_-1.json": {
+      "sha256": "43df75368cf1fa69931a12f198e3ad7ced887f69cff953b1649a01639accdea6",
+      "bytes": 41694
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/-4_0.json": {
+      "sha256": "9a68c7a918e138ab8db68e9ca32fd46a020908aa5242843727fcfd9f0293b07f",
+      "bytes": 20385
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/0_-1.json": {
+      "sha256": "15078b8e1f9c431712d7a9fcbbdb27e39038494ee77d5331b2dd4336fb91e9f4",
+      "bytes": 594922
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/0_-2.json": {
+      "sha256": "59a5fac34486428c3ac7d35d43388cdf6b850df9b3f413bdeebe4a725deb5e12",
+      "bytes": 512432
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/0_-3.json": {
+      "sha256": "8ea123031964ce1ec3cadde445a03e083480c032d8c9f477212b8c90c67ab5b8",
+      "bytes": 155965
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/0_-4.json": {
+      "sha256": "64d6f1856eb34394cf4f44b1b7954f2c8d2cff02dca4cf5602ca3b317a2e220f",
+      "bytes": 5270
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/0_0.json": {
+      "sha256": "c2bec7c74a3af5ab9c7176ad3c8a571c635ddb3b334001df3e0024e612bee46f",
+      "bytes": 604555
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/0_1.json": {
+      "sha256": "793873fe8fae360703974ccf658646e0d0913c17a4f1914c8d39167e9ae04111",
+      "bytes": 377237
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/0_2.json": {
+      "sha256": "4512386ae88a7879c3067f62cc2fa3a5c72c4cfc33dc0e50a12d409e32d3a4a1",
+      "bytes": 7625
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/1_-1.json": {
+      "sha256": "3fe22ad69b0c675011853ec3afeb3320a5630486db030e0ebcc3b14257532fad",
+      "bytes": 632305
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/1_-2.json": {
+      "sha256": "37830016351228c02b9b2f578253ff766ce011a5ed5a01c015c1bcb519357315",
+      "bytes": 374439
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/1_-3.json": {
+      "sha256": "e3d7d49751b596c112d9f5aafe71a614ea989a8e32e88dc883f21d5c1d696c5c",
+      "bytes": 59442
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/1_0.json": {
+      "sha256": "2345d2243c03fbdf01bc9c4e68a4337a63dccef640c686322096ba336144abb7",
+      "bytes": 523142
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/1_1.json": {
+      "sha256": "111c6b0bb3ae0e88758840823b71e5940629ae66b616fcd8696a9ecf272cdf57",
+      "bytes": 86815
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/2_-1.json": {
+      "sha256": "d0cc2600f10f66cefc95dc5c46d480d46fc01adc10cec68b977a0ee41b4bf32e",
+      "bytes": 482670
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/2_-2.json": {
+      "sha256": "5882c2006208602f5c760a61bb2e416aea0e4e27cf64b884e8063e331c7a8d11",
+      "bytes": 116571
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/2_0.json": {
+      "sha256": "7cb651c36e4f869c6bae8b36840748f77eecbbd4b038c1d9b8f959daa4ebccfa",
+      "bytes": 169359
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/3_-1.json": {
+      "sha256": "811a7f4547133f08d99328690f5d630ac01918a3392a2d89af468bf216aa5508",
+      "bytes": 179214
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/3_-2.json": {
+      "sha256": "ac8b612cc440b1d57834bab404062afc2debf8560b53b944b34b09f612680c34",
+      "bytes": 1991
+    },
+    "data/bo-006p1-materials/derived/piazza-maggiore/scene/3_0.json": {
+      "sha256": "66d49084d7ef2fa3b560ef565d912261e64d26d5c52c0f18fbe3ada1b71966c2",
+      "bytes": 18846
+    },
+    "data/bo-006p1-materials/details/Accursio-courtyard-after.png": {
+      "sha256": "24dd6fa683fa37f4b5692bd55f4a6ce33b602d5fa336a90802e58778536d29b7",
+      "bytes": 83490
+    },
+    "data/bo-006p1-materials/details/Accursio-courtyard-before.png": {
+      "sha256": "3fe69541b9bd0c21732214fa9336edaf1a5beeb9d6c372c88270ec8ee829ec22",
+      "bytes": 65540
+    },
+    "data/bo-006p1-materials/details/San-Petronio-after.png": {
+      "sha256": "910cbdf745d70f9e7e16f385d96b82a1c7b43af59f37121d69649a527fcd475c",
+      "bytes": 272626
+    },
+    "data/bo-006p1-materials/details/San-Petronio-before.png": {
+      "sha256": "7d51a732a16b411038e8edf876bf888ecbdffe015dd9305a811fdc28aca4a2ea",
+      "bytes": 170210
+    },
+    "data/bo-006p1-materials/details/ordinary-flat-roofs-after.png": {
+      "sha256": "aa1fe2dba5565cd0c37019ff3b20660328a83a834b38c8c5221e59b53dc22727",
+      "bytes": 141662
+    },
+    "data/bo-006p1-materials/details/ordinary-flat-roofs-before.png": {
+      "sha256": "02d89b636581be8e0f7c468895bd25e645a12dedd1561e0dfc9263a9f11e2886",
+      "bytes": 114350
+    },
+    "data/bo-006p1-materials/details/portico-after.png": {
+      "sha256": "6632e5eb6ef68c4e71cc61e142eba7a17eb0f178fc9db2bc359063eed915889a",
+      "bytes": 41279
+    },
+    "data/bo-006p1-materials/details/portico-before.png": {
+      "sha256": "e4d7fd92d4bc587b2baecc4e67c9dc0484733c3d71cae7818db07ded39fd104d",
+      "bytes": 28940
+    },
+    "data/bo-006p1-materials/engineering.json": {
+      "sha256": "1b632021b94e03314ebf6a1baedc4f475afdfd1b8a8031f74d298ae166c39151",
+      "bytes": 4997
+    },
+    "data/bo-006p1-materials/export.log": {
+      "sha256": "10e8a02e7842945bd869de995eca113ae54e5576244da38c066b3c19d53f4e7a",
+      "bytes": 547
+    },
+    "data/bo-006p1-materials/final-typescript-2.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-006p1-materials/final-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-006p1-materials/final-verification.json": {
+      "sha256": "886c37c3fde867fb45b47d4082d3a27f023f4552807fd6aecefc08365d307745",
+      "bytes": 239
+    },
+    "data/bo-006p1-materials/iteration-first/height/-1_-1.png": {
+      "sha256": "60501dd249e657ecafa98b5c361193eafba509a07cefd7f5f4c34b81e551ea36",
+      "bytes": 75502
+    },
+    "data/bo-006p1-materials/iteration-first/height/-1_-2.png": {
+      "sha256": "cd383e262cb5e5d3a02d2a49e5eb97b6462670853f0541021d8c6965a9f73e6b",
+      "bytes": 76568
+    },
+    "data/bo-006p1-materials/iteration-first/height/-1_0.png": {
+      "sha256": "825c620ae83a69cf81d69611a2980ae58d77b5d74c1555629be706dac73ba757",
+      "bytes": 67370
+    },
+    "data/bo-006p1-materials/iteration-first/height/-2_-1.png": {
+      "sha256": "a94f6f89d7b38d77d610009731aaa42ea03aaabacec46cc4fdcffb4ed217ea8b",
+      "bytes": 63261
+    },
+    "data/bo-006p1-materials/iteration-first/height/-2_0.png": {
+      "sha256": "351208014175caa3a73910d75ff5e9a323663084d5ab4588ff8090fed56f18c3",
+      "bytes": 64811
+    },
+    "data/bo-006p1-materials/iteration-first/height/0_-1.png": {
+      "sha256": "e439a7b596ddb7134f8d7508ddaf3f4790e8abaf1c2b2d582e743527cc648fd2",
+      "bytes": 71640
+    },
+    "data/bo-006p1-materials/iteration-first/height/0_-2.png": {
+      "sha256": "9bddc0911a5cf0325d6e98bcf3c51dd9ea864d4297cba62d4a7827e38f3cad22",
+      "bytes": 71663
+    },
+    "data/bo-006p1-materials/iteration-first/height/0_0.png": {
+      "sha256": "30a18e71ae2004ec5ddb629350e30eeb2ec678cd2a6da84e0220c926ed3b234a",
+      "bytes": 67615
+    },
+    "data/bo-006p1-materials/iteration-first/height/1_-1.png": {
+      "sha256": "deeffaaa207560561d9241dfd6bf1e444f33abd465b2d62cbe88084844cc30fe",
+      "bytes": 68147
+    },
+    "data/bo-006p1-materials/iteration-first/height/1_0.png": {
+      "sha256": "3f803457ed6cfa8540d55b57a064e8dd9d9218476ebffa81a6e78007ee796380",
+      "bytes": 67874
+    },
+    "data/bo-006p1-materials/iteration-first/manifest.json": {
+      "sha256": "68dcf8b9775174ae2606de4fd9342be0b5859b859902b55f3650cdc9950ffc89",
+      "bytes": 3422
+    },
+    "data/bo-006p1-materials/iteration-first/render/-1_-1.png": {
+      "sha256": "2de0b91efe4d3b533e09bb1005126b0b78352f43a82408b03068e0a135c07996",
+      "bytes": 1488760
+    },
+    "data/bo-006p1-materials/iteration-first/render/-1_-2.png": {
+      "sha256": "cff7c41bc8a7b3e4d1a29f4d93becc189065b6019c10980263377995eaa26d88",
+      "bytes": 1648384
+    },
+    "data/bo-006p1-materials/iteration-first/render/-1_0.png": {
+      "sha256": "45452ba2800e44f07428ad26a65989eab9d79ed59bc15695632101b88fe7b9bc",
+      "bytes": 1523919
+    },
+    "data/bo-006p1-materials/iteration-first/render/-2_-1.png": {
+      "sha256": "e5c298e0eea2ad057e4713ddbc80f45c20da1f0bc25dec4867fc0553f0ab7a76",
+      "bytes": 1458155
+    },
+    "data/bo-006p1-materials/iteration-first/render/-2_0.png": {
+      "sha256": "8f794f6c653dbc22b73ef56f986e910ff9da1e872397ac2b8aebe62c44468797",
+      "bytes": 1457486
+    },
+    "data/bo-006p1-materials/iteration-first/render/0_-1.png": {
+      "sha256": "61319eaccffd749984e11692c7e3d64a426e3a1f0c14f41b83d52078fa3b77f1",
+      "bytes": 1505049
+    },
+    "data/bo-006p1-materials/iteration-first/render/0_-2.png": {
+      "sha256": "fa387cd8c44e0fdfc1f15cf94ae87e60e690bd45faf59e8fa4d1a31f31b2eebe",
+      "bytes": 1602064
+    },
+    "data/bo-006p1-materials/iteration-first/render/0_0.png": {
+      "sha256": "b6f5289eb11581eb07cf7157c8672103b1ed990835536440cc2569487e3a98dc",
+      "bytes": 1516818
+    },
+    "data/bo-006p1-materials/iteration-first/render/1_-1.png": {
+      "sha256": "88a165a07cd0fafb8e9edbf832ec6d4c645541db13372c98274df62d0d75d7b1",
+      "bytes": 1541596
+    },
+    "data/bo-006p1-materials/iteration-first/render/1_0.png": {
+      "sha256": "8621515f73af0d9da785dd725090f76941748d86632c9db0a71a0f1e28965566",
+      "bytes": 1508920
+    },
+    "data/bo-006p1-materials/iteration-first/render-full.log": {
+      "sha256": "9896adb51a4116591bb4296dd0c242467b3706cc8fce674092fe7f8c2157f132",
+      "bytes": 171
+    },
+    "data/bo-006p1-materials/iteration-first/renderer-dist/index.html": {
+      "sha256": "9e94871192188c7b76670e0b830210e358d6a11eb4241e2704dc3a0a867b30c6",
+      "bytes": 124
+    },
+    "data/bo-006p1-materials/iteration-first/renderer-dist/renderer.js": {
+      "sha256": "35085a1e84773a48ac23c9badd4d53f3911a087dbc176f18ed372899bd8d3390",
+      "bytes": 1245940
+    },
+    "data/bo-006p1-materials/iteration-first/tile-qa.json": {
+      "sha256": "85ca59c5d160826786caba47965ce2c597168f4f212ddb88327f19e58294eca3",
+      "bytes": 8336
+    },
+    "data/bo-006p1-materials/manifest.json": {
+      "sha256": "8f2a1b073a8aeeeae2112eb1b2144f90efb9816223fbaa9df0a7feb43bf6e611",
+      "bytes": 570
+    },
+    "data/bo-006p1-materials/preservation.json": {
+      "sha256": "db0bda14c90df188e3f1684a4491e8c02bfdc175a89666bf2f05bacbe24719bf",
+      "bytes": 401970
+    },
+    "data/bo-006p1-materials/probe-renderer.js": {
+      "sha256": "ba912b3dbee08db01c44f61aa7589ea8dfa299bed95ead37925cc21c57966ea8",
+      "bytes": 1247887
+    },
+    "data/bo-006p1-materials/render-final.log": {
+      "sha256": "ef63260127312880ebd205045e58f9444f40a7054ccaadc85a24e4a44e01abe2",
+      "bytes": 171
+    },
+    "data/bo-006p1-materials/render-full.log": {
+      "sha256": "9896adb51a4116591bb4296dd0c242467b3706cc8fce674092fe7f8c2157f132",
+      "bytes": 171
+    },
+    "data/bo-006p1-materials/renderer-dist/index.html": {
+      "sha256": "9e94871192188c7b76670e0b830210e358d6a11eb4241e2704dc3a0a867b30c6",
+      "bytes": 124
+    },
+    "data/bo-006p1-materials/renderer-dist/renderer.js": {
+      "sha256": "f82124abf3a2643f6e0d856c2e97819f0a847ba9f36de41849b5ecaf59b32873",
+      "bytes": 1246756
+    },
+    "data/bo-006p1-materials/reproducibility.json": {
+      "sha256": "47f15551cceb88df47b90eeec2729a5caa22573c17cccec446e86fe53194585e",
+      "bytes": 6138
+    },
+    "data/bo-006p1-materials/seams/1-credited.png": {
+      "sha256": "b160d361f1dd8a8f36727993614430b4c880236c7aac1e13a8dfb334f8004a2e",
+      "bytes": 25628
+    },
+    "data/bo-006p1-materials/seams/1-final.png": {
+      "sha256": "b160d361f1dd8a8f36727993614430b4c880236c7aac1e13a8dfb334f8004a2e",
+      "bytes": 25628
+    },
+    "data/bo-006p1-materials/seams/1.png": {
+      "sha256": "b160d361f1dd8a8f36727993614430b4c880236c7aac1e13a8dfb334f8004a2e",
+      "bytes": 25628
+    },
+    "data/bo-006p1-materials/seams/10-credited.png": {
+      "sha256": "2f01d9def2aed6b9c329f536194b05c94cee6120a5d7880ed15edd89ab6d2b58",
+      "bytes": 21245
+    },
+    "data/bo-006p1-materials/seams/10-final.png": {
+      "sha256": "2f01d9def2aed6b9c329f536194b05c94cee6120a5d7880ed15edd89ab6d2b58",
+      "bytes": 21245
+    },
+    "data/bo-006p1-materials/seams/10.png": {
+      "sha256": "2f01d9def2aed6b9c329f536194b05c94cee6120a5d7880ed15edd89ab6d2b58",
+      "bytes": 21245
+    },
+    "data/bo-006p1-materials/seams/11-credited.png": {
+      "sha256": "2c4d86818f01f0814bd4e763a2c7ae6dd9ff5e2cb27b1a26149f89602409ceb5",
+      "bytes": 26188
+    },
+    "data/bo-006p1-materials/seams/11-final.png": {
+      "sha256": "2c4d86818f01f0814bd4e763a2c7ae6dd9ff5e2cb27b1a26149f89602409ceb5",
+      "bytes": 26188
+    },
+    "data/bo-006p1-materials/seams/11.png": {
+      "sha256": "2c4d86818f01f0814bd4e763a2c7ae6dd9ff5e2cb27b1a26149f89602409ceb5",
+      "bytes": 26188
+    },
+    "data/bo-006p1-materials/seams/12-credited.png": {
+      "sha256": "0b5b7ed88132cb456e858855e9c89ccf591093d202992c715faf2171abd97b60",
+      "bytes": 24020
+    },
+    "data/bo-006p1-materials/seams/12-final.png": {
+      "sha256": "0b5b7ed88132cb456e858855e9c89ccf591093d202992c715faf2171abd97b60",
+      "bytes": 24020
+    },
+    "data/bo-006p1-materials/seams/12.png": {
+      "sha256": "0b5b7ed88132cb456e858855e9c89ccf591093d202992c715faf2171abd97b60",
+      "bytes": 24020
+    },
+    "data/bo-006p1-materials/seams/13-credited.png": {
+      "sha256": "eaa061813a156870234b00a268390b22c8bea6ea11db41353b10624aebcbefcf",
+      "bytes": 26378
+    },
+    "data/bo-006p1-materials/seams/13-final.png": {
+      "sha256": "eaa061813a156870234b00a268390b22c8bea6ea11db41353b10624aebcbefcf",
+      "bytes": 26378
+    },
+    "data/bo-006p1-materials/seams/13.png": {
+      "sha256": "eaa061813a156870234b00a268390b22c8bea6ea11db41353b10624aebcbefcf",
+      "bytes": 26378
+    },
+    "data/bo-006p1-materials/seams/2-credited.png": {
+      "sha256": "35639b8bf4e1f3a80ee1b37918dfca548f3f4b9ea3502752cae58fd33d9e53dd",
+      "bytes": 26835
+    },
+    "data/bo-006p1-materials/seams/2-final.png": {
+      "sha256": "35639b8bf4e1f3a80ee1b37918dfca548f3f4b9ea3502752cae58fd33d9e53dd",
+      "bytes": 26835
+    },
+    "data/bo-006p1-materials/seams/2.png": {
+      "sha256": "35639b8bf4e1f3a80ee1b37918dfca548f3f4b9ea3502752cae58fd33d9e53dd",
+      "bytes": 26835
+    },
+    "data/bo-006p1-materials/seams/3-credited.png": {
+      "sha256": "537ce4565d8d07df4117b1e1dee8f64e1ed6d7c96936ef92cc7ea3e1a9b7e7b0",
+      "bytes": 24144
+    },
+    "data/bo-006p1-materials/seams/3-final.png": {
+      "sha256": "537ce4565d8d07df4117b1e1dee8f64e1ed6d7c96936ef92cc7ea3e1a9b7e7b0",
+      "bytes": 24144
+    },
+    "data/bo-006p1-materials/seams/3.png": {
+      "sha256": "537ce4565d8d07df4117b1e1dee8f64e1ed6d7c96936ef92cc7ea3e1a9b7e7b0",
+      "bytes": 24144
+    },
+    "data/bo-006p1-materials/seams/4-credited.png": {
+      "sha256": "d185ca473e1a9727bfb5629062edced97849eefcabc1d24c25345a205e927acd",
+      "bytes": 23429
+    },
+    "data/bo-006p1-materials/seams/4-final.png": {
+      "sha256": "d185ca473e1a9727bfb5629062edced97849eefcabc1d24c25345a205e927acd",
+      "bytes": 23429
+    },
+    "data/bo-006p1-materials/seams/4.png": {
+      "sha256": "d185ca473e1a9727bfb5629062edced97849eefcabc1d24c25345a205e927acd",
+      "bytes": 23429
+    },
+    "data/bo-006p1-materials/seams/5-credited.png": {
+      "sha256": "8f41bf9c207cdb53f787905bb6566b2444e68587b03b1187580fa0853f4ba144",
+      "bytes": 24085
+    },
+    "data/bo-006p1-materials/seams/5-final.png": {
+      "sha256": "8f41bf9c207cdb53f787905bb6566b2444e68587b03b1187580fa0853f4ba144",
+      "bytes": 24085
+    },
+    "data/bo-006p1-materials/seams/5.png": {
+      "sha256": "8f41bf9c207cdb53f787905bb6566b2444e68587b03b1187580fa0853f4ba144",
+      "bytes": 24085
+    },
+    "data/bo-006p1-materials/seams/6-credited.png": {
+      "sha256": "77ba217291d44c80f6827d08b7a5ed89e28e139ade10346436631fa7cf1b319e",
+      "bytes": 18817
+    },
+    "data/bo-006p1-materials/seams/6-final.png": {
+      "sha256": "77ba217291d44c80f6827d08b7a5ed89e28e139ade10346436631fa7cf1b319e",
+      "bytes": 18817
+    },
+    "data/bo-006p1-materials/seams/6.png": {
+      "sha256": "77ba217291d44c80f6827d08b7a5ed89e28e139ade10346436631fa7cf1b319e",
+      "bytes": 18817
+    },
+    "data/bo-006p1-materials/seams/7-credited.png": {
+      "sha256": "835eafb083e21dd69530771ab4dfa9afdbbdd918fec1131a1001f8212c863fa6",
+      "bytes": 24807
+    },
+    "data/bo-006p1-materials/seams/7-final.png": {
+      "sha256": "835eafb083e21dd69530771ab4dfa9afdbbdd918fec1131a1001f8212c863fa6",
+      "bytes": 24807
+    },
+    "data/bo-006p1-materials/seams/7.png": {
+      "sha256": "835eafb083e21dd69530771ab4dfa9afdbbdd918fec1131a1001f8212c863fa6",
+      "bytes": 24807
+    },
+    "data/bo-006p1-materials/seams/8-credited.png": {
+      "sha256": "11a71d19cac5ae9a7c278b360aa8112ef4055ed3545974b7940d3d840990948d",
+      "bytes": 25064
+    },
+    "data/bo-006p1-materials/seams/8-final.png": {
+      "sha256": "11a71d19cac5ae9a7c278b360aa8112ef4055ed3545974b7940d3d840990948d",
+      "bytes": 25064
+    },
+    "data/bo-006p1-materials/seams/8.png": {
+      "sha256": "11a71d19cac5ae9a7c278b360aa8112ef4055ed3545974b7940d3d840990948d",
+      "bytes": 25064
+    },
+    "data/bo-006p1-materials/seams/9-credited.png": {
+      "sha256": "4644009c8e4d69225df52553d7093f9d633c32bfda7d7bcabdcb78078c3996a4",
+      "bytes": 25852
+    },
+    "data/bo-006p1-materials/seams/9-final.png": {
+      "sha256": "4644009c8e4d69225df52553d7093f9d633c32bfda7d7bcabdcb78078c3996a4",
+      "bytes": 25852
+    },
+    "data/bo-006p1-materials/seams/9.png": {
+      "sha256": "4644009c8e4d69225df52553d7093f9d633c32bfda7d7bcabdcb78078c3996a4",
+      "bytes": 25852
+    },
+    "data/bo-006p1-materials/tile-qa-final.json": {
+      "sha256": "9cd9379ddda3ff3c0c48e0bb307d95787c7d64c61251327289ba5bdf617fb7a2",
+      "bytes": 8333
+    },
+    "data/bo-006p1-materials/tile-qa.json": {
+      "sha256": "85ca59c5d160826786caba47965ce2c597168f4f212ddb88327f19e58294eca3",
+      "bytes": 8336
+    },
+    "data/bo-006p1-materials/viewer-label.json": {
+      "sha256": "4a2109c64806ef0abbbabdcf171b69e14e882dd2251b60ceaad4b4e86aeeeaca",
+      "bytes": 259
+    },
+    "data/bo-006p1-materials/viewer-qa-final.json": {
+      "sha256": "9b3d26eb28264b948b958ac07d3b77566bce2bfa3c62c421b13311224b9a55e2",
+      "bytes": 66841
+    },
+    "data/bo-006p1-materials/viewer-qa.json": {
+      "sha256": "373693efdf3e5a3ba7ffd4c0660e7dbb6c7981ca0289666ba41e484f3ac9857b",
+      "bytes": 42340
+    },
+    "data/bo-006p1-materials/viewer-server.json": {
+      "sha256": "e07755ff975aee761335036a0fd03b4deb0c5cb4545514ef3038c861f512a4d1",
+      "bytes": 368
+    },
+    "data/bo-006p1-materials/viewer.pid": {
+      "sha256": "f57655f165f8fc2c78a55f60b958f0a2ff6519e4f644beed3a920e5df2b94975",
+      "bytes": 6
+    },
+    "data/bo-006p1-materials/visuals.json": {
+      "sha256": "174287141f34dd75123e9bf89cf8e3dde335f95d4c6503a579506515361b21fb",
+      "bytes": 1273
+    },
+    "data/bo-006p1-materials/web/bologna.state.json": {
+      "sha256": "0c51da1145b527dc3030a1808adb7222809541e45fbbbcc63f3d832407bb747d",
+      "bytes": 9024
+    },
+    "data/bo-006p1-materials/web/regions/bologna/data/borders.97d170e155.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    "data/bo-006p1-materials/web/regions/bologna/data/tiles-map.248896e2d2.json": {
+      "sha256": "9df3867dccfd35e65c759f7c14fa0f0065b38a8dcb18b6af5136270a4f693c02",
+      "bytes": 1448
+    },
+    "data/bo-006p1-materials/web/regions/bologna/data/tiles-photo.248896e2d2.json": {
+      "sha256": "9df3867dccfd35e65c759f7c14fa0f0065b38a8dcb18b6af5136270a4f693c02",
+      "bytes": 1448
+    },
+    "data/bo-006p1-materials/web/regions/bologna/data/world.json": {
+      "sha256": "9fbce53c72c78a73f7c3bbaa191bde374972a6d817eb94630f314baacb1d9a51",
+      "bytes": 3288
+    },
+    "data/bo-006p1-materials/web/regions/bologna/preview/bologna-land.77029a1b8e.avif": {
+      "sha256": "fd33bda9655ae96e27692fac6c41d68820dc3ffd96686a409768c7c16c3a83f5",
+      "bytes": 21384
+    },
+    "data/bo-006p1-materials/web/regions/bologna/preview/bologna-port.8297b91b5a.avif": {
+      "sha256": "8eb8c43eb9858855190ac3c75c5d3ff66b99216013e4ed6924b93e6383fb882f",
+      "bytes": 8980
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/2/-1/-1.avif": {
+      "sha256": "6ae2824ddf73f36b86a3d491a56e5619cc95655b4f865700b807143d231a6958",
+      "bytes": 524
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/2/-1/0.avif": {
+      "sha256": "2fd60290c814f5fb71992b49695b2c3b2372ad6070a8c925daa5c5601aa845e4",
+      "bytes": 452
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/2/0/-1.avif": {
+      "sha256": "166c899ad1795ad43a9d231abd7e0e56a5bb13b94d9152b9950f3b0be16dd76f",
+      "bytes": 497
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/2/0/0.avif": {
+      "sha256": "141c8f3cc99540be9157a6e0e3a4588efeb73b5af1a0cf71f2e106ff2a2a63bb",
+      "bytes": 435
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/3/-1/-1.avif": {
+      "sha256": "9d3ff8249bdc5b34b4aa2404a3940e4fea6154dfec4aa4d0d79eb98cfcfa74ac",
+      "bytes": 843
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/3/-1/0.avif": {
+      "sha256": "45d087addd9e5d43e11728997ac71a77ab15d038d4b54ae85494f80d9e201ce9",
+      "bytes": 687
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/3/0/-1.avif": {
+      "sha256": "1b3d7c9db23505e73d42961491d7ba27ecd33585039a851f179d71f881137454",
+      "bytes": 820
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/3/0/0.avif": {
+      "sha256": "864408fae3ca842095db1b0d4da1d84487e722035fc8a0de71c4e255eb2e3ad3",
+      "bytes": 667
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/4/-1/-1.avif": {
+      "sha256": "cb5a19fd5dc81a42384ca35f41dd2e7072c78d536f3f17dd8ccf841a18e80df1",
+      "bytes": 2197
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/4/-1/0.avif": {
+      "sha256": "4d239d611da66291181fbafc4db3688467b090edfcb15d2be483be5731c2d04c",
+      "bytes": 1589
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/4/0/-1.avif": {
+      "sha256": "a16f825380c9cc6631144fc04a782bf1791eba0a6e4a02497625cd20970afe08",
+      "bytes": 2201
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/4/0/0.avif": {
+      "sha256": "4d228ef85881885db564f3f61662aa5f14e6a7b91ab9a36ccb1e0dcf4eab5297",
+      "bytes": 1547
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/5/-1/-1.avif": {
+      "sha256": "e7df823d3c2e283f479576da0f36e9a22d2a6e7c607da7eff11bdf2fdce0ff51",
+      "bytes": 7037
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/5/-1/0.avif": {
+      "sha256": "f365cb1e82165bf7a56be2e3b414b1e756269f3f5f2419aada4e0747f05f74cd",
+      "bytes": 4841
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/5/0/-1.avif": {
+      "sha256": "822b1fd239afc2d91b079307e3daa5440ba2094a0f2f5f5bb49599e195c609fa",
+      "bytes": 6988
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/5/0/0.avif": {
+      "sha256": "0db4f7c8addb271dc7028d05cfe966660127eaa03b5a306291d965158b3683c8",
+      "bytes": 4741
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/6/-1/-1.avif": {
+      "sha256": "6dfa38469de82be48f6a0bc1844869d010f5e56745a1fd5ef15fdeffd6a38947",
+      "bytes": 26737
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/6/-1/0.avif": {
+      "sha256": "b6f4b35862144d1f0b204f954caeb393f03d1f0623f63187dcfa619f80dadf1b",
+      "bytes": 17181
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/6/0/-1.avif": {
+      "sha256": "6a57c57f4a87b3a38f5782cc6f839891bd09742296d487c03acf8c8b7d8223ab",
+      "bytes": 26610
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/6/0/0.avif": {
+      "sha256": "420933da368b310fdad6602324484d60ef8383e9f375129dd02bd6ae0bb8b2a0",
+      "bytes": 17152
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/-1/-1.avif": {
+      "sha256": "4b580e5afbee8d187d87141a1ab6066e5b89a74f62408f99591d478ce3b1db76",
+      "bytes": 29052
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/-1/-2.avif": {
+      "sha256": "7642102ad54c92d06d0b424e5156e492ecefc3983623dbc0aea2f9d04a2c7beb",
+      "bytes": 34034
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/-1/0.avif": {
+      "sha256": "875bc71655137ccfa0b99cab0782a65cd30c472a130eaf678af7447579ac8e46",
+      "bytes": 31271
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/-2/-1.avif": {
+      "sha256": "0f27de93886efac624bc3b5d5867a59c1a1805a4adebda96dc24584ea907779c",
+      "bytes": 29537
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/-2/0.avif": {
+      "sha256": "e4296b243e99ce6714bb631c088681239b6b2e126478cc9653f16be774fb28c8",
+      "bytes": 30099
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/0/-1.avif": {
+      "sha256": "c9a9fb0c8d0e6b13a1754eaffa25c655a3e07942431b03c709a915fcbfb3eb03",
+      "bytes": 30082
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/0/-2.avif": {
+      "sha256": "c5dd767dc51b75770447a0d6e949f2e0b57cb2f0296922957284c45d20c4acf3",
+      "bytes": 33320
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/0/0.avif": {
+      "sha256": "5c33a9d6c336832242141702ab95ae20a868d99f51670edd0871f66fe111e87e",
+      "bytes": 30208
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/1/-1.avif": {
+      "sha256": "a7c25a6a045fd25a9777c98880c1ab366ee0e5a010ade4fb9d4d3d85fcd5331a",
+      "bytes": 31994
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/7/1/0.avif": {
+      "sha256": "68595d8dc9fa05d8eab10f749eb120c4b3234a7f2de505ff740cc06f0c84dac2",
+      "bytes": 31122
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-1/-1.avif": {
+      "sha256": "0a83dca42a661f272bfac88e67c37addb78230b716767f24ce177debcabb4102",
+      "bytes": 15813
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-1/-2.avif": {
+      "sha256": "18590dcb92a54e212fd0cf075c01de13a85e3ffaea8a8f34a24f9cf7ec5b61ce",
+      "bytes": 22385
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-1/-3.avif": {
+      "sha256": "09457aacf86b88edc6a177d99d80aa80a097e0d5388348b9ecf4248bb562c0d9",
+      "bytes": 25575
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-1/-4.avif": {
+      "sha256": "c56d424b86cfd043edee24241861cb09096e97d363956fe11ae7964edd75d4a5",
+      "bytes": 26932
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-1/0.avif": {
+      "sha256": "c7ce64435820007b089dba5110bfc7852c04d7885888433e6176c95079993472",
+      "bytes": 22429
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-1/1.avif": {
+      "sha256": "97e471a257d94806260b450508ed2f427113038f9a4219b4186e2745901fd46e",
+      "bytes": 23064
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-2/-1.avif": {
+      "sha256": "11eea3160f3468c0049bdb41dc860988d5cb114ba7854f3e793ea50c759da8cf",
+      "bytes": 23046
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-2/-2.avif": {
+      "sha256": "1b2a5855634270d0ba842080caff7914a1eb5bd11266c6dfac287842c4c9b961",
+      "bytes": 24288
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-2/-3.avif": {
+      "sha256": "997b57095bbc001000ec0c64789ac56e9b989595c55f6b4d156aecd2591ce77f",
+      "bytes": 24753
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-2/-4.avif": {
+      "sha256": "d27f3ed9cef7bc3fc1a672c494621d4187fded2e50ef0c7c863b9d322f63ac14",
+      "bytes": 25208
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-2/0.avif": {
+      "sha256": "61680119b8639a7cfe50dee2adba4d83fd5e554946373515e00034193a03633c",
+      "bytes": 23101
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-2/1.avif": {
+      "sha256": "4ec2042653f5d52ac278e9b58cc0633f49278d0cc64fbf297a1a02f7e119152c",
+      "bytes": 24279
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-3/-1.avif": {
+      "sha256": "aceada3321220af34c37bec36d928acbd4ee1f6875c55f25f662daa2b42382f6",
+      "bytes": 22746
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-3/-2.avif": {
+      "sha256": "ca339df5b9385c7f21834a1caea7297c74812090d94d234653166035a7bb4b28",
+      "bytes": 22281
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-3/0.avif": {
+      "sha256": "cb645f770cfb006f6668e9e68d18e010ac26da8bc33179ec585728ae00b6e3e0",
+      "bytes": 23203
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-3/1.avif": {
+      "sha256": "e5efe8dff5043646e63622cfc6598e981f5d6f5146eea068f40efe9004b00a0e",
+      "bytes": 20098
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-4/-1.avif": {
+      "sha256": "f57730045e0331f2ff88092cd6f0a6b474d2a3ee3dc521337ce581943ce74064",
+      "bytes": 21388
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-4/-2.avif": {
+      "sha256": "3763de4cf08ff39b635cd0ded041e14283da7922b912e31f9ad162d52c5e2b99",
+      "bytes": 20991
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-4/0.avif": {
+      "sha256": "6a269411c7f660c619cd38ff40e3b09ce7e0c4d4f658ab964bc2f6b0e8b302b9",
+      "bytes": 23244
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/-4/1.avif": {
+      "sha256": "8b4ecdd6d2fd51b3b48eee974e112714523c408652a9de265595ede324b177d5",
+      "bytes": 23137
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/0/-1.avif": {
+      "sha256": "2ceba1be588c1614c2291cf9e71825aa3164a654d99ba767019bb009ab4f8a57",
+      "bytes": 20129
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/0/-2.avif": {
+      "sha256": "4f96166b19c46d44fa0272e2a13307507e0767706a5dd820f324ca5121768b67",
+      "bytes": 22464
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/0/-3.avif": {
+      "sha256": "40d4b5a1dfc669efcfac5c5fabd71ad1c4d8e45ab9c43ea702987d1e402879df",
+      "bytes": 24509
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/0/-4.avif": {
+      "sha256": "1330b6bf6823e6b1ecb0a4a534ec2a192ac092859a437df35069d877e55ef85a",
+      "bytes": 26637
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/0/0.avif": {
+      "sha256": "b2b0384d02f613cf1a5eb0db3b850b4a86cfde4d0f114b0cdd0df992e4df946c",
+      "bytes": 22956
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/0/1.avif": {
+      "sha256": "9588c548532877e62ec265fe352f47d888ca1b98b7bbebf850574ad1ebd9014c",
+      "bytes": 23380
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/1/-1.avif": {
+      "sha256": "fadcc711ddd0635b94e54828e49c1121f66b1a0b1952c38450366d8fc42327ca",
+      "bytes": 24252
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/1/-2.avif": {
+      "sha256": "cf01103d20e37894363506fb298865d4e9a8cfd159bf8e0942a0dde499648f37",
+      "bytes": 23803
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/1/-3.avif": {
+      "sha256": "f1faa4e8e442197cf1b1d82e8bb5b40cc33265020f8efd1349389d7b1c1ca06b",
+      "bytes": 23750
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/1/-4.avif": {
+      "sha256": "d53b509b554753fc5a3405323a72084047a904067eda461569764a9a38919453",
+      "bytes": 25250
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/1/0.avif": {
+      "sha256": "af32bb1504563514c87f3e845687e318cb0bb5852193708fb6e16d067118e751",
+      "bytes": 24313
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/1/1.avif": {
+      "sha256": "8fff10daaad41da82ab419be79adab251f222a166f21f2230e408ed0a7ade128",
+      "bytes": 21332
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/2/-1.avif": {
+      "sha256": "b1edfe4073ebab964f7df7f5ee04279541f86aee8fcdc1f34365093025156ca7",
+      "bytes": 23560
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/2/-2.avif": {
+      "sha256": "06bfe9bd05d22deb078a26d74520e7e8f0101f376d0992bc0d62f2a3e80fb594",
+      "bytes": 25306
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/2/0.avif": {
+      "sha256": "3bf0ad585da375c03f8ba9991a1fd2f5cb5b61e3f3d283ae656946f25041a618",
+      "bytes": 23350
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/2/1.avif": {
+      "sha256": "f7892ceeff9d6459539bec27a7a5c706db86dd4da3e02afc88ca78150605428a",
+      "bytes": 23480
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/3/-1.avif": {
+      "sha256": "53f8dee6fea06714aae2f6b584fa94657500d2a842774cb2d976a3dd0371bb03",
+      "bytes": 23033
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/3/-2.avif": {
+      "sha256": "90e3331746c5d8a4d9c47a83b51778dcd13bf8b43308a9d18350f82c3383c755",
+      "bytes": 23987
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/3/0.avif": {
+      "sha256": "a8c7dd1880dcc79e91ad873bdfcfd454592536cc69c75b2f7955ec43eff15a61",
+      "bytes": 22073
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/map/8/3/1.avif": {
+      "sha256": "97f26b000eb40620e4356384906571768cda0772abde71e647cb57ee87cd1945",
+      "bytes": 24265
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/2/-1/-1.avif": {
+      "sha256": "6ae2824ddf73f36b86a3d491a56e5619cc95655b4f865700b807143d231a6958",
+      "bytes": 524
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/2/-1/0.avif": {
+      "sha256": "2fd60290c814f5fb71992b49695b2c3b2372ad6070a8c925daa5c5601aa845e4",
+      "bytes": 452
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/2/0/-1.avif": {
+      "sha256": "166c899ad1795ad43a9d231abd7e0e56a5bb13b94d9152b9950f3b0be16dd76f",
+      "bytes": 497
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/2/0/0.avif": {
+      "sha256": "141c8f3cc99540be9157a6e0e3a4588efeb73b5af1a0cf71f2e106ff2a2a63bb",
+      "bytes": 435
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/3/-1/-1.avif": {
+      "sha256": "9d3ff8249bdc5b34b4aa2404a3940e4fea6154dfec4aa4d0d79eb98cfcfa74ac",
+      "bytes": 843
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/3/-1/0.avif": {
+      "sha256": "45d087addd9e5d43e11728997ac71a77ab15d038d4b54ae85494f80d9e201ce9",
+      "bytes": 687
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/3/0/-1.avif": {
+      "sha256": "1b3d7c9db23505e73d42961491d7ba27ecd33585039a851f179d71f881137454",
+      "bytes": 820
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/3/0/0.avif": {
+      "sha256": "864408fae3ca842095db1b0d4da1d84487e722035fc8a0de71c4e255eb2e3ad3",
+      "bytes": 667
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/4/-1/-1.avif": {
+      "sha256": "cb5a19fd5dc81a42384ca35f41dd2e7072c78d536f3f17dd8ccf841a18e80df1",
+      "bytes": 2197
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/4/-1/0.avif": {
+      "sha256": "4d239d611da66291181fbafc4db3688467b090edfcb15d2be483be5731c2d04c",
+      "bytes": 1589
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/4/0/-1.avif": {
+      "sha256": "a16f825380c9cc6631144fc04a782bf1791eba0a6e4a02497625cd20970afe08",
+      "bytes": 2201
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/4/0/0.avif": {
+      "sha256": "4d228ef85881885db564f3f61662aa5f14e6a7b91ab9a36ccb1e0dcf4eab5297",
+      "bytes": 1547
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/5/-1/-1.avif": {
+      "sha256": "e7df823d3c2e283f479576da0f36e9a22d2a6e7c607da7eff11bdf2fdce0ff51",
+      "bytes": 7037
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/5/-1/0.avif": {
+      "sha256": "f365cb1e82165bf7a56be2e3b414b1e756269f3f5f2419aada4e0747f05f74cd",
+      "bytes": 4841
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/5/0/-1.avif": {
+      "sha256": "822b1fd239afc2d91b079307e3daa5440ba2094a0f2f5f5bb49599e195c609fa",
+      "bytes": 6988
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/5/0/0.avif": {
+      "sha256": "0db4f7c8addb271dc7028d05cfe966660127eaa03b5a306291d965158b3683c8",
+      "bytes": 4741
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/6/-1/-1.avif": {
+      "sha256": "6dfa38469de82be48f6a0bc1844869d010f5e56745a1fd5ef15fdeffd6a38947",
+      "bytes": 26737
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/6/-1/0.avif": {
+      "sha256": "b6f4b35862144d1f0b204f954caeb393f03d1f0623f63187dcfa619f80dadf1b",
+      "bytes": 17181
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/6/0/-1.avif": {
+      "sha256": "6a57c57f4a87b3a38f5782cc6f839891bd09742296d487c03acf8c8b7d8223ab",
+      "bytes": 26610
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/6/0/0.avif": {
+      "sha256": "420933da368b310fdad6602324484d60ef8383e9f375129dd02bd6ae0bb8b2a0",
+      "bytes": 17152
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/-1/-1.avif": {
+      "sha256": "4b580e5afbee8d187d87141a1ab6066e5b89a74f62408f99591d478ce3b1db76",
+      "bytes": 29052
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/-1/-2.avif": {
+      "sha256": "7642102ad54c92d06d0b424e5156e492ecefc3983623dbc0aea2f9d04a2c7beb",
+      "bytes": 34034
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/-1/0.avif": {
+      "sha256": "875bc71655137ccfa0b99cab0782a65cd30c472a130eaf678af7447579ac8e46",
+      "bytes": 31271
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/-2/-1.avif": {
+      "sha256": "0f27de93886efac624bc3b5d5867a59c1a1805a4adebda96dc24584ea907779c",
+      "bytes": 29537
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/-2/0.avif": {
+      "sha256": "e4296b243e99ce6714bb631c088681239b6b2e126478cc9653f16be774fb28c8",
+      "bytes": 30099
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/0/-1.avif": {
+      "sha256": "c9a9fb0c8d0e6b13a1754eaffa25c655a3e07942431b03c709a915fcbfb3eb03",
+      "bytes": 30082
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/0/-2.avif": {
+      "sha256": "c5dd767dc51b75770447a0d6e949f2e0b57cb2f0296922957284c45d20c4acf3",
+      "bytes": 33320
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/0/0.avif": {
+      "sha256": "5c33a9d6c336832242141702ab95ae20a868d99f51670edd0871f66fe111e87e",
+      "bytes": 30208
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/1/-1.avif": {
+      "sha256": "a7c25a6a045fd25a9777c98880c1ab366ee0e5a010ade4fb9d4d3d85fcd5331a",
+      "bytes": 31994
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/7/1/0.avif": {
+      "sha256": "68595d8dc9fa05d8eab10f749eb120c4b3234a7f2de505ff740cc06f0c84dac2",
+      "bytes": 31122
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-1/-1.avif": {
+      "sha256": "0a83dca42a661f272bfac88e67c37addb78230b716767f24ce177debcabb4102",
+      "bytes": 15813
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-1/-2.avif": {
+      "sha256": "18590dcb92a54e212fd0cf075c01de13a85e3ffaea8a8f34a24f9cf7ec5b61ce",
+      "bytes": 22385
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-1/-3.avif": {
+      "sha256": "09457aacf86b88edc6a177d99d80aa80a097e0d5388348b9ecf4248bb562c0d9",
+      "bytes": 25575
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-1/-4.avif": {
+      "sha256": "c56d424b86cfd043edee24241861cb09096e97d363956fe11ae7964edd75d4a5",
+      "bytes": 26932
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-1/0.avif": {
+      "sha256": "c7ce64435820007b089dba5110bfc7852c04d7885888433e6176c95079993472",
+      "bytes": 22429
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-1/1.avif": {
+      "sha256": "97e471a257d94806260b450508ed2f427113038f9a4219b4186e2745901fd46e",
+      "bytes": 23064
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-2/-1.avif": {
+      "sha256": "11eea3160f3468c0049bdb41dc860988d5cb114ba7854f3e793ea50c759da8cf",
+      "bytes": 23046
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-2/-2.avif": {
+      "sha256": "1b2a5855634270d0ba842080caff7914a1eb5bd11266c6dfac287842c4c9b961",
+      "bytes": 24288
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-2/-3.avif": {
+      "sha256": "997b57095bbc001000ec0c64789ac56e9b989595c55f6b4d156aecd2591ce77f",
+      "bytes": 24753
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-2/-4.avif": {
+      "sha256": "d27f3ed9cef7bc3fc1a672c494621d4187fded2e50ef0c7c863b9d322f63ac14",
+      "bytes": 25208
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-2/0.avif": {
+      "sha256": "61680119b8639a7cfe50dee2adba4d83fd5e554946373515e00034193a03633c",
+      "bytes": 23101
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-2/1.avif": {
+      "sha256": "4ec2042653f5d52ac278e9b58cc0633f49278d0cc64fbf297a1a02f7e119152c",
+      "bytes": 24279
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-3/-1.avif": {
+      "sha256": "aceada3321220af34c37bec36d928acbd4ee1f6875c55f25f662daa2b42382f6",
+      "bytes": 22746
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-3/-2.avif": {
+      "sha256": "ca339df5b9385c7f21834a1caea7297c74812090d94d234653166035a7bb4b28",
+      "bytes": 22281
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-3/0.avif": {
+      "sha256": "cb645f770cfb006f6668e9e68d18e010ac26da8bc33179ec585728ae00b6e3e0",
+      "bytes": 23203
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-3/1.avif": {
+      "sha256": "e5efe8dff5043646e63622cfc6598e981f5d6f5146eea068f40efe9004b00a0e",
+      "bytes": 20098
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-4/-1.avif": {
+      "sha256": "f57730045e0331f2ff88092cd6f0a6b474d2a3ee3dc521337ce581943ce74064",
+      "bytes": 21388
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-4/-2.avif": {
+      "sha256": "3763de4cf08ff39b635cd0ded041e14283da7922b912e31f9ad162d52c5e2b99",
+      "bytes": 20991
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-4/0.avif": {
+      "sha256": "6a269411c7f660c619cd38ff40e3b09ce7e0c4d4f658ab964bc2f6b0e8b302b9",
+      "bytes": 23244
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/-4/1.avif": {
+      "sha256": "8b4ecdd6d2fd51b3b48eee974e112714523c408652a9de265595ede324b177d5",
+      "bytes": 23137
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/0/-1.avif": {
+      "sha256": "2ceba1be588c1614c2291cf9e71825aa3164a654d99ba767019bb009ab4f8a57",
+      "bytes": 20129
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/0/-2.avif": {
+      "sha256": "4f96166b19c46d44fa0272e2a13307507e0767706a5dd820f324ca5121768b67",
+      "bytes": 22464
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/0/-3.avif": {
+      "sha256": "40d4b5a1dfc669efcfac5c5fabd71ad1c4d8e45ab9c43ea702987d1e402879df",
+      "bytes": 24509
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/0/-4.avif": {
+      "sha256": "1330b6bf6823e6b1ecb0a4a534ec2a192ac092859a437df35069d877e55ef85a",
+      "bytes": 26637
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/0/0.avif": {
+      "sha256": "b2b0384d02f613cf1a5eb0db3b850b4a86cfde4d0f114b0cdd0df992e4df946c",
+      "bytes": 22956
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/0/1.avif": {
+      "sha256": "9588c548532877e62ec265fe352f47d888ca1b98b7bbebf850574ad1ebd9014c",
+      "bytes": 23380
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/1/-1.avif": {
+      "sha256": "fadcc711ddd0635b94e54828e49c1121f66b1a0b1952c38450366d8fc42327ca",
+      "bytes": 24252
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/1/-2.avif": {
+      "sha256": "cf01103d20e37894363506fb298865d4e9a8cfd159bf8e0942a0dde499648f37",
+      "bytes": 23803
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/1/-3.avif": {
+      "sha256": "f1faa4e8e442197cf1b1d82e8bb5b40cc33265020f8efd1349389d7b1c1ca06b",
+      "bytes": 23750
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/1/-4.avif": {
+      "sha256": "d53b509b554753fc5a3405323a72084047a904067eda461569764a9a38919453",
+      "bytes": 25250
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/1/0.avif": {
+      "sha256": "af32bb1504563514c87f3e845687e318cb0bb5852193708fb6e16d067118e751",
+      "bytes": 24313
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/1/1.avif": {
+      "sha256": "8fff10daaad41da82ab419be79adab251f222a166f21f2230e408ed0a7ade128",
+      "bytes": 21332
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/2/-1.avif": {
+      "sha256": "b1edfe4073ebab964f7df7f5ee04279541f86aee8fcdc1f34365093025156ca7",
+      "bytes": 23560
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/2/-2.avif": {
+      "sha256": "06bfe9bd05d22deb078a26d74520e7e8f0101f376d0992bc0d62f2a3e80fb594",
+      "bytes": 25306
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/2/0.avif": {
+      "sha256": "3bf0ad585da375c03f8ba9991a1fd2f5cb5b61e3f3d283ae656946f25041a618",
+      "bytes": 23350
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/2/1.avif": {
+      "sha256": "f7892ceeff9d6459539bec27a7a5c706db86dd4da3e02afc88ca78150605428a",
+      "bytes": 23480
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/3/-1.avif": {
+      "sha256": "53f8dee6fea06714aae2f6b584fa94657500d2a842774cb2d976a3dd0371bb03",
+      "bytes": 23033
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/3/-2.avif": {
+      "sha256": "90e3331746c5d8a4d9c47a83b51778dcd13bf8b43308a9d18350f82c3383c755",
+      "bytes": 23987
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/3/0.avif": {
+      "sha256": "a8c7dd1880dcc79e91ad873bdfcfd454592536cc69c75b2f7955ec43eff15a61",
+      "bytes": 22073
+    },
+    "data/bo-006p1-materials/web/regions/bologna/tiles/photo/8/3/1.avif": {
+      "sha256": "97f26b000eb40620e4356384906571768cda0772abde71e647cb57ee87cd1945",
+      "bytes": 24265
+    },
+    "data/bo-006p1-materials/window-candidate.png": {
+      "sha256": "c0583631614122d66db18cce71a5776b3c5d6008edf1f218a8e304e8f29a90db",
+      "bytes": 1419541
+    },
+    "data/bo-006p1-materials/window-input.png": {
+      "sha256": "4fe7341333fb3be87eb2750617d62de9ebbb95fc662a367b14619259492da2b0",
+      "bytes": 1103640
+    },
+    "data/bo-006p1-materials/world-unlabelled.json": {
+      "sha256": "b34488879a6c50b71a4f47884b5f4d31edc367d9bd829084f8339e9060974da5",
+      "bytes": 3244
+    },
+    "docs/bologna-materials-before-after.jpg": {
+      "sha256": "d9de0aed1794d4d999dcf361c23de9b5593154587fc41fce6c3a0584ec5c0566",
+      "bytes": 823736
+    },
+    "docs/bologna-materials-check.ts": {
+      "sha256": "4babb2198e95aae098e789c470f29809ec1fda059ffe18dbb43f910c9cc8aee3",
+      "bytes": 3422
+    },
+    "docs/bologna-materials-common.ts": {
+      "sha256": "930074dd3aeedec2683a57fdb7a21d8836e09ab27b49b9177ad64f2c3a839986",
+      "bytes": 2329
+    },
+    "docs/bologna-materials-detail-crops.jpg": {
+      "sha256": "39b1ebd0b090fe7d0ea1c6decee76cbedcd457cd5336040c2b22476d2ec963e9",
+      "bytes": 441909
+    },
+    "docs/bologna-materials-finalize.ts": {
+      "sha256": "ce3dad3a071b1343b5c662f5e522c6cf45a9230a4e49cfba9fd82ea05e87f489",
+      "bytes": 2778
+    },
+    "docs/bologna-materials-implementation.md": {
+      "sha256": "aa32892035d37ae915a0a2519ee39c0fa686caca0b74d7ea14fb43f621fc0256",
+      "bytes": 22688
+    },
+    "docs/bologna-materials-preflight.md": {
+      "sha256": "18c55abbb7454e80939fab7de986a8de31edb3a22968b9ec685e502c32d8bdf1",
+      "bytes": 3621
+    },
+    "docs/bologna-materials-prepare.ts": {
+      "sha256": "d37752eeea0d98d89ae57289dccbd898705fa0950ff10fc84709573d4bcbae9a",
+      "bytes": 1651
+    },
+    "docs/bologna-materials-probe.ts": {
+      "sha256": "ab2cc961d7ed22e6dd0b97573ba6eae8f7850615f751bd524d5fabcab8e18c57",
+      "bytes": 3882
+    },
+    "docs/bologna-materials-qa.json": {
+      "sha256": "3112640ba4552c482b0289850044ebcfb3c34d18a45ba6cd604e3693db9c975e",
+      "bytes": 113432
+    },
+    "docs/bologna-materials-reference-board.jpg": {
+      "sha256": "e4253180ab806a2f3fcbce3df2a21ac4f0bb9aed867e58888a1f0ee43bc41642",
+      "bytes": 1499562
+    },
+    "docs/bologna-materials-seams-credited.jpg": {
+      "sha256": "6ea3c0e2eca371c22d6a22629365f42b1cb55a1ac24802a4b6110c211c13c34c",
+      "bytes": 392715
+    },
+    "docs/bologna-materials-seams-final.jpg": {
+      "sha256": "b8fee3b683e19c682060877ce4392195e9b7fefe75824bc8badc12b33243448d",
+      "bytes": 392848
+    },
+    "docs/bologna-materials-seams.jpg": {
+      "sha256": "6bed729073c02f22a34758f5e851b7085a6db16009db953ed158c79e327210b3",
+      "bytes": 384913
+    },
+    "docs/bologna-materials-seams.ts": {
+      "sha256": "c6e87a75e38de52c2220a762c9da9bda4749bccbf153c50751c85d4f5f62cf50",
+      "bytes": 2446
+    },
+    "docs/bologna-materials-spec.md": {
+      "sha256": "a0f629a86ab4814afbcf8b37317876f8f1cde4d11f92a87482e19c049acdfe3c",
+      "bytes": 2956
+    },
+    "docs/bologna-materials-tiles.ts": {
+      "sha256": "09633ac7f694e4fa3219a225527fba98faa441a059cad413d4214c07827bdb69",
+      "bytes": 3092
+    },
+    "docs/bologna-materials-viewer-close.png": {
+      "sha256": "a43dc43e837e4cdc70ccfa4a5ee6d883c96d1a0c612a61ae26458eb1513e8e90",
+      "bytes": 1069479
+    },
+    "docs/bologna-materials-viewer-medium.png": {
+      "sha256": "d2016b88562526a1f762fc0eaa2abee13987dbc1cb11e4879c0d71e5e7911090",
+      "bytes": 1866249
+    },
+    "docs/bologna-materials-viewer-overview.png": {
+      "sha256": "d0b44808c717c720a4d1142f2e428c4c7fee724745350d777d3940a186ea7e77",
+      "bytes": 1450972
+    },
+    "docs/bologna-materials-viewer-touch.png": {
+      "sha256": "76bdb9775da26122d5b3c8d76e25775005706a7dafc11f4cfd75c3980b3b0e0d",
+      "bytes": 425096
+    },
+    "docs/bologna-materials-viewer.ts": {
+      "sha256": "3575c17ca39475223ec3798a4ec1525d86eb18dcaf1fb5945ee54722f4d73915",
+      "bytes": 9418
+    },
+    "docs/bologna-materials-visuals.ts": {
+      "sha256": "dffffb246b7cf802e72270adaae181f0c067fa557631b77f1aa7c99b3c582bc5",
+      "bytes": 4128
+    },
+    "docs/bologna-materials.test.ts": {
+      "sha256": "43f95d53f9c1ca705ff8dc43f2c1c8cf4b2ad93353d2c4428faad3da28cf48a2",
+      "bytes": 4988
+    },
+    "pipeline/page/renderer.ts": {
+      "sha256": "1740c33fe6327f7f96790c88f3c019032c94737b0d9961c9bff63d13fcdb2f6a",
+      "bytes": 61436
+    },
+    "pipeline/page/ground.ts": {
+      "sha256": "085e8b20ebf7e029ca51ed622eec82d5270845b04279516671fdfb73bb90c692",
+      "bytes": 15844
+    },
+    "pipeline/src/render.ts": {
+      "sha256": "713c07ee277c63c948cb5b5759b7d916f6565baedad3aea2c42a7378d019023b",
+      "bytes": 7263
+    },
+    "pipeline/src/bologna-materials.ts": {
+      "sha256": "01ed75a4b0e0fa15086a696329b9f7eea316ac536643ca56c303fb9458d7ca63",
+      "bytes": 1216
+    },
+    "pipeline/page/bologna-materials.ts": {
+      "sha256": "f9e43bfc176d8d432d2431bc6f3f2b724ef4e288af00657c407d02a4dc1c3748",
+      "bytes": 3057
+    },
+    "plans/BO-006P1-procedural-visual-polish.md": {
+      "sha256": "5e14a9a2c3f6427367ce17286d21a1fdce607fdce2210a8afa905fb5ebeb3664",
+      "bytes": 22209
+    },
+    ".astro/dev.json": {
+      "sha256": "3fa1a4bce7c9b16bc0669835f14c12831f1ce0cb2162ca9535ccc9ad28104d59",
+      "bytes": 236
+    },
+    ".astro/dev.log": {
+      "sha256": "4b01e251f8cfb6162997091a88f2c2b8c8eb2318f5cafc2e14f3a9301dabdb55",
+      "bytes": 751
+    },
+    ".astro/settings.json": {
+      "sha256": "b0deced395afda6d680b7d8c50e9ff636173f3ee06ec4561929c33c9db19c4af",
+      "bytes": 58
+    },
+    ".astro/types.d.ts": {
+      "sha256": "9c9283a414423d9223e5ea86941b142443b8af7a007f77612dc2c098de2d2500",
+      "bytes": 39
+    }
+  },
+  "protectedFiles": 2181,
+  "intentionalSourceChanges": [
+    "pipeline/page/renderer.ts",
+    "pipeline/page/ground.ts",
+    "pipeline/src/render.ts"
+  ],
+  "humanVisualAcceptance": "PENDING",
+  "providerImageRequests": 0
+}

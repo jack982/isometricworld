@@ -18,7 +18,7 @@ import { chromium, type Page } from "playwright-core";
 import sharp from "sharp";
 import { areaTiles, openArea } from "./areas.ts";
 import { CAMERA, camera, llhToPixel } from "./camera.ts";
-import { CHROME, CHROME_ARGS, DERIVED, PIPELINE, writeAtomic } from "./paths.ts";
+import { CHROME, CHROME_ARGS, DATA, DERIVED, PIPELINE, writeAtomic } from "./paths.ts";
 import { REGIONS } from "./places.ts";
 
 const { values: args, positionals } = parseArgs({
@@ -33,8 +33,9 @@ const { values: args, positionals } = parseArgs({
   },
 });
 const areaName = positionals[0] ?? "rothschild";
-if (!["normal", "neutral"].includes(args.materials!)) throw new Error("materials must be normal or neutral");
+if (!["normal", "neutral", "bologna-early"].includes(args.materials!)) throw new Error("materials must be normal, neutral or bologna-early");
 const area = openArea(areaName);
+if(args.materials==="bologna-early"&&(area.region!=="bologna"||!DATA.endsWith("/data/bo-006p1-materials")))throw new Error("Bologna Early Preview requires its dedicated isolated data root");
 
 const COPERNICUS = "Copernicus DEM GLO-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA";
 /** Sources of the render manifest, per region data source (places.ts `sources`). */
@@ -50,7 +51,7 @@ const T = CAMERA.tile;
 
 
 async function buildPage() {
-  const dist = join(PIPELINE, "page", "dist");
+  const dist = args.materials==="bologna-early"?join(DATA,"renderer-dist"):join(PIPELINE, "page", "dist");
   mkdirSync(dist, { recursive: true });
   await esbuild.build({
     entryPoints: [join(PIPELINE, "page", "renderer.ts")],
@@ -73,7 +74,7 @@ async function openPage(browser: Awaited<ReturnType<typeof chromium.launch>>, di
     return route.fulfill({ body: readFileSync(file), contentType: type });
   });
   page.on("pageerror", (e) => console.error("  [page]", e.message));
-  await page.goto(`http://iso.local/?region=${area.region}&ss=${args.ss}&markers=${encodeURIComponent(args.markers!)}${args.materials === "neutral" ? "&materials=neutral" : ""}`);
+  await page.goto(`http://iso.local/?region=${area.region}&ss=${args.ss}&markers=${encodeURIComponent(args.markers!)}${args.materials !== "normal" ? "&materials="+args.materials : ""}`);
   await page.waitForFunction(() => window.ready === true, null, { timeout: 30_000 });
   return page;
 }
@@ -126,9 +127,12 @@ async function main() {
     await browser.close();
   }
 
+  const original=args.materials==="bologna-early"&&existsSync(manifestPath)?JSON.parse(readFileSync(manifestPath,"utf8")):{};
   writeFileSync(manifestPath, JSON.stringify({
+    ...original,
     area: areaName, title: area.title, bbox: area.bbox, camera: camera(),
-    tiles: all.map(([x, y]) => ({ x, y })), attributions: ATTRIBUTIONS,
+    tiles: all.map(([x, y]) => ({ x, y })), attributions: args.materials==="bologna-early"?original.attributions??ATTRIBUTIONS:ATTRIBUTIONS,
+    ...(args.materials==="bologna-early"?{visualProfile:"bologna-early",humanVisualAcceptance:"PENDING"}:{}),
   }, null, 2));
 }
 
