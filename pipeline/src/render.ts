@@ -35,7 +35,7 @@ const { values: args, positionals } = parseArgs({
 const areaName = positionals[0] ?? "rothschild";
 if (!["normal", "neutral", "bologna-early"].includes(args.materials!)) throw new Error("materials must be normal, neutral or bologna-early");
 const area = openArea(areaName);
-if(args.materials==="bologna-early"&&(area.region!=="bologna"||!DATA.endsWith("/data/bo-006p1-materials")))throw new Error("Bologna Early Preview requires its dedicated isolated data root");
+if(args.materials==="bologna-early"&&(area.region!=="bologna"||!["/data/bo-006p1-materials", "/data/bo-008a-post-launch"].some(root => DATA.endsWith(root))))throw new Error("Bologna Early Preview requires its dedicated isolated data root");
 
 const COPERNICUS = "Copernicus DEM GLO-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA";
 /** Sources of the render manifest, per region data source (places.ts `sources`). */

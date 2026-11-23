@@ -11,6 +11,7 @@ import { deckHeight } from "../src/bridges.ts";
 import type { BuildingMetadata, PorticoPlan } from "../src/bologna-metadata.ts";
 import { appendArchitecturalBuilding, appendPortico, architectureBuffers, architectureMesh } from "./architecture.ts";
 import { neutralBuildingMaterial } from "./neutral.ts";
+import { bolognaTrunkScale } from "../src/bologna-tree-trunks.ts";
 import { identitySeed, profileEnabled, seedAttributes } from "../src/bologna-materials.ts";
 import { bolognaBuildingMaterial } from "./bologna-materials.ts";
 
@@ -529,6 +530,10 @@ const treeMaterial = new THREE.ShaderMaterial({
   uniforms: { sun: { value: SUN }, styled: { value: STYLED }, bologna: { value: BOLOGNA_MATERIALS } },
 });
 
+// Crowns keep the approved green profile; bark retains its existing brown instanceColor.
+const bolognaTrunkMaterial = BOLOGNA_MATERIALS ? treeMaterial.clone() : null;
+if (bolognaTrunkMaterial) bolognaTrunkMaterial.uniforms.bologna.value = false;
+
 /** Lumpy crown: an icosphere pushed in and out per vertex, so crowns read as foliage, not balls. */
 function crownGeometry() {
   const g = new THREE.IcosahedronGeometry(1, 2), p = g.attributes.position as THREE.BufferAttribute;
@@ -895,7 +900,7 @@ function buildObjects(data: TileObjects) {
   if (architecturalMesh) {if(BOLOGNA_MATERIALS){architecturalMesh.geometry.setAttribute("bolognaSeed",new THREE.Float32BufferAttribute(architecturalSeeds,1));architecturalMesh.material.dispose();architecturalMesh.material=bolognaArchitectureMaterial!;}objects.add(architecturalMesh);}
   if (data.t.length) {
     const crowns = new THREE.InstancedMesh(STYLED ? CROWN : new THREE.IcosahedronGeometry(1, 2), treeMaterial, data.t.length);
-    const trunks = new THREE.InstancedMesh(new THREE.CylinderGeometry(1, 1, 1, 6).rotateX(Math.PI / 2).translate(0, 0, 0.5), treeMaterial, data.t.length);
+    const trunks = new THREE.InstancedMesh(new THREE.CylinderGeometry(1, 1, 1, 6).rotateX(Math.PI / 2).translate(0, 0, 0.5), bolognaTrunkMaterial ?? treeMaterial, data.t.length);
     const m = new THREE.Matrix4(), c = new THREE.Color(), bark = new THREE.Color(0.45, 0.36, 0.28);
     data.t.forEach(([x, y, r, ch], i) => {
       const g = ground(x, y), [name, , col, sxy, sz, palm] = species(x, y, r);
@@ -916,7 +921,8 @@ function buildObjects(data: TileObjects) {
       } else {
         m.makeScale(r * sxy, r * sxy, r * sz).setPosition(x, y, g + ch);
         crowns.setMatrixAt(i, m);
-        m.makeScale(0, 0, 0);
+        if (BOLOGNA_MATERIALS) m.makeScale(...bolognaTrunkScale(r, ch)).setPosition(x, y, g);
+        else m.makeScale(0, 0, 0);
         trunks.setMatrixAt(i, m);
       }
       crowns.setColorAt(i, c.setRGB(col[0], col[1], col[2]));

@@ -1,5 +1,6 @@
 ---
 /** The map page of one city: its region's flat map, opened centred on the city. */
+import BolognaProjectCredit from "./BolognaProjectCredit.astro";
 import { CITIES, REGIONS } from "../../../pipeline/src/places.ts";
 import { existsSync, readFileSync } from "node:fs";
 import { releaseConfig } from "../../bologna-release.ts";
@@ -104,7 +105,7 @@ const pageUrl = new URL(Astro.url.pathname.replace(/(.)\/$/, "$1"), site).href, 
 			// a deep link (#@x,y,z, #metro, ?at=) opens somewhere else: no preview
 			if (/^#(@|metro)/.test(location.hash) || new URLSearchParams(location.search).has("at")) document.getElementById("preview")?.remove();
 		</script>
-		<footer id="credits">{bologna && <><span class="credit">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) · </span><span class="credit"><a href="https://opendata.comune.bologna.it/explore/dataset/c_a944ctc_edifici_pl/">Comune di Bologna – SIT</a>, CC BY 4.0 (projected, filtered and extruded) · </span><span class="credit"><a href="https://opendata.comune.bologna.it/explore/dataset/alberi-manutenzioni/">Settore Ambiente e Verde</a>, CC BY 4.0 (class-based estimates) · </span><span class="credit">Appearance: Zairon / Congolandia.g / Raffacossa, CC BY-SA 4.0 (appearance only; estimated geometry) · </span><span class="credit">© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved · </span><span class="credit">Made by Dmytro Krasun · <a href="https://github.com/jack982/isometricworld">Source and method</a></span></>}</footer>
+		<footer id="credits">{bologna && <><span class="credit">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) · </span><span class="credit"><a href="https://opendata.comune.bologna.it/explore/dataset/c_a944ctc_edifici_pl/">Comune di Bologna – SIT</a>, CC BY 4.0 (projected, filtered and extruded) · </span><span class="credit"><a href="https://opendata.comune.bologna.it/explore/dataset/alberi-manutenzioni/">Settore Ambiente e Verde</a>, CC BY 4.0 (class-based estimates) · </span><span class="credit">Appearance: Zairon / Congolandia.g / Raffacossa, CC BY-SA 4.0 (appearance only; estimated geometry) · </span><span class="credit">© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved</span><BolognaProjectCredit /></>}</footer>
 		<!-- video mode (?video or V): big credit line above the area social apps cover with their UI -->
 		<div id="video-credit">{region.credits.map((line, i) => <>{i > 0 && <br />}{line}</>)}</div>
 
@@ -136,6 +137,11 @@ const pageUrl = new URL(Astro.url.pathname.replace(/(.)\/$/, "$1"), site).href, 
 				padding: 3px calc(8px + env(safe-area-inset-right, 0px)) calc(3px + env(safe-area-inset-bottom, 0px)) 8px;
 				background: rgba(255, 255, 255, 0.85); color: #333; border-top-left-radius: 6px; }
 			#credits .credit { white-space: nowrap; }
+			#bologna-project-credit { display: block; margin-top: 3px; white-space: normal; }
+			#bologna-project-credit a:focus-visible { outline: 2px solid #0b63c5; outline-offset: 2px; }
+			#credits #bologna-project-credit a { color: #064f9f; }
+			#video-credit #bologna-project-credit { color: #fff; background: #10151d; padding: 3px 6px; border-radius: 3px; }
+			#video-credit #bologna-project-credit a { color: #bfe0ff; text-decoration: underline; pointer-events: auto; }
 			#credits a { color: #0b63c5; text-decoration: none; touch-action: manipulation; }
 			@media (pointer: coarse) { #credits { font-size: 12px; } #credits a { padding: 4px 0; } }
 			/* phones: a full-width bar with left-aligned lines, clear of the notch corners and the home indicator */

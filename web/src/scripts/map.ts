@@ -1,3 +1,4 @@
+import { installBolognaProjectCredit } from "../lib/bologna-project-credit.ts";
 import OpenSeadragon from "openseadragon";
 import { bolognaAnalytics } from "./bologna-analytics.ts";
 import type { BolognaRelease } from "../../bologna-release.ts";
@@ -37,6 +38,7 @@ interface Border { id: number; name: string; name_en?: string; rings: Array<Arra
 const city = CITIES[document.body.dataset.city!], REGION = document.body.dataset.region!;
 // map data lives on R2; the dev server serves /regions from the export cache, falling back to R2
 const release = __BOLOGNA_RELEASE__;
+const retainedProjectCredit = release ? document.getElementById("bologna-project-credit") : null;
 if(release && REGION!=="bologna") throw new Error("Bologna release region mismatch");
 const analytics = bolognaAnalytics(release?.analytics ?? null);
 const BASE = release?.base ?? `${import.meta.env.DEV ? "" : __TILES_ORIGIN__}/regions/${REGION}`;
@@ -343,10 +345,14 @@ document.getElementById("credits")!.innerHTML = [
     ] : [`<a href="https://opendatasource.tel-aviv.gov.il/">Tel Aviv-Yafo Municipality</a>`]),
   `<a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM" title="${COPERNICUS_CREDIT}">Copernicus DEM</a>`,
   ...(world.localPreview ? [`Terrain: ${COPERNICUS_CREDIT}`] : []),
-  // the method to recreate the derived database (ODbL) and the code
-  `<a href="https://github.com/krasun/isometricworld">Source</a>`,
-  REGION === "stuttgart" // the Stuttgart region was built by Lukas Hermann
-    ? `Made by <a href="https://lukashermann.dev/">Lukas Hermann</a> with <a href="https://dmytrokrasun.com">Dmytro Krasun</a>`
-    : `Made by <a href="https://dmytrokrasun.com">Dmytro Krasun</a>`,
+  // Bologna's shared project credit supplies authorship; other editions retain their original footer.
+  ...(!release ? [
+    `<a href="https://github.com/krasun/isometricworld">Source</a>`,
+    REGION === "stuttgart"
+      ? `Made by <a href="https://lukashermann.dev/">Lukas Hermann</a> with <a href="https://dmytrokrasun.com">Dmytro Krasun</a>`
+      : `Made by <a href="https://dmytrokrasun.com">Dmytro Krasun</a>`,
+  ] : []),
 // each credit stays on one line; the separator rides at the end of the previous one so no line starts with "·"
 ].map((c, i, all) => `<span class="credit">${c}${i < all.length - 1 ? " ·" : ""}</span>`).join(" ");
+
+if (release) installBolognaProjectCredit(document, retainedProjectCredit);

@@ -1,0 +1,14 @@
+/** Read-only provenance audit first; then one isolated workspace, never a release package. */
+import assert from 'node:assert/strict';
+import {cpSync,existsSync,mkdirSync,readFileSync} from 'node:fs';
+import {ALLOWED,BASE,CANDIDATE,ROOT,R3,inventory,pin,read,save,write} from './bo-008a-common.ts';
+assert.equal(process.version,'v24.22.3');assert(!existsSync(ROOT),'ISOLATED_ROOT_ALREADY_EXISTS');
+const manifest=read(R3+'/manifest/release.json'),p1=read('docs/bologna-materials-checksums.json').files;
+const initialDifferences=[];for(const[p,v]of Object.entries(p1))if(JSON.stringify(pin(p))!==JSON.stringify(v))initialDifferences.push({path:p,expected:v,actual:pin(p)});assert.equal(initialDifferences.length,0,'P1_PREEXISTING_DIFFERENCE_REQUIRES_AUDIT');
+let objects=0;for(const o of manifest.objects){const expected={sha256:o.sha256,bytes:o.bytes};assert.deepEqual(pin(o.source),expected);assert.deepEqual(pin(R3+'/'+o.packagePath),expected);objects++;}assert.equal(objects,146);assert.deepEqual(pin('data/bo-005i-local/assets.json'),manifest.sourceInventory);assert.deepEqual(pin('data/bo-006p1-materials/web/regions/bologna/data/world.json'),manifest.sourceWorld);
+const scene=read(BASE+'/manifest.json');assert.equal(scene.visualProfile,'bologna-early');assert.equal(scene.tiles.length,10);
+const historical=Object.keys(read('data/bo-006p1-materials/preservation.json').files);const paths=[...historical,ROOT,...Object.keys(read('docs/bo-005i-checksums.json').files),'pipeline/src','pipeline/page','web/src','web/dist','release','docs','ATTRIBUTION.md','README.md'];
+const files=Object.fromEntries(Object.entries(inventory(paths)).filter(([p])=>!p.startsWith('docs/bo-008a-')&&!p.startsWith(ROOT+'/')));
+mkdirSync(ROOT);save(ROOT+'/preservation.json',{files,allowed:ALLOWED,p1Inventory:pin('docs/bologna-materials-checksums.json'),p1Pins:351,initialDifferences,head:'6279ac7b4989b62f7aeb076f7d4aa4b4805a91d0',branch:'feature/bo-008A-post-launch-tree-trunks-and-credits',initialUntracked:['plans/BO-008A-post-launch-tree-trunks-and-credits.md'],remoteActions:0});for(const p of ALLOWED)write(ROOT+'/source-before/'+p,readFileSync(p));
+mkdirSync(CANDIDATE,{recursive:true});for(const p of['scene','ground','manifest.json'])cpSync(BASE+'/'+p,CANDIDATE+'/'+p,{recursive:true,errorOnExist:true,force:false});
+save(ROOT+'/provenance.json',{r3:R3,manifest:pin(R3+'/manifest/release.json'),approvedExport:'data/bo-006p1-materials/web/regions/bologna',renderRoot:BASE,renderManifest:pin(BASE+'/manifest.json'),originalRenderer:pin('data/bo-006p1-materials/renderer-dist/renderer.js'),exportObjects:objects,sourceTiles:10,camera:scene.camera,bbox:scene.bbox,node:process.version,newCandidate:CANDIDATE,claim:'R3 objects match P1 export SHA-256, whose ten PNG sources/scene/ground and saved original renderer are preserved. No guessed regeneration.'});console.log({objects,protected:Object.keys(files).length,p1Pins:351,newRoot:ROOT});

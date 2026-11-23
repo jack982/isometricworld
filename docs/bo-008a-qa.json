@@ -1,0 +1,3320 @@
+{
+  "CREDITS": "PASS",
+  "TREE_TRUNKS": "PASS",
+  "REGRESSIONS": "PASS",
+  "HUMAN_VISUAL_ACCEPTANCE": "PENDING",
+  "READY_FOR_OPERATOR_UMAMI_SETUP": "YES",
+  "REMOTE_ACTIONS": 0,
+  "DEPLOYMENT": "NOT_PERFORMED",
+  "COMMIT": "NOT_PERFORMED",
+  "PAINTING": "NOT_PERFORMED",
+  "releaseCreated": false,
+  "baseline": {
+    "r3": "release/bo-early-20261121-p1-68dcf8b97751-r3",
+    "r3Manifest": {
+      "sha256": "8e1e0da514e8faa40fe709895f231f9909cc4eeb940625dacfeb7ea9afc2a5a6",
+      "bytes": 100745
+    },
+    "r3ChecksumEntries": 171,
+    "p1Pins": {
+      "total": 351,
+      "unchanged": 349,
+      "intentionalSourceBackups": 2
+    },
+    "preservedInitialFiles": 2998,
+    "intentionalSourceChanges": [
+      {
+        "path": "pipeline/page/renderer.ts",
+        "before": {
+          "sha256": "1740c33fe6327f7f96790c88f3c019032c94737b0d9961c9bff63d13fcdb2f6a",
+          "bytes": 61436
+        },
+        "after": {
+          "sha256": "7f97565d37a58bc6023ed17834dfa8443757293efcd2a93990169c9a2142bdb0",
+          "bytes": 61874
+        },
+        "archivedOriginal": "data/bo-008a-post-launch/source-before/pipeline/page/renderer.ts"
+      },
+      {
+        "path": "pipeline/src/render.ts",
+        "before": {
+          "sha256": "713c07ee277c63c948cb5b5759b7d916f6565baedad3aea2c42a7378d019023b",
+          "bytes": 7263
+        },
+        "after": {
+          "sha256": "ef5e742516094dabf2b6d66e0bf579297511cb6e7866cdbedaf5ba060426b890",
+          "bytes": 7313
+        },
+        "archivedOriginal": "data/bo-008a-post-launch/source-before/pipeline/src/render.ts"
+      },
+      {
+        "path": "web/src/components/MapPage.astro",
+        "before": {
+          "sha256": "86902c72f124a1adc85acb68a9935502a0169ae07e4886c5f1ecdbaba40b72ac",
+          "bytes": 13425
+        },
+        "after": {
+          "sha256": "2fd294e0384e9069e046a741825c58cf0233fd6d449fa5f08b4fe12d8c9b9051",
+          "bytes": 13983
+        },
+        "archivedOriginal": "data/bo-008a-post-launch/source-before/web/src/components/MapPage.astro"
+      },
+      {
+        "path": "web/src/scripts/map.ts",
+        "before": {
+          "sha256": "0884c9feccdb38c155b456d57e6c6d4bc1a570d13860f539361ed7e3a6214c89",
+          "bytes": 21172
+        },
+        "after": {
+          "sha256": "2de01e753e9a82ff75dee52c520cf64c0074d7627ba37561e4d72c4ccfd2905f",
+          "bytes": 21426
+        },
+        "archivedOriginal": "data/bo-008a-post-launch/source-before/web/src/scripts/map.ts"
+      }
+    ],
+    "sourceRender": "data/bo-006p1-materials/derived/piazza-maggiore",
+    "sourceManifest": {
+      "sha256": "68dcf8b9775174ae2606de4fd9342be0b5859b859902b55f3650cdc9950ffc89",
+      "bytes": 3422
+    }
+  },
+  "candidate": {
+    "render": "data/bo-008a-post-launch/derived/piazza-maggiore",
+    "export": "data/bo-008a-post-launch/web/regions/bologna",
+    "tiles": 10,
+    "avifTiles": 140,
+    "previewAvif": 2,
+    "json": 4,
+    "exportFiles": 146,
+    "sourceSeams": 13,
+    "avifSeams": 66
+  },
+  "diagnosis": {
+    "instances": {
+      "instances": 346,
+      "zeroBefore": 281,
+      "nonzeroBefore": 65,
+      "restored": 281,
+      "crownsIdentical": 346,
+      "existingStemMatricesIdentical": 65
+    },
+    "uniqueTrees": 338,
+    "zeroScaleRootCause": "Non-palm branch explicitly made a (0,0,0) trunk matrix",
+    "colorRootCause": "Shared Bologna crown shader discarded brown instanceColor on existing stems",
+    "fix": "Bounded 0.10–0.22 m procedural radius, original crown-center height; bark uses cloned existing material with Bologna green override disabled; original data and crowns unchanged"
+  },
+  "height": {
+    "changedPixels": 99,
+    "unchangedTiles": 2,
+    "changedTiles": 8,
+    "allHeightBytesIdentical": false,
+    "outsideStemMaskPixels": 0,
+    "maskHaloPixels": 1
+  },
+  "color": {
+    "changedPixels": 13336,
+    "outsideStemMaskPixels": 0,
+    "maskHaloPixels": 3
+  },
+  "samples": [
+    {
+      "tile": [
+        -1,
+        -1
+      ],
+      "index": 16,
+      "tuple": [
+        -127.43661144585755,
+        29.886853400432578,
+        1.98,
+        7.317
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "136384",
+        "coordinate": {
+          "lon": 11.341397782016749,
+          "lat": 44.49406894435388
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        748.0876104885015,
+        405.9010035900424
+      ],
+      "crownPixel": [
+        748.0876104885015,
+        385.2054126484059
+      ],
+      "globalArtPixel": [
+        -275.91238951149853,
+        -618.0989964099576
+      ],
+      "fixedWindowPixel": [
+        620.0876104885015,
+        277.90100359004236
+      ],
+      "insideFixedWindow": true,
+      "groundM": 107.2865040184633,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.10890000313520432,
+      "existingStem": false,
+      "visibleStemPixels": 28,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 171,
+      "nearestTreePixelDistance": 12.901670149516654,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "recovered zero-scale stem",
+      "id": "P1",
+      "crop": {
+        "left": 684,
+        "top": 306,
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "tile": [
+        -1,
+        -1
+      ],
+      "index": 30,
+      "tuple": [
+        -131.36552259415618,
+        30.63666308960903,
+        1.98,
+        7.317
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "136385",
+        "coordinate": {
+          "lon": 11.341348384937724,
+          "lat": 44.49407569128279
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        739.0957577126408,
+        396.64899427832125
+      ],
+      "crownPixel": [
+        739.0957577126408,
+        375.9533898403636
+      ],
+      "globalArtPixel": [
+        -284.90424228735924,
+        -627.3510057216788
+      ],
+      "fixedWindowPixel": [
+        611.0957577126408,
+        268.6489942783212
+      ],
+      "insideFixedWindow": true,
+      "groundM": 107.24922965450803,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.10890000313520432,
+      "existingStem": false,
+      "visibleStemPixels": 28,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 239,
+      "nearestTreePixelDistance": 12.901670149516654,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "recovered zero-scale stem",
+      "id": "P2",
+      "crop": {
+        "left": 675,
+        "top": 297,
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "tile": [
+        -1,
+        -1
+      ],
+      "index": 31,
+      "tuple": [
+        -143.02339688171787,
+        31.03472305892403,
+        1.98,
+        7.317
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "136386",
+        "coordinate": {
+          "lon": 11.34120181424821,
+          "lat": 44.49407927126146
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        707.2482125150806,
+        372.635534313916
+      ],
+      "crownPixel": [
+        707.2482125150806,
+        351.9399363772944
+      ],
+      "globalArtPixel": [
+        -316.7517874849194,
+        -651.364465686084
+      ],
+      "fixedWindowPixel": [
+        579.2482125150806,
+        244.63553431391597
+      ],
+      "insideFixedWindow": true,
+      "groundM": 107.21444191401491,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.10890000313520432,
+      "existingStem": false,
+      "visibleStemPixels": 25,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 199,
+      "nearestTreePixelDistance": 12.896999661389483,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "recovered zero-scale stem",
+      "id": "P3",
+      "crop": {
+        "left": 643,
+        "top": 273,
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "tile": [
+        -2,
+        0
+      ],
+      "index": 54,
+      "tuple": [
+        -95.63072203044268,
+        -513.2824718493381,
+        4.29,
+        15.8535
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "1562",
+        "coordinate": {
+          "lon": 11.341797767270274,
+          "lat": 44.48918089749391
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        325.7334090128527,
+        512.5183975602035
+      ],
+      "crownPixel": [
+        325.7334090128529,
+        467.67793081892523
+      ],
+      "globalArtPixel": [
+        -1722.2665909871473,
+        512.5183975602035
+      ],
+      "fixedWindowPixel": [
+        -826.2665909871473,
+        1408.5183975602035
+      ],
+      "insideFixedWindow": false,
+      "groundM": 114.12176645076447,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.2199999988079071,
+      "existingStem": false,
+      "visibleStemPixels": 62,
+      "baselineGreenStemPixels": 52,
+      "crownGreenPixels": 324,
+      "nearestTreePixelDistance": 33.69675310796344,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "recovered zero-scale stem",
+      "id": "P4",
+      "crop": {
+        "left": 262,
+        "top": 413,
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "tile": [
+        1,
+        0
+      ],
+      "index": 3,
+      "tuple": [
+        510.3892767817829,
+        184.0439847575022,
+        4.29,
+        15.8535
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "49813",
+        "coordinate": {
+          "lon": 11.34941710616159,
+          "lat": 44.49545605474291
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        940.1539065716418,
+        362.19679193419654
+      ],
+      "crownPixel": [
+        940.1539065716418,
+        317.35632615690065
+      ],
+      "globalArtPixel": [
+        1964.1539065716418,
+        362.19679193419654
+      ],
+      "fixedWindowPixel": [
+        2860.1539065716415,
+        1258.1967919341964
+      ],
+      "insideFixedWindow": false,
+      "groundM": 102.70506452107591,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.2199999988079071,
+      "existingStem": false,
+      "visibleStemPixels": 62,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 324,
+      "nearestTreePixelDistance": 36.66688063038825,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "recovered zero-scale stem",
+      "id": "P5",
+      "crop": {
+        "left": 876,
+        "top": 262,
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "tile": [
+        1,
+        0
+      ],
+      "index": 4,
+      "tuple": [
+        506.25737944457876,
+        172.26276053383785,
+        4.29,
+        15.8535
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "49814",
+        "coordinate": {
+          "lon": 11.349365144430992,
+          "lat": 44.49535003694351
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        895.1447731924809,
+        376.6420826446493
+      ],
+      "crownPixel": [
+        895.1447731924809,
+        331.80160960796434
+      ],
+      "globalArtPixel": [
+        1919.144773192481,
+        376.6420826446493
+      ],
+      "fixedWindowPixel": [
+        2815.144773192481,
+        1272.6420826446492
+      ],
+      "insideFixedWindow": false,
+      "groundM": 103.00678162002164,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.2199999988079071,
+      "existingStem": false,
+      "visibleStemPixels": 62,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 324,
+      "nearestTreePixelDistance": 39.291568164193556,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "recovered zero-scale stem",
+      "id": "P6",
+      "crop": {
+        "left": 831,
+        "top": 277,
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "tile": [
+        -1,
+        -1
+      ],
+      "index": 24,
+      "tuple": [
+        -186.48694530527627,
+        -90.41453121699271,
+        1.5,
+        2.725
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "33702",
+        "coordinate": {
+          "lon": 11.340655405254129,
+          "lat": 44.492986324002295
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        240.80438163814415,
+        517.6188887348628
+      ],
+      "crownPixel": [
+        240.80438163814415,
+        478.0209135481069
+      ],
+      "globalArtPixel": [
+        -783.1956183618558,
+        -506.3811112651372
+      ],
+      "fixedWindowPixel": [
+        112.80438163814415,
+        389.6188887348628
+      ],
+      "insideFixedWindow": true,
+      "groundM": 111.09930581131164,
+      "baselineZeroScale": false,
+      "restoredRadiusM": null,
+      "existingStem": true,
+      "visibleStemPixels": 76,
+      "baselineGreenStemPixels": 57,
+      "crownGreenPixels": 232,
+      "nearestTreePixelDistance": 17.546120492361233,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "already visible legacy stem control",
+      "id": "C1",
+      "crop": {
+        "left": 177,
+        "top": 418,
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "tile": [
+        -1,
+        -1
+      ],
+      "index": 3,
+      "tuple": [
+        -135.9,
+        55.7,
+        3,
+        6
+      ],
+      "source": {
+        "kind": "OSM",
+        "id": 6482152909,
+        "coordinate": {
+          "lat": 44.4943011,
+          "lon": 11.3412913
+        },
+        "matchDistanceM": 0.016318961744898042
+      },
+      "pixel": [
+        797.1601640166208,
+        339.4337445599056
+      ],
+      "crownPixel": [
+        797.1601640166208,
+        316.8063291487593
+      ],
+      "globalArtPixel": [
+        -226.8398359833792,
+        -684.5662554400944
+      ],
+      "fixedWindowPixel": [
+        669.1601640166208,
+        211.43374455990556
+      ],
+      "insideFixedWindow": true,
+      "groundM": 106.54906519725652,
+      "baselineZeroScale": false,
+      "restoredRadiusM": null,
+      "existingStem": true,
+      "visibleStemPixels": 63,
+      "baselineGreenStemPixels": 38,
+      "crownGreenPixels": 264,
+      "nearestTreePixelDistance": 15.148097169675319,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "already visible legacy stem control",
+      "id": "C2",
+      "crop": {
+        "left": 733,
+        "top": 239,
+        "width": 128,
+        "height": 128
+      }
+    },
+    {
+      "tile": [
+        -1,
+        -1
+      ],
+      "index": 2,
+      "tuple": [
+        -139.9,
+        62.2,
+        3,
+        6
+      ],
+      "source": {
+        "kind": "OSM",
+        "id": 2130094732,
+        "coordinate": {
+          "lat": 44.4943597,
+          "lon": 11.3412406
+        },
+        "matchDistanceM": 0.03796859345951619
+      },
+      "pixel": [
+        804.2312318284863,
+        318.7464202580807
+      ],
+      "crownPixel": [
+        804.2312318284863,
+        296.119011560238
+      ],
+      "globalArtPixel": [
+        -219.76876817151367,
+        -705.2535797419193
+      ],
+      "fixedWindowPixel": [
+        676.2312318284863,
+        190.74642025808066
+      ],
+      "insideFixedWindow": true,
+      "groundM": 106.43851764400995,
+      "baselineZeroScale": false,
+      "restoredRadiusM": null,
+      "existingStem": true,
+      "visibleStemPixels": 30,
+      "baselineGreenStemPixels": 16,
+      "crownGreenPixels": 232,
+      "nearestTreePixelDistance": 19.156539636003185,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "already visible legacy stem control",
+      "id": "C3",
+      "crop": {
+        "left": 740,
+        "top": 219,
+        "width": 128,
+        "height": 128
+      }
+    }
+  ],
+  "occlusionControls": [
+    {
+      "tile": [
+        0,
+        -2
+      ],
+      "index": 4,
+      "tuple": [
+        -374.5,
+        409.7,
+        3,
+        6
+      ],
+      "source": {
+        "kind": "OSM",
+        "id": 2130156639,
+        "coordinate": {
+          "lat": 44.4974872,
+          "lon": 11.3382914
+        },
+        "matchDistanceM": 0.04104398138346879
+      },
+      "pixel": [
+        99.5606693177615,
+        192.69181625241777
+      ],
+      "crownPixel": [
+        99.5606693177615,
+        175.72124637457227
+      ],
+      "globalArtPixel": [
+        99.5606693177615,
+        -1855.3081837475822
+      ],
+      "fixedWindowPixel": [
+        995.5606693177615,
+        -959.3081837475822
+      ],
+      "insideFixedWindow": false,
+      "groundM": 101.43735252089101,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.16500000655651093,
+      "existingStem": false,
+      "visibleStemPixels": 0,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 269,
+      "nearestTreePixelDistance": 16.549803744428477,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "occluded by existing depth-tested scene"
+    },
+    {
+      "tile": [
+        0,
+        -2
+      ],
+      "index": 6,
+      "tuple": [
+        -355,
+        412.1,
+        3,
+        6
+      ],
+      "source": {
+        "kind": "OSM",
+        "id": 2130156650,
+        "coordinate": {
+          "lat": 44.4975089,
+          "lon": 11.3385366
+        },
+        "matchDistanceM": 0.05136826281050318
+      },
+      "pixel": [
+        161.503206086354,
+        225.57795916360237
+      ],
+      "crownPixel": [
+        161.503206086354,
+        208.60738823616862
+      ],
+      "globalArtPixel": [
+        161.503206086354,
+        -1822.4220408363976
+      ],
+      "fixedWindowPixel": [
+        1057.503206086354,
+        -926.4220408363976
+      ],
+      "insideFixedWindow": false,
+      "groundM": 101.90187546523521,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.16500000655651093,
+      "existingStem": false,
+      "visibleStemPixels": 0,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 316,
+      "nearestTreePixelDistance": 12.63938568174292,
+      "axisIsolated": false,
+      "inTile": true,
+      "classification": "occluded by existing depth-tested scene"
+    },
+    {
+      "tile": [
+        0,
+        -2
+      ],
+      "index": 10,
+      "tuple": [
+        -366.83955174703317,
+        410.2159872853331,
+        1.5,
+        2.725
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "137262",
+        "coordinate": {
+          "lon": 11.33838757896412,
+          "lat": 44.49749149156388
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        122.68708342291347,
+        206.45399313770122
+      ],
+      "crownPixel": [
+        122.68708342291347,
+        198.74653831029718
+      ],
+      "globalArtPixel": [
+        122.68708342291347,
+        -1841.5460068622988
+      ],
+      "fixedWindowPixel": [
+        1018.6870834229135,
+        -945.5460068622988
+      ],
+      "insideFixedWindow": false,
+      "groundM": 101.623613137243,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.10000000149011612,
+      "existingStem": false,
+      "visibleStemPixels": 0,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 294,
+      "nearestTreePixelDistance": 20.493222021210457,
+      "axisIsolated": false,
+      "inTile": true,
+      "classification": "occluded by existing depth-tested scene"
+    },
+    {
+      "tile": [
+        0,
+        -2
+      ],
+      "index": 13,
+      "tuple": [
+        -376.0024930072103,
+        404.06482118530585,
+        1.5,
+        2.725
+      ],
+      "source": {
+        "kind": "municipal",
+        "id": "126720",
+        "coordinate": {
+          "lon": 11.338272374095949,
+          "lat": 44.497436131762555
+        },
+        "matchDistanceM": 0
+      },
+      "pixel": [
+        79.37221828771271,
+        200.93277229211958
+      ],
+      "crownPixel": [
+        79.37221828771271,
+        193.22530274428118
+      ],
+      "globalArtPixel": [
+        79.37221828771271,
+        -1847.0672277078804
+      ],
+      "fixedWindowPixel": [
+        975.3722182877127,
+        -951.0672277078804
+      ],
+      "insideFixedWindow": false,
+      "groundM": 101.4459879987015,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.10000000149011612,
+      "existingStem": false,
+      "visibleStemPixels": 0,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 0,
+      "nearestTreePixelDistance": 14.2171568895917,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "occluded by existing depth-tested scene"
+    },
+    {
+      "tile": [
+        -2,
+        -1
+      ],
+      "index": 5,
+      "tuple": [
+        -326,
+        -375.9,
+        3,
+        6
+      ],
+      "source": {
+        "kind": "OSM",
+        "id": 3234842164,
+        "coordinate": {
+          "lat": 44.4904173,
+          "lon": 11.3389016
+        },
+        "matchDistanceM": 0.016494155912087027
+      },
+      "pixel": [
+        62.727018403995544,
+        802.962460289196
+      ],
+      "crownPixel": [
+        62.727018403995544,
+        785.9918937413136
+      ],
+      "globalArtPixel": [
+        -1985.2729815960045,
+        -221.03753971080403
+      ],
+      "fixedWindowPixel": [
+        -1089.2729815960045,
+        674.962460289196
+      ],
+      "insideFixedWindow": false,
+      "groundM": 113.43319567819125,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.16500000655651093,
+      "existingStem": false,
+      "visibleStemPixels": 0,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 167,
+      "nearestTreePixelDistance": 45.6573531628109,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "occluded by existing depth-tested scene"
+    },
+    {
+      "tile": [
+        -2,
+        -1
+      ],
+      "index": 8,
+      "tuple": [
+        -274.2,
+        -332.9,
+        3,
+        6
+      ],
+      "source": {
+        "kind": "OSM",
+        "id": 3234842177,
+        "coordinate": {
+          "lat": 44.4908038,
+          "lon": 11.3395531
+        },
+        "matchDistanceM": 0.04592250941360067
+      },
+      "pixel": [
+        330.8618753032363,
+        819.301063472406
+      ],
+      "crownPixel": [
+        330.8618753032363,
+        802.330501142417
+      ],
+      "globalArtPixel": [
+        -1717.1381246967637,
+        -204.69893652759401
+      ],
+      "fixedWindowPixel": [
+        -821.1381246967637,
+        691.301063472406
+      ],
+      "insideFixedWindow": false,
+      "groundM": 113.87915816797688,
+      "baselineZeroScale": true,
+      "restoredRadiusM": 0.16500000655651093,
+      "existingStem": false,
+      "visibleStemPixels": 0,
+      "baselineGreenStemPixels": 0,
+      "crownGreenPixels": 225,
+      "nearestTreePixelDistance": 205.36388898471947,
+      "axisIsolated": true,
+      "inTile": true,
+      "classification": "occluded by existing depth-tested scene"
+    }
+  ],
+  "browser": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "static HTML exact text and clickable literal URLs",
+        "status": "PASS"
+      },
+      {
+        "name": "loading metadata preserves credit, successful initialization has one occurrence",
+        "status": "PASS"
+      },
+      {
+        "name": "loaded footer preserves every existing source/asset credit exactly",
+        "status": "PASS"
+      },
+      {
+        "name": "keyboard tab/focus and darker accessible link color",
+        "status": "PASS",
+        "detail": {
+          "color": "rgb(6, 79, 159)",
+          "worstBackground": "85% white over black; contrast measured by unit test"
+        }
+      },
+      {
+        "name": "video toggles move one credit node, preserving links without duplication",
+        "status": "PASS"
+      },
+      {
+        "name": "pan zoom hash reload and no duplicate credits",
+        "status": "PASS"
+      },
+      {
+        "name": "root slash query and deep-link preservation",
+        "status": "PASS"
+      },
+      {
+        "name": "HTTP failure and wrong-region metadata retain exact credits and dataset notices across refresh",
+        "status": "PASS"
+      },
+      {
+        "name": "untrusted attribution stays text, never injected HTML",
+        "status": "PASS"
+      },
+      {
+        "name": "mobile layout, no control/credit overlap, touch pinch and pan",
+        "status": "PASS"
+      },
+      {
+        "name": "both exact external destinations activate on desktop/mobile/video, intercepted locally",
+        "status": "PASS"
+      },
+      {
+        "name": "no analytics or unexpected external requests; no normal-flow console/page errors",
+        "status": "PASS"
+      }
+    ],
+    "screens": [
+      {
+        "name": "r3-before-desktop",
+        "path": "data/bo-008a-post-launch/browser/v5/r3-before-desktop.png",
+        "sha256": "f736bed2137b94eadc4745a5de80a10201f60e5f5286dbe6f4e8d88446019268",
+        "bytes": 1050419
+      },
+      {
+        "name": "r3-trees-medium",
+        "path": "data/bo-008a-post-launch/browser/v5/r3-trees-medium.png",
+        "sha256": "0f092bfaaebdf651c53f3f5c06b4a8a4872a59309ba4611f60aac968e47433aa",
+        "bytes": 1840504
+      },
+      {
+        "name": "r3-trees-close",
+        "path": "data/bo-008a-post-launch/browser/v5/r3-trees-close.png",
+        "sha256": "c224e5072adeba875faffc055ca6427c5161e432b27f8e4df4815049292e3cf8",
+        "bytes": 1383047
+      },
+      {
+        "name": "static-before-script",
+        "path": "data/bo-008a-post-launch/browser/v5/static-before-script.png",
+        "sha256": "21193530ee5aaef01c6fe94cf13aa2f5fe2446ed24d02011ee5afceac4cb0a98",
+        "bytes": 734392
+      },
+      {
+        "name": "metadata-loading",
+        "path": "data/bo-008a-post-launch/browser/v5/metadata-loading.png",
+        "sha256": "21193530ee5aaef01c6fe94cf13aa2f5fe2446ed24d02011ee5afceac4cb0a98",
+        "bytes": 734392
+      },
+      {
+        "name": "loaded-desktop",
+        "path": "data/bo-008a-post-launch/browser/v5/loaded-desktop.png",
+        "sha256": "2199867206b0ba671e9d85510eac5053975cc3de5fb59715066372c1eebbaf14",
+        "bytes": 1053535
+      },
+      {
+        "name": "candidate-trees-medium",
+        "path": "data/bo-008a-post-launch/browser/v5/candidate-trees-medium.png",
+        "sha256": "0bf4a670f478df86de628bf9d7be0917663d147390f1d2a5ecf231e6ffe102aa",
+        "bytes": 1839470
+      },
+      {
+        "name": "candidate-trees-close",
+        "path": "data/bo-008a-post-launch/browser/v5/candidate-trees-close.png",
+        "sha256": "559bc2dc04231ce0d501cf845d8607d20a9cb46183f6a3a085f9926111de7ca2",
+        "bytes": 1382126
+      },
+      {
+        "name": "video-credit",
+        "path": "data/bo-008a-post-launch/browser/v5/video-credit.png",
+        "sha256": "c041a75da16a4bbc47fe6cac3ed7eb62caea0b1fe727b4c37816b38fb9fc40bf",
+        "bytes": 1378197
+      },
+      {
+        "name": "http-error",
+        "path": "data/bo-008a-post-launch/browser/v5/http-error.png",
+        "sha256": "a5bcc416d89de0199e301becd3894684514d02eaf7e3f8edb4b771e893b10597",
+        "bytes": 726503
+      },
+      {
+        "name": "wrong-region",
+        "path": "data/bo-008a-post-launch/browser/v5/wrong-region.png",
+        "sha256": "a5bcc416d89de0199e301becd3894684514d02eaf7e3f8edb4b771e893b10597",
+        "bytes": 726503
+      },
+      {
+        "name": "loaded-mobile",
+        "path": "data/bo-008a-post-launch/browser/v5/loaded-mobile.png",
+        "sha256": "124ef46740ef04dd3ef16fa4053752534188d7d5487add10b68b5352e5ca4b07",
+        "bytes": 422504
+      }
+    ],
+    "network": [
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/world.json",
+        "bytes": 3288,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/tiles-map.248896e2d2.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/preview/bologna-land.77029a1b8e.avif",
+        "bytes": 21384,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 524,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 497,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 452,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 435,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 843,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 820,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 667,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2197,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2201,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1589,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1547,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7037,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6988,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4841,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4741,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26737,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26610,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17181,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17152,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/-1.avif",
+        "bytes": 29052,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/0/-1.avif",
+        "bytes": 30082,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/-2.avif",
+        "bytes": 34034,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/0.avif",
+        "bytes": 31271,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/0/-2.avif",
+        "bytes": 33320,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-2/-1.avif",
+        "bytes": 29537,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/0/0.avif",
+        "bytes": 30208,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-2/0.avif",
+        "bytes": 30099,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-1/-2.avif",
+        "bytes": 22385,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-1/-1.avif",
+        "bytes": 15813,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-2/-2.avif",
+        "bytes": 24288,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/0/-2.avif",
+        "bytes": 22464,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-2/-1.avif",
+        "bytes": 23046,
+        "fixture": true
+      },
+      {
+        "mode": "r3",
+        "path": "/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/0/-1.avif",
+        "bytes": 20129,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "loading",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-1/-1.avif",
+        "bytes": 29043,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/0/-1.avif",
+        "bytes": 30037,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-1/-2.avif",
+        "bytes": 34065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-1/0.avif",
+        "bytes": 31446,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/0/-2.avif",
+        "bytes": 33414,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-2/-1.avif",
+        "bytes": 29640,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/0/0.avif",
+        "bytes": 30293,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-2/0.avif",
+        "bytes": 30198,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/-1/-2.avif",
+        "bytes": 22341,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/-1/-1.avif",
+        "bytes": 15813,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/-2/-2.avif",
+        "bytes": 24353,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/0/-2.avif",
+        "bytes": 22464,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/-2/-1.avif",
+        "bytes": 23046,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/0/-1.avif",
+        "bytes": 20129,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-1/-1.avif",
+        "bytes": 29043,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/-1/-2.avif",
+        "bytes": 22341,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/-2/-2.avif",
+        "bytes": 24353,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/-1/-1.avif",
+        "bytes": 15813,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/8/-2/-1.avif",
+        "bytes": 23046,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/0/-1.avif",
+        "bytes": 30037,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-1/-1.avif",
+        "bytes": 29043,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/0/0.avif",
+        "bytes": 30293,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-1/0.avif",
+        "bytes": 31446,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/0/-2.avif",
+        "bytes": 33414,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-1/-2.avif",
+        "bytes": 34065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-2/-1.avif",
+        "bytes": 29640,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/1/-1.avif",
+        "bytes": 32145,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/-2/0.avif",
+        "bytes": 30198,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/7/1/0.avif",
+        "bytes": 31021,
+        "fixture": true
+      },
+      {
+        "mode": "http-error",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "http-error",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "http-error",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "http-error",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "http-error",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "http-error",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "http-error",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "http-error",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "wrong-region",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "wrong-region",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "wrong-region",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "wrong-region",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "wrong-region",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "wrong-region",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "wrong-region",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "wrong-region",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "malicious",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-port.c6fd08cf82.avif",
+        "bytes": 9050,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-port.c6fd08cf82.avif",
+        "bytes": 9050,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-port.c6fd08cf82.avif",
+        "bytes": 9050,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/world.json",
+        "bytes": 3244,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/tiles-map.ff91842585.json",
+        "bytes": 1448,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/data/borders.97d170e155.json",
+        "bytes": 2,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/preview/bologna-land.eab078b5e2.avif",
+        "bytes": 21429,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/-1.avif",
+        "bytes": 522,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/-1.avif",
+        "bytes": 502,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/-1/0.avif",
+        "bytes": 457,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/2/0/0.avif",
+        "bytes": 434,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/-1.avif",
+        "bytes": 834,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/-1.avif",
+        "bytes": 824,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/-1/0.avif",
+        "bytes": 687,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/3/0/0.avif",
+        "bytes": 666,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/-1.avif",
+        "bytes": 2212,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/-1.avif",
+        "bytes": 2208,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/-1/0.avif",
+        "bytes": 1599,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/4/0/0.avif",
+        "bytes": 1546,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/-1.avif",
+        "bytes": 7065,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/-1.avif",
+        "bytes": 6959,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/-1/0.avif",
+        "bytes": 4869,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/5/0/0.avif",
+        "bytes": 4820,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/-1.avif",
+        "bytes": 26732,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/-1.avif",
+        "bytes": 26794,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/-1/0.avif",
+        "bytes": 17207,
+        "fixture": true
+      },
+      {
+        "mode": "ok",
+        "path": "/releases/bo-008a-local-qa-v1/regions/bologna/tiles/map/6/0/0.avif",
+        "bytes": 17160,
+        "fixture": true
+      }
+    ],
+    "unexpected": [],
+    "errors": [],
+    "links": [
+      "https://github.com/krasun/isometricworld?utm_source=chatgpt.com",
+      "https://www.jacopopenazzi.it/",
+      "https://github.com/krasun/isometricworld?utm_source=chatgpt.com",
+      "https://www.jacopopenazzi.it/",
+      "https://github.com/krasun/isometricworld?utm_source=chatgpt.com",
+      "https://www.jacopopenazzi.it/"
+    ],
+    "remoteActions": 0,
+    "physicalDevice": "NOT_TESTED; Chromium CDP only",
+    "staticServer": true,
+    "notARelease": true,
+    "preserved": 2998
+  },
+  "engineering": {
+    "results": [
+      {
+        "name": "pipeline-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 359.386558,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit",
+          "-p",
+          "pipeline"
+        ],
+        "log": "data/bo-008a-post-launch/checks/2026-11-23T11-12-32.179Z/pipeline-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "passedTests": null
+      },
+      {
+        "name": "web-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 216.786319,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit",
+          "-p",
+          "web"
+        ],
+        "log": "data/bo-008a-post-launch/checks/2026-11-23T11-12-32.179Z/web-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "passedTests": null
+      },
+      {
+        "name": "post-launch-tools-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 242.10552500000006,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit",
+          "--target",
+          "es2022",
+          "--module",
+          "esnext",
+          "--moduleResolution",
+          "bundler",
+          "--allowImportingTsExtensions",
+          "--strict",
+          "--skipLibCheck",
+          "--types",
+          "node",
+          "--lib",
+          "ES2023,DOM,DOM.Iterable",
+          "docs/bo-008a-browser.ts",
+          "docs/bo-008a-build.ts",
+          "docs/bo-008a-check.ts",
+          "docs/bo-008a-common.ts",
+          "docs/bo-008a-export-qa.ts",
+          "docs/bo-008a-masks.ts",
+          "docs/bo-008a-prepare.ts",
+          "docs/bo-008a-render-probe.ts",
+          "docs/bo-008a-tiles.ts",
+          "docs/bo-008a-trees-qa.ts",
+          "docs/bo-008a.test.ts"
+        ],
+        "log": "data/bo-008a-post-launch/checks/2026-11-23T11-12-32.179Z/post-launch-tools-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "passedTests": null
+      },
+      {
+        "name": "regressions-and-post-launch",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 8762.862679,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "--test",
+          "--test-reporter=spec",
+          "--test-skip-pattern=^(new manifest and staged references validate; dry-run cannot start Codex|new execution validates without changing or reopening prior evidence|canonical preflight revalidates four source images and all old pins without HTTP|read-only preflight validates all preservation pins and does not mutate input files|preflight runs with Node filesystem writes and child-process execution forbidden|even hash-matched approval cannot bypass unverified native tool-call cap|all historical source, painting and production artifacts remain pinned|prior data and all unrelated protected sources remain unchanged|approved data, old paintings, prior review and unrelated source files remain pinned)$",
+          "pipeline/src/bologna.test.ts",
+          "pipeline/src/bologna-architecture.test.ts",
+          "pipeline/src/bologna-fidelity.test.ts",
+          "docs/bologna-coverage-qa.test.ts",
+          "docs/bologna-architecture-qa.test.ts",
+          "docs/bologna-viewer.test.ts",
+          "docs/bologna-paint.test.ts",
+          "docs/bologna-paint-api.test.ts",
+          "docs/bologna-paint-codex.test.ts",
+          "docs/bologna-paint-codex-recovery.test.ts",
+          "docs/bologna-paint-offline-qa.test.ts",
+          "docs/bologna-roof-qa.test.ts",
+          "docs/bologna-materials.test.ts",
+          "docs/bo-005i.test.ts",
+          "docs/bo-008a.test.ts"
+        ],
+        "log": "data/bo-008a-post-launch/checks/2026-11-23T11-12-32.179Z/regressions-and-post-launch.log",
+        "sha256": "7462b97cc65d08853c847b6402ec86d363864982685490e62e60e50ba49619a0",
+        "bytes": 16858,
+        "passedTests": 187
+      },
+      {
+        "name": "diff-check",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 5.892538999998578,
+        "command": [
+          "git",
+          "diff",
+          "--check"
+        ],
+        "log": "data/bo-008a-post-launch/checks/2026-11-23T11-12-32.179Z/diff-check.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "passedTests": null
+      }
+    ],
+    "exemptions": [
+      "new manifest and staged references validate; dry-run cannot start Codex",
+      "new execution validates without changing or reopening prior evidence",
+      "canonical preflight revalidates four source images and all old pins without HTTP",
+      "read-only preflight validates all preservation pins and does not mutate input files",
+      "preflight runs with Node filesystem writes and child-process execution forbidden",
+      "even hash-matched approval cannot bypass unverified native tool-call cap",
+      "all historical source, painting and production artifacts remain pinned",
+      "prior data and all unrelated protected sources remain unchanged",
+      "approved data, old paintings, prior review and unrelated source files remain pinned"
+    ],
+    "reasons": [
+      "Two consumed one-shot positive tests cannot be rerun; safety-negative cases remain selected.",
+      "Five prior whole-code checkpoint tests require pre-P1 source bytes; source/data history is preserved, not rewritten.",
+      "P1 and BO-005I whole-code assertions require previous source bytes. BO-008A permits exactly renderer.ts, render.ts, MapPage.astro and map.ts; 2998 other initial pins and R3 remain unchanged, and two changed P1 source originals are archived."
+    ],
+    "preservedFiles": 2998,
+    "historicalP1DataUnchanged": true,
+    "remoteCommandsExecuted": 0
+  },
+  "engineeringPath": "data/bo-008a-post-launch/checks/2026-11-23T11-12-32.179Z/engineering.json",
+  "checks": {
+    "tiles": {
+      "sha256": "1ff0ed975fced896b2c4d9462e568bea99f96e085922f87abda8d3053ec5b941",
+      "bytes": 8343
+    },
+    "export": {
+      "sha256": "3eaddda2181c2ddb79f6509e775fa51faf5016438b45ae9d684e2449417f9b9c",
+      "bytes": 41768
+    },
+    "masks": {
+      "sha256": "75a3499e74dd9c0a998ddcad9dcc381052d7165a2152f3d91021abc0d34c0f9c",
+      "bytes": 4695
+    },
+    "trees": {
+      "sha256": "16d955110713323027742bc0b0cebb3379ab8ae356418b3d1f12a137d1905484",
+      "bytes": 425023
+    }
+  },
+  "limits": [
+    "Human visual acceptance pending",
+    "No live service accessed; local R3 supplied as production baseline",
+    "Physical touchscreen hardware NOT_TESTED; Chromium CDP tested",
+    "Full Tel Aviv/Stuttgart visual rerenders NOT_TESTED; default normal tile hash and profile guards verified",
+    "Umami instance/version/setup NOT_TESTED; existing integration unchanged and disabled locally",
+    "Existing crown shapes/species selections and class-height estimates retained; no branch/roof/landmark modeling"
+  ],
+  "futurePackaging": "Use validated BO-008A candidate export plus current footer sources and operator Umami public values in a separately authorized single new release. Existing BO-005I packager still pins P1 assets and must not silently be reused."
+}
