@@ -1,0 +1,329 @@
+{
+  "status": "PRODUCTION_ACCEPTED",
+  "releaseId": "bo-early-20261123-bo008a-umami-4ca560d09b00-r1",
+  "root": "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1",
+  "manifest": {
+    "sha256": "64d863370ac73bfc37678dcab70ab9af48ee088510a046aecac1d24b83f188c8",
+    "bytes": 105536
+  },
+  "gates": {
+    "gate0": "PASS",
+    "A": "PASS",
+    "B": "PASS",
+    "C": "PASS",
+    "D": "PASS",
+    "E": "PASS"
+  },
+  "analytics": {
+    "script": "https://analytics.cutero.app/script.js",
+    "website": "86da8e95-c5e5-451b-98d0-3c5534f6e659"
+  },
+  "hosts": {
+    "frontend": "https://bolognaisometrica.jacopopenazzi.it",
+    "tiles": "https://tiles.bolognaisometrica.jacopopenazzi.it"
+  },
+  "package": {
+    "files": 168,
+    "checksumRecords": 167,
+    "frontendFiles": 14,
+    "publicFiles": 146,
+    "publicBytes": 2768289,
+    "world": {
+      "sha256": "4ca560d09b00c8f493ae8bb9426d7917ca7673cc6cbf85fe5e759af7a974d6cf",
+      "bytes": 3244
+    },
+    "counts": {
+      "tileAvif": 140,
+      "previewAvif": 2,
+      "json": 4,
+      "total": 146
+    }
+  },
+  "validation": {
+    "engineering": "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/engineering.json",
+    "typescript": "PASS pipeline/web/dedicated; historical ImportMeta.env error not reproduced",
+    "typescriptTests": 195,
+    "pythonTests": 3,
+    "browser": "data/bo-008b-local/browser-retry3/qa.json",
+    "browserGroups": 18,
+    "browserErrors": [],
+    "unexpectedExternalRequests": [],
+    "assets": "data/bo-008b-local/export-qa.json",
+    "tileDecodes": 140,
+    "previewDecodes": 2,
+    "seams": 66,
+    "maxSeamMae": 18.990234374999996,
+    "integrity": "data/bo-008b-local/integrity.json",
+    "checksums": [
+      {
+        "cwd": "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1",
+        "command": [
+          "sha256sum",
+          "--check",
+          "--quiet",
+          "manifest/sha256sums.txt"
+        ],
+        "status": "PASS"
+      },
+      {
+        "cwd": "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist",
+        "command": [
+          "sha256sum",
+          "--check",
+          "--quiet",
+          "../../manifest/frontend-sha256sums.txt"
+        ],
+        "status": "PASS"
+      },
+      {
+        "cwd": "release/bo-early-20261121-p1-68dcf8b97751-r3",
+        "command": [
+          "sha256sum",
+          "--check",
+          "--quiet",
+          "manifest/sha256sums.txt"
+        ],
+        "status": "PASS"
+      }
+    ]
+  },
+  "visual": {
+    "comparison": "docs/bo-008b-approved-vs-release.jpg",
+    "details": "docs/bo-008b-footer-and-trees.jpg",
+    "screenshots": [
+      {
+        "path": "data/bo-008b-local/browser-retry3/approved-overview.png",
+        "sha256": "1914a42d3a490371792a7cc9478f55f2574092230979eb4f22491b6003f3a8ed",
+        "bytes": 1441514
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-overview.png",
+        "sha256": "1914a42d3a490371792a7cc9478f55f2574092230979eb4f22491b6003f3a8ed",
+        "bytes": 1441514
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/approved-tree-medium.png",
+        "sha256": "0d3dee550c565168c5d4ef27a75ea5861e1a44178d2b8c047933a8c4e99cf6dd",
+        "bytes": 1838163
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-tree-medium.png",
+        "sha256": "0d3dee550c565168c5d4ef27a75ea5861e1a44178d2b8c047933a8c4e99cf6dd",
+        "bytes": 1838163
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/approved-tree-close.png",
+        "sha256": "6e9a635405341475910a1b404de265dcb447565fc2a5530b9edc49b2920a8df6",
+        "bytes": 1380727
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-tree-close.png",
+        "sha256": "6e9a635405341475910a1b404de265dcb447565fc2a5530b9edc49b2920a8df6",
+        "bytes": 1380727
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-footer.png",
+        "sha256": "bf523f61dc806e83e1488dfdc3f1b6892a6240d4917a9fa3cb99f8a90f96c773",
+        "bytes": 63899
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-mobile.png",
+        "sha256": "3ebba4abd6cf2a067cb946d2c73fcd44e848f7bc39a52e549af9805ec8069a1c",
+        "bytes": 425921
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-dnt.png",
+        "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+        "bytes": 1052037
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-blocked.png",
+        "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+        "bytes": 1052037
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-late.png",
+        "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+        "bytes": 1052037
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-missing.png",
+        "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+        "bytes": 1052037
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-reject.png",
+        "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+        "bytes": 1052037
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-http-error.png",
+        "sha256": "dfb64497582d84469d3b20f1319075e5c18e2e187a247e153f422879170b8ac8",
+        "bytes": 724545
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-wrong-region.png",
+        "sha256": "dfb64497582d84469d3b20f1319075e5c18e2e187a247e153f422879170b8ac8",
+        "bytes": 724545
+      },
+      {
+        "path": "data/bo-008b-local/browser-retry3/new-static.png",
+        "sha256": "dc524247a2fe5fd71dd6650251e7c238afa7fc0c50c93404c9388aa8f2833d02",
+        "bytes": 732453
+      }
+    ],
+    "matchedPoses": [
+      {
+        "name": "overview",
+        "box": {
+          "left": 40,
+          "top": 220,
+          "width": 1360,
+          "height": 440
+        },
+        "rgbMae": 0,
+        "approved": "data/bo-008b-local/browser-retry3/approved-overview.png",
+        "candidate": "data/bo-008b-local/browser-retry3/new-overview.png"
+      },
+      {
+        "name": "tree-medium",
+        "box": {
+          "left": 40,
+          "top": 220,
+          "width": 1360,
+          "height": 440
+        },
+        "rgbMae": 0,
+        "approved": "data/bo-008b-local/browser-retry3/approved-tree-medium.png",
+        "candidate": "data/bo-008b-local/browser-retry3/new-tree-medium.png"
+      },
+      {
+        "name": "tree-close",
+        "box": {
+          "left": 40,
+          "top": 220,
+          "width": 1360,
+          "height": 440
+        },
+        "rgbMae": 0,
+        "approved": "data/bo-008b-local/browser-retry3/approved-tree-close.png",
+        "candidate": "data/bo-008b-local/browser-retry3/new-tree-close.png"
+      }
+    ],
+    "deliberateVisualChanges": [],
+    "graphicsRerenders": 0
+  },
+  "preservation": {
+    "gate0Pins": 3247,
+    "unchanged": 3244,
+    "sourceExceptions": [
+      {
+        "path": "web/src/scripts/bologna-analytics.ts",
+        "before": {
+          "sha256": "142f296eed70ee50a9626da85737d9fd695f443ca97fc05dfadc1744f8e420f6",
+          "bytes": 1454
+        },
+        "archived": {
+          "sha256": "142f296eed70ee50a9626da85737d9fd695f443ca97fc05dfadc1744f8e420f6",
+          "bytes": 1454
+        },
+        "after": {
+          "sha256": "e00afbf8549b24be29906bc4e7ba9d331026ccf4a89b50b09131c811f15e31cd",
+          "bytes": 2110
+        },
+        "reason": "Per-document singleton, compatible manual flags, no-referrer script, timeout and optional-tracker error isolation."
+      },
+      {
+        "path": "web/src/scripts/map.ts",
+        "before": {
+          "sha256": "ae86fe390fcee49e4f8a663ca99d7c357c2a5616d59a044e9b0f85935ab56c46",
+          "bytes": 21447
+        },
+        "archived": {
+          "sha256": "ae86fe390fcee49e4f8a663ca99d7c357c2a5616d59a044e9b0f85935ab56c46",
+          "bytes": 21447
+        },
+        "after": {
+          "sha256": "047ba94451e5e3d6d3616f479c02149b987e266133e2893d67ac679b5af73cda",
+          "bytes": 21925
+        },
+        "reason": "Only Bologna: require actual fully-loaded state and intentional zoom gesture. Other-region handlers retained."
+      },
+      {
+        "path": "docs/bo-005i-package.ts",
+        "before": {
+          "sha256": "28a7fb259853d05db421ba847fc58a813139a9e495a0fe83a8aeef6173964a25",
+          "bytes": 7742
+        },
+        "archived": {
+          "sha256": "28a7fb259853d05db421ba847fc58a813139a9e495a0fe83a8aeef6173964a25",
+          "bytes": 7742
+        },
+        "after": {
+          "sha256": "ff34ecd2c9c46e61cf315f67d7b628f41418431024ea49133443e64a2df9f181",
+          "bytes": 9200
+        },
+        "reason": "Optional BO-008B local input/provenance/operations job; legacy defaults and exclusive existing-root guard remain."
+      }
+    ],
+    "r3ChecksumRecords": 171,
+    "r3Manifest": {
+      "sha256": "8e1e0da514e8faa40fe709895f231f9909cc4eeb940625dacfeb7ea9afc2a5a6",
+      "bytes": 100745
+    },
+    "approvedTreePinsAtStart": 209,
+    "approvedCreditPinsAtStart": 37,
+    "unchangedExportObjects": 146,
+    "archives": "data/bo-008b-local/source-before",
+    "gate0": "data/bo-008b-local/gate0.json",
+    "snapshot": "data/bo-008b-local/preservation.json"
+  },
+  "exclusions": [
+    "new manifest and staged references validate; dry-run cannot start Codex",
+    "new execution validates without changing or reopening prior evidence",
+    "canonical preflight revalidates four source images and all old pins without HTTP",
+    "read-only preflight validates all preservation pins and does not mutate input files",
+    "preflight runs with Node filesystem writes and child-process execution forbidden",
+    "even hash-matched approval cannot bypass unverified native tool-call cap",
+    "all historical source, painting and production artifacts remain pinned",
+    "prior data and all unrelated protected sources remain unchanged",
+    "approved data, old paintings, prior review and unrelated source files remain pinned",
+    "R3 package and approved P1 pins are preserved, with exactly two archived intentional P1 source changes"
+  ],
+  "exclusionReasons": [
+    "First two are consumed one-shot positive paths, not safely repeatable. All negative authorization guards remain selected.",
+    "Next five are frozen pre-P1 whole-source preflights; their original bytes remain untouched.",
+    "P1, BO-005I and BO-008A whole-source checkpoints expect old frontend/packager bytes. Replaced by current Gate 0 snapshot of 3247 files, 3244 unchanged and three archived source exceptions, all R3 checksums and exact approved BO-008A payload comparisons. No historical test or guard changed."
+  ],
+  "deviations": [
+    "Preserved explicitly user-approved credit URLs instead of stale plan links.",
+    "One package sealed additively after independently verifying all 14 initial frontend files; original 160 files unchanged. Original existing-root guard retained.",
+    "Live stack YAML unavailable locally; generated mount-only helper/checklist and validated synthetic Swarm fixture, not a guessed replacement stack."
+  ],
+  "resolvedIncidents": "data/bo-008b-local/incidents.json",
+  "notTested": [
+    "live Swarm YAML/mount targets",
+    "Hetzner runtime",
+    "DNS/TLS",
+    "production cache/CORS",
+    "actual Umami instance version/event delivery",
+    "physical mobile devices"
+  ],
+  "manual": "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/MANUAL-DEPLOY-BO-008B.md",
+  "handoff": "docs/bo-008b-operator-handoff.md",
+  "remoteActions": 0,
+  "providerRequests": 0,
+  "automaticCommits": 0,
+  "paintingCalls": 0,
+  "localPreparationStatus": "READY_FOR_OPERATOR_MANUAL_DEPLOYMENT",
+  "productionAcceptance": {
+    "date": "2026-11-23",
+    "timezone": "Europe/Rome",
+    "releaseId": "bo-early-20261123-bo008a-umami-4ca560d09b00-r1",
+    "confirmedBy": "operator",
+    "umamiProductionTest": "COMPLETED",
+    "record": "docs/bo-008b-production-acceptance.json",
+    "independentlyTestedByCodex": false
+  },
+  "validationScope": "Existing validation results and notTested entries describe Codex local preparation before operator production acceptance. Live Umami test completion is operator-confirmed separately."
+}

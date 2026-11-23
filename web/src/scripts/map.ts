@@ -119,7 +119,11 @@ const viewer = OpenSeadragon({
 });
 Object.assign(window as object, { __viewer: viewer, OpenSeadragon, __world: world });
 if(release){
-  viewer.addHandler("zoom",()=>analytics.zoom());
+  let userZoomUntil=0;
+  for(const event of ["canvas-scroll","canvas-pinch","canvas-double-click","canvas-key"] as const){
+    viewer.addHandler(event,()=>{userZoomUntil=performance.now()+1500;});
+  }
+  viewer.addHandler("zoom",()=>{if(performance.now()<userZoomUntil)analytics.zoom();});
   viewer.addHandler("viewport-change",()=>{const item=viewer.world.getItemAt(0),notice=document.getElementById("coverage-status");if(!item||!notice)return;const c=item.viewportToImageCoordinates(viewer.viewport.getCenter(true));const key=`${Math.floor((c.x+ox)/TS)}_${Math.floor((c.y+oy)/TS)}`;notice.hidden=Boolean(mapIndex[NZ]?.[key]);});
 }
 
@@ -294,7 +298,12 @@ if (preview) {
 //   #metro              the whole region with borders
 //   otherwise           the page's city (centre + width from places.ts)
 viewer.addOnceHandler("open", () => {
-  base().addOnceHandler("fully-loaded-change", () => { loadAnimations(); hidePreview(false); if(release) analytics.loaded(); }); // first view's tiles are drawn
+  if(release){
+    const item=base(),ready=()=>{if(!item.getFullyLoaded())return;item.removeHandler("fully-loaded-change",ready);loadAnimations();hidePreview(false);analytics.loaded();};
+    item.addHandler("fully-loaded-change",ready);ready();
+  }else{
+    base().addOnceHandler("fully-loaded-change", () => { loadAnimations(); hidePreview(false); });
+  } // first successful view's tiles are drawn
   const [[y0, x0], [y1, x1]] = world.bounds;
   // never zoom out past the whole metro (all city borders) with a small margin
   let mx0 = x0, my0 = y0, mx1 = x1, my1 = y1;

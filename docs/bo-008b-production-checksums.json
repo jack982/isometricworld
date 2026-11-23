@@ -1,0 +1,1106 @@
+{
+  "schema": "BO-008B-PRODUCTION-ACCEPTANCE",
+  "status": "PRODUCTION_ACCEPTED",
+  "acceptanceDate": "2026-11-23",
+  "releaseId": "bo-early-20261123-bo008a-umami-4ca560d09b00-r1",
+  "previousInventory": {
+    "path": "docs/bo-008b-checksums.json",
+    "sha256": "ca912919600f86b2cab3859ad159e0e8b72ac4e8941454d6e66d9957826e7ca0",
+    "bytes": 62768
+  },
+  "documentationChanges": [
+    "docs/bo-008b-operator-handoff.md",
+    "docs/bo-008b-qa.json"
+  ],
+  "files": {
+    "docs/bo-008b-approved-vs-release.jpg": {
+      "sha256": "9707c1cd83cce5271ffd92a56626d4d9e8b98e279fbe135eecf098250456e0a5",
+      "bytes": 835954
+    },
+    "docs/bo-008b-browser.ts": {
+      "sha256": "5246fcc99e3444fb10d7475570953c48d49eb24a0f07d5de7f2b360fa8cec878",
+      "bytes": 14314
+    },
+    "docs/bo-008b-check.ts": {
+      "sha256": "ab1b216b7bb25fb471315f4df39081fb29b72767b0d250dfa195c06c25cbac30",
+      "bytes": 4010
+    },
+    "docs/bo-008b-common.ts": {
+      "sha256": "806f8e99c14d520e28a7147becb1f48cedc7b0fb5702e8a3e6b6d1b3a5498bdd",
+      "bytes": 1531
+    },
+    "docs/bo-008b-export-qa.ts": {
+      "sha256": "702d773a4e13377aecca8779efae8f0806fbd60b5890fcd9691d3b63b8a30c62",
+      "bytes": 3859
+    },
+    "docs/bo-008b-finish-unsealed.ts": {
+      "sha256": "9039071a165b0c6b1e050b065065dc504086da7a5d4b403c939f1e2454bd27ca",
+      "bytes": 5476
+    },
+    "docs/bo-008b-footer-and-trees.jpg": {
+      "sha256": "4ba079527a237e6a35bfb24156f1d2d1de4cd8f36d82c175a8f9e4f9c9c9561a",
+      "bytes": 225585
+    },
+    "docs/bo-008b-integrity.ts": {
+      "sha256": "5f7b1dad758e4fc33271f8efafc9444904fae7c692f4678edb17189146079cb0",
+      "bytes": 3306
+    },
+    "docs/bo-008b-manual.template.md": {
+      "sha256": "9e3eb1ff60a6b30b1899d690f76d7cd3cef0863adc7bfd99a52e9f342d517fbc",
+      "bytes": 10358
+    },
+    "docs/bo-008b-mounts.py": {
+      "sha256": "53ed2e8a1f2068adb69a8960f4ab5879e27cfb48fc4123610851253f43865186",
+      "bytes": 3643
+    },
+    "docs/bo-008b-mounts.test.py": {
+      "sha256": "92a9af1cdc21f44bbd9e1baf1bab6cf07e65b90cc7bf9ef2c265cd46aa131e8d",
+      "bytes": 2847
+    },
+    "docs/bo-008b-operator-handoff.md": {
+      "sha256": "97517b79c17c4d57e8ee833203ba5b9622b85dc5aae6eac1fece752479cea293",
+      "bytes": 15421
+    },
+    "docs/bo-008b-prepare.ts": {
+      "sha256": "396325dc067486f2b0ccd07e134a8c644092f0fdab47673502bdb5d77b235951",
+      "bytes": 2772
+    },
+    "docs/bo-008b-qa.json": {
+      "sha256": "740452f83ee22e1ea4c506330f75826dfb8c9d1c0a8e0057403658bb3529f318",
+      "bytes": 12297
+    },
+    "docs/bo-008b-visuals.ts": {
+      "sha256": "233680d267594c98b546fc9dbd378dd2ae4bb0c4d7dc3be4024cd3d85114971f",
+      "bytes": 1960
+    },
+    "docs/bo-008b.test.ts": {
+      "sha256": "c5178bef7226721c1dcb6d5934df767ab4d078cd849fb393be453a0dd5b52417",
+      "bytes": 6747
+    },
+    "web/src/scripts/bologna-analytics.ts": {
+      "sha256": "e00afbf8549b24be29906bc4e7ba9d331026ccf4a89b50b09131c811f15e31cd",
+      "bytes": 2110
+    },
+    "web/src/scripts/map.ts": {
+      "sha256": "047ba94451e5e3d6d3616f479c02149b987e266133e2893d67ac679b5af73cda",
+      "bytes": 21925
+    },
+    "docs/bo-005i-package.ts": {
+      "sha256": "ff34ecd2c9c46e61cf315f67d7b628f41418431024ea49133443e64a2df9f181",
+      "bytes": 9200
+    },
+    "data/bo-008b-local/assets.json": {
+      "sha256": "2885fbec69716698e775e3c2d4d3a03d0122ac19c1c88a6061da13cc9e0a6318",
+      "bytes": 27673
+    },
+    "data/bo-008b-local/browser-final/qa.json": {
+      "sha256": "ea25a266407ad6fdacd69f3fab6b052d797327cf9c6fcb40dc1571ec72a79e05",
+      "bytes": 7522
+    },
+    "data/bo-008b-local/browser-retry1/qa.json": {
+      "sha256": "51b8a5cc175f56d4f48fb7c38594a859238a394002edb84175ab8a2309bf9279",
+      "bytes": 7402
+    },
+    "data/bo-008b-local/browser-retry3/approved-overview.png": {
+      "sha256": "1914a42d3a490371792a7cc9478f55f2574092230979eb4f22491b6003f3a8ed",
+      "bytes": 1441514
+    },
+    "data/bo-008b-local/browser-retry3/approved-tree-close.png": {
+      "sha256": "6e9a635405341475910a1b404de265dcb447565fc2a5530b9edc49b2920a8df6",
+      "bytes": 1380727
+    },
+    "data/bo-008b-local/browser-retry3/approved-tree-medium.png": {
+      "sha256": "0d3dee550c565168c5d4ef27a75ea5861e1a44178d2b8c047933a8c4e99cf6dd",
+      "bytes": 1838163
+    },
+    "data/bo-008b-local/browser-retry3/new-blocked.png": {
+      "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+      "bytes": 1052037
+    },
+    "data/bo-008b-local/browser-retry3/new-dnt.png": {
+      "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+      "bytes": 1052037
+    },
+    "data/bo-008b-local/browser-retry3/new-footer.png": {
+      "sha256": "bf523f61dc806e83e1488dfdc3f1b6892a6240d4917a9fa3cb99f8a90f96c773",
+      "bytes": 63899
+    },
+    "data/bo-008b-local/browser-retry3/new-http-error.png": {
+      "sha256": "dfb64497582d84469d3b20f1319075e5c18e2e187a247e153f422879170b8ac8",
+      "bytes": 724545
+    },
+    "data/bo-008b-local/browser-retry3/new-late.png": {
+      "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+      "bytes": 1052037
+    },
+    "data/bo-008b-local/browser-retry3/new-missing.png": {
+      "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+      "bytes": 1052037
+    },
+    "data/bo-008b-local/browser-retry3/new-mobile.png": {
+      "sha256": "3ebba4abd6cf2a067cb946d2c73fcd44e848f7bc39a52e549af9805ec8069a1c",
+      "bytes": 425921
+    },
+    "data/bo-008b-local/browser-retry3/new-overview.png": {
+      "sha256": "1914a42d3a490371792a7cc9478f55f2574092230979eb4f22491b6003f3a8ed",
+      "bytes": 1441514
+    },
+    "data/bo-008b-local/browser-retry3/new-reject.png": {
+      "sha256": "6591f3679dc0804dc91512eea3eac84a2740f12cd4027b600445725bc10d4cfc",
+      "bytes": 1052037
+    },
+    "data/bo-008b-local/browser-retry3/new-static.png": {
+      "sha256": "dc524247a2fe5fd71dd6650251e7c238afa7fc0c50c93404c9388aa8f2833d02",
+      "bytes": 732453
+    },
+    "data/bo-008b-local/browser-retry3/new-tree-close.png": {
+      "sha256": "6e9a635405341475910a1b404de265dcb447565fc2a5530b9edc49b2920a8df6",
+      "bytes": 1380727
+    },
+    "data/bo-008b-local/browser-retry3/new-tree-medium.png": {
+      "sha256": "0d3dee550c565168c5d4ef27a75ea5861e1a44178d2b8c047933a8c4e99cf6dd",
+      "bytes": 1838163
+    },
+    "data/bo-008b-local/browser-retry3/new-wrong-region.png": {
+      "sha256": "dfb64497582d84469d3b20f1319075e5c18e2e187a247e153f422879170b8ac8",
+      "bytes": 724545
+    },
+    "data/bo-008b-local/browser-retry3/qa.json": {
+      "sha256": "a2d038ff41bd919f485ac521d80fcd80375090ff0b584763921ee97cf57e39d7",
+      "bytes": 134932
+    },
+    "data/bo-008b-local/build-bo-early-20261123-bo008a-umami-4ca560d09b00-r1.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/diff-check.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/engineering.json": {
+      "sha256": "433a20eff443feaa3157381cb2162b1f96a866fb2b71569456525f904cd19ae8",
+      "bytes": 7915
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/mount-fixture-diff.log": {
+      "sha256": "0fab11ab56b0e78fdc8bcb4ee841fa725f1bb88bb64a07e9d8ed77adb0730b75",
+      "bytes": 327
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/mount-regressions.log": {
+      "sha256": "869ea8047d0ae89dddb808470175fa3bdce5d6007a92e195f2d7e7e762e1f49f",
+      "bytes": 101
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/pipeline-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/regressions.log": {
+      "sha256": "709755745b9ba73e92a4cdbfeaaa79c5db43021cbbdef5666911f30ad5d76836",
+      "bytes": 17515
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/release-tools-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/swarm-compose-config.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/synthetic-after.yml": {
+      "sha256": "b6a71380f74e6c14e2f6ab951eae6eba6b8787e2e1e4022816f3b0dcfa14e112",
+      "bytes": 1140
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/synthetic-after.yml.diff": {
+      "sha256": "1e2f872210a80e125f244d723bde50a0a4fd744d1cc0906beee22117b8af729b",
+      "bytes": 719
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/synthetic-stack.yml": {
+      "sha256": "ffa8445be532070ae54aad86f75d2bddf5b35ebae150cca86b475635e31e4192",
+      "bytes": 1039
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-50-43.297Z/web-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/diff-check.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/engineering.json": {
+      "sha256": "636fffb802bed63fbe6b5c84780d0bc86e00587a9b3fe435942fc229e4062b40",
+      "bytes": 7989
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/mount-fixture-diff.log": {
+      "sha256": "0fab11ab56b0e78fdc8bcb4ee841fa725f1bb88bb64a07e9d8ed77adb0730b75",
+      "bytes": 327
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/mount-regressions.log": {
+      "sha256": "41cee9cc70f8e2902ff4277cf9577cbdf05c130cf7652490990fd48efa2e4859",
+      "bytes": 101
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/pipeline-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/regressions.log": {
+      "sha256": "fa2d5426b3d447a5dd38a83e06f2908a41d53e5087ee4ebc27b31289bdf236b6",
+      "bytes": 17613
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/release-tools-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/swarm-compose-config.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/synthetic-after.yml": {
+      "sha256": "b6a71380f74e6c14e2f6ab951eae6eba6b8787e2e1e4022816f3b0dcfa14e112",
+      "bytes": 1140
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/synthetic-after.yml.diff": {
+      "sha256": "ce23918a276a040a0752f7667dd0b5ff1970beda8bf98d04af3d93184e2fc58b",
+      "bytes": 719
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/synthetic-stack.yml": {
+      "sha256": "ffa8445be532070ae54aad86f75d2bddf5b35ebae150cca86b475635e31e4192",
+      "bytes": 1039
+    },
+    "data/bo-008b-local/checks/2026-11-23T20-57-00.781Z/web-typescript.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "data/bo-008b-local/commands.json": {
+      "sha256": "a9d797e6041c1a1c1c91e114a960905bdcf019e9354b2564fd570f06bf95ed68",
+      "bytes": 10082
+    },
+    "data/bo-008b-local/export-qa.json": {
+      "sha256": "3b02dd842abd3561988b63e17c3f8ed6ca9d2f8f6a36d6320ac0680726365e06",
+      "bytes": 41768
+    },
+    "data/bo-008b-local/gate0.json": {
+      "sha256": "66f73c2624ac64883cd9085549304f23eccb7747ec22ae3edbe64974dff641cb",
+      "bytes": 766
+    },
+    "data/bo-008b-local/incidents.json": {
+      "sha256": "f6d4ea9e689b72f5f0b3ea89bd51140a6fbf73a06e5ed513cd8b939b3b10971b",
+      "bytes": 1608
+    },
+    "data/bo-008b-local/integrity.json": {
+      "sha256": "dcedc2857020a1dde0b3901c360d398d2fb7a413be3b67949f3ed34e4d8364a6",
+      "bytes": 3026
+    },
+    "data/bo-008b-local/operations/MANUAL-DEPLOY-BO-008B.md": {
+      "sha256": "bd22e2fa8efc6763242e83a3fb727d4072f52140e97058abd17c7d870d12115c",
+      "bytes": 10614
+    },
+    "data/bo-008b-local/operations/bo-008b-mounts.py": {
+      "sha256": "53ed2e8a1f2068adb69a8960f4ab5879e27cfb48fc4123610851253f43865186",
+      "bytes": 3643
+    },
+    "data/bo-008b-local/operations/public-build.env.example": {
+      "sha256": "91f21b5b5719201c7432cc40db7428c8855ab191c677448bf050156d4c787d21",
+      "bytes": 274
+    },
+    "data/bo-008b-local/operations/template-discrepancies.md": {
+      "sha256": "39efb7b94c90da859f748745f57ba554c87315235c6b03586d11ffc2e5c77c10",
+      "bytes": 1074
+    },
+    "data/bo-008b-local/package-bo-early-20261123-bo008a-umami-4ca560d09b00-r1.json": {
+      "sha256": "bb38e3f819b2ea0658f25f0e16cc5dabda5dc90d3bc20d3dd02e4f0daba09a27",
+      "bytes": 394
+    },
+    "data/bo-008b-local/package-job.json": {
+      "sha256": "4663e697df58d8b006808829aefa34c9d509071451c89e71415cb146b1ece906",
+      "bytes": 664
+    },
+    "data/bo-008b-local/prepackage.json": {
+      "sha256": "ec2d226199d3098f6b1c28d5f02e4e676a0e1d644091a33b9a623f0814f6e4e8",
+      "bytes": 525
+    },
+    "data/bo-008b-local/preservation.json": {
+      "sha256": "d2cf7ceae30ed8716b691d169fa74cb5c1e8ed0a1e0a14f67a2e614f1050bbd5",
+      "bytes": 640834
+    },
+    "data/bo-008b-local/python-cache/bo-008b-mounts.cpython-313.pyc": {
+      "sha256": "1167c6c3830dd0bc3e41a19b12430a437e397ef2c627be12dd2251e7b322cf39",
+      "bytes": 6807
+    },
+    "data/bo-008b-local/source-before/docs/bo-005i-package.ts": {
+      "sha256": "28a7fb259853d05db421ba847fc58a813139a9e495a0fe83a8aeef6173964a25",
+      "bytes": 7742
+    },
+    "data/bo-008b-local/source-before/web/src/scripts/bologna-analytics.ts": {
+      "sha256": "142f296eed70ee50a9626da85737d9fd695f443ca97fc05dfadc1744f8e420f6",
+      "bytes": 1454
+    },
+    "data/bo-008b-local/source-before/web/src/scripts/map.ts": {
+      "sha256": "ae86fe390fcee49e4f8a663ca99d7c357c2a5616d59a044e9b0f85935ab56c46",
+      "bytes": 21447
+    },
+    "data/bo-008b-local/unsealed-recovery.json": {
+      "sha256": "bac2d99d38bb2083ee8a41e97f7aa8660334e404a5999aaeee365046e19c30b7",
+      "bytes": 47108
+    },
+    "data/bo-008b-local/verified-frontend/404.html": {
+      "sha256": "fd02e044ed598ca8fc5e765d12abb6d4c6fb3106d581c626f4b1c68d8ee5f7bc",
+      "bytes": 1182
+    },
+    "data/bo-008b-local/verified-frontend/_astro/MapPage.astro_astro_type_script_index_0_lang.CmGP7gqa.js": {
+      "sha256": "6dff7b76609dc62c36af6b3b30c3f17e3ea89e513620fd0d6c5cce455eec61c9",
+      "bytes": 416
+    },
+    "data/bo-008b-local/verified-frontend/_astro/camera.DPcHs_DR.js": {
+      "sha256": "0eae103fda856cb2160352976131ebd0b04079eb9858dc3c102dd053e8050b3b",
+      "bytes": 4411
+    },
+    "data/bo-008b-local/verified-frontend/_astro/cats.CrUJTMPi.js": {
+      "sha256": "1256e5e0a4ff5c896245dbf77fa082626588910cb6685e107962bc9977aaf49b",
+      "bytes": 2694
+    },
+    "data/bo-008b-local/verified-frontend/_astro/map.CNBKmBra.js": {
+      "sha256": "c8ddcf276f3acdb2551b4a3e15a4602b156c42dfe0c5c47917218abe868fa190",
+      "bytes": 362162
+    },
+    "data/bo-008b-local/verified-frontend/_astro/preload-helper.DygEbaNj.js": {
+      "sha256": "69651eee0f8c1b1f949a0fc6607fe5496a0769b4dfe8ccdd55fd5063e986eecb",
+      "bytes": 1761
+    },
+    "data/bo-008b-local/verified-frontend/_astro/roads.Bd3Afhlp.js": {
+      "sha256": "c566aad23f7523b13505bdc8e191c8460933a9a1850414a63ab991165a322e04",
+      "bytes": 783
+    },
+    "data/bo-008b-local/verified-frontend/_astro/sky.DJReVVYN.js": {
+      "sha256": "0000c8b642210501349de32e0520749ae0c1ddfd190c4c7853f80612c36b14e9",
+      "bytes": 3833
+    },
+    "data/bo-008b-local/verified-frontend/_astro/traffic.D9xsxQLE.js": {
+      "sha256": "844b2fd7cb9fe11f62e1308ed09fb4f011fd8c40c6c5d8168b4e926aecfdd59d",
+      "bytes": 9710
+    },
+    "data/bo-008b-local/verified-frontend/_astro/trains.BitQlIic.js": {
+      "sha256": "fba21b42687de04988bc7f7c67ba7f5fc2cc47181be3512823b18ef17c1f3ae5",
+      "bytes": 5474
+    },
+    "data/bo-008b-local/verified-frontend/_redirects": {
+      "sha256": "819eaf4e66e5b3542bfc29092e61ceb9174fc1a81233d97851724ce4bd2e16b9",
+      "bytes": 44
+    },
+    "data/bo-008b-local/verified-frontend/bologna/index.html": {
+      "sha256": "9cd9231dee3551da323949a77e861f2bc1d57326dd42ac474fe236ca42b9bf99",
+      "bytes": 9516
+    },
+    "data/bo-008b-local/verified-frontend/favicon.svg": {
+      "sha256": "737311071a839dd41b52dd7e1aed089ae2fbb4675f7d0f21ba4aff7685380dd0",
+      "bytes": 829
+    },
+    "data/bo-008b-local/verified-frontend/index.html": {
+      "sha256": "b57feeed4783be933d3d52b061249c4472e004f27017f830d7a2f28d0c09fb1e",
+      "bytes": 3666
+    },
+    "data/bo-008b-local/visuals.json": {
+      "sha256": "ce465096530f8df867eb52e6144aa652aa30cdc66d696d256e594bba9e27dd14",
+      "bytes": 4494
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/MANUAL-DEPLOY-BO-008B.md": {
+      "sha256": "53eb22af94e69bbc440534b342e92a3f2db738587abaf97ae8089a06a6cb3098",
+      "bytes": 10704
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/404.html": {
+      "sha256": "fd02e044ed598ca8fc5e765d12abb6d4c6fb3106d581c626f4b1c68d8ee5f7bc",
+      "bytes": 1182
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/MapPage.astro_astro_type_script_index_0_lang.CmGP7gqa.js": {
+      "sha256": "6dff7b76609dc62c36af6b3b30c3f17e3ea89e513620fd0d6c5cce455eec61c9",
+      "bytes": 416
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/camera.DPcHs_DR.js": {
+      "sha256": "0eae103fda856cb2160352976131ebd0b04079eb9858dc3c102dd053e8050b3b",
+      "bytes": 4411
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/cats.CrUJTMPi.js": {
+      "sha256": "1256e5e0a4ff5c896245dbf77fa082626588910cb6685e107962bc9977aaf49b",
+      "bytes": 2694
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/map.CNBKmBra.js": {
+      "sha256": "c8ddcf276f3acdb2551b4a3e15a4602b156c42dfe0c5c47917218abe868fa190",
+      "bytes": 362162
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/preload-helper.DygEbaNj.js": {
+      "sha256": "69651eee0f8c1b1f949a0fc6607fe5496a0769b4dfe8ccdd55fd5063e986eecb",
+      "bytes": 1761
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/roads.Bd3Afhlp.js": {
+      "sha256": "c566aad23f7523b13505bdc8e191c8460933a9a1850414a63ab991165a322e04",
+      "bytes": 783
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/sky.DJReVVYN.js": {
+      "sha256": "0000c8b642210501349de32e0520749ae0c1ddfd190c4c7853f80612c36b14e9",
+      "bytes": 3833
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/traffic.D9xsxQLE.js": {
+      "sha256": "844b2fd7cb9fe11f62e1308ed09fb4f011fd8c40c6c5d8168b4e926aecfdd59d",
+      "bytes": 9710
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_astro/trains.BitQlIic.js": {
+      "sha256": "fba21b42687de04988bc7f7c67ba7f5fc2cc47181be3512823b18ef17c1f3ae5",
+      "bytes": 5474
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/_redirects": {
+      "sha256": "819eaf4e66e5b3542bfc29092e61ceb9174fc1a81233d97851724ce4bd2e16b9",
+      "bytes": 44
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/bologna/index.html": {
+      "sha256": "9cd9231dee3551da323949a77e861f2bc1d57326dd42ac474fe236ca42b9bf99",
+      "bytes": 9516
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/favicon.svg": {
+      "sha256": "737311071a839dd41b52dd7e1aed089ae2fbb4675f7d0f21ba4aff7685380dd0",
+      "bytes": 829
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/frontend/dist/index.html": {
+      "sha256": "b57feeed4783be933d3d52b061249c4472e004f27017f830d7a2f28d0c09fb1e",
+      "bytes": 3666
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/manifest/frontend-sha256sums.txt": {
+      "sha256": "6e7ca61955d667a267085e6b19afcd843805510678b793a1456a53d7b86b8182",
+      "bytes": 1258
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/manifest/release.json": {
+      "sha256": "64d863370ac73bfc37678dcab70ab9af48ee088510a046aecac1d24b83f188c8",
+      "bytes": 105536
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/manifest/sha256sums.txt": {
+      "sha256": "da336deb4ce07ac7da13f6a3f967c47263364bbbf2ddcdc32b4562b12b98e3e3",
+      "bytes": 27155
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/operations/MANUAL-DEPLOY-BO-008B.md": {
+      "sha256": "53eb22af94e69bbc440534b342e92a3f2db738587abaf97ae8089a06a6cb3098",
+      "bytes": 10704
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/operations/bo-008b-mounts.py": {
+      "sha256": "53ed2e8a1f2068adb69a8960f4ab5879e27cfb48fc4123610851253f43865186",
+      "bytes": 3643
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/operations/public-build.env.example": {
+      "sha256": "91f21b5b5719201c7432cc40db7428c8855ab191c677448bf050156d4c787d21",
+      "bytes": 274
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/operations/template-discrepancies.md": {
+      "sha256": "39efb7b94c90da859f748745f57ba554c87315235c6b03586d11ffc2e5c77c10",
+      "bytes": 1074
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/data/borders.97d170e155.json": {
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/data/tiles-map.ff91842585.json": {
+      "sha256": "b6a4f7da4370e786f86fca67fc09d65192f93225014bb676902b32c273738836",
+      "bytes": 1448
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/data/tiles-photo.ff91842585.json": {
+      "sha256": "b6a4f7da4370e786f86fca67fc09d65192f93225014bb676902b32c273738836",
+      "bytes": 1448
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/data/world.json": {
+      "sha256": "4ca560d09b00c8f493ae8bb9426d7917ca7673cc6cbf85fe5e759af7a974d6cf",
+      "bytes": 3244
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/preview/bologna-land.eab078b5e2.avif": {
+      "sha256": "6b5acff223904b846014cba664ca06c013e752a22b1f231c3fc292970b8e3643",
+      "bytes": 21429
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/preview/bologna-port.c6fd08cf82.avif": {
+      "sha256": "f5ba5f1c12683925cded8252a1eb4b0fce95d6033756adee0f7f78a580f37b03",
+      "bytes": 9050
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/2/-1/-1.avif": {
+      "sha256": "9773636a67b035d91db4bf741f0c6382b3a3b243bd9f0b619396ebf574e1f009",
+      "bytes": 522
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/2/-1/0.avif": {
+      "sha256": "74028b033648eee7c18a0463ae7fb64a09ec154939c8bb486f5074bffb7ef85b",
+      "bytes": 457
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/2/0/-1.avif": {
+      "sha256": "38c978f197006de82440ebbdb19d9062a174990425497ccfccf331e4b21a2dcf",
+      "bytes": 502
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/2/0/0.avif": {
+      "sha256": "5814c697a2de697d1099da73814ac3dcb27dd65978799286a732c25b8c2f95e1",
+      "bytes": 434
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/3/-1/-1.avif": {
+      "sha256": "0dfe1b47ea0ff549928c5c9fa9a8bd751d6e0d75f0d611208be5b20217f348d3",
+      "bytes": 834
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/3/-1/0.avif": {
+      "sha256": "f7d637094f479cc890204ecba9223bf330ba75b1f7d37786e1a4f21d5cad572c",
+      "bytes": 687
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/3/0/-1.avif": {
+      "sha256": "ce3d2357be5a76a36788a78f2ee51c457beb96e4711ed637ec85bb8e53daa327",
+      "bytes": 824
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/3/0/0.avif": {
+      "sha256": "428bebb4af7755585db7222d29150d75640fe11cdad85dcfe1ba2125e20e0b20",
+      "bytes": 666
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/4/-1/-1.avif": {
+      "sha256": "5f20d7c79547e798a89d1a74488290ec77543f9fc77b654c9f2062eecb695b33",
+      "bytes": 2212
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/4/-1/0.avif": {
+      "sha256": "f57011e9df88b45774aa123841a149b6372f8683014f9722b9bdf3d6e7c3fb7f",
+      "bytes": 1599
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/4/0/-1.avif": {
+      "sha256": "09b5b4fd17f5f750db0fa8e8b6648eed93efa6f80c903e1b6185ea2e81ee4ee4",
+      "bytes": 2208
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/4/0/0.avif": {
+      "sha256": "00025de4ae6505a185dc95eaadc7e3f284634824b9505784d15c22bdccad3b1e",
+      "bytes": 1546
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/5/-1/-1.avif": {
+      "sha256": "388795efe97ef02de9630c5c00c01841c7b72b260a89a5718350a8ef60cc9468",
+      "bytes": 7065
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/5/-1/0.avif": {
+      "sha256": "76541418c3813032377d82cbf919f8f3a546d8858b96f7736f4f2c4f5e6dc867",
+      "bytes": 4869
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/5/0/-1.avif": {
+      "sha256": "3c2535bfb57fb7a847cbc31e696de7e6e12b5f2f53752e25b28483f6bcbb6b1b",
+      "bytes": 6959
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/5/0/0.avif": {
+      "sha256": "8056f25ad49cab82d98f5ce6f1b501dc4ddbcfc40d4988e8897f90515cc61530",
+      "bytes": 4820
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/6/-1/-1.avif": {
+      "sha256": "0fa4562ec0990c501b49dcf233f005d9812b6a478514115f76547d472d751a5d",
+      "bytes": 26732
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/6/-1/0.avif": {
+      "sha256": "8cfe93708a675d1ed8a457e6d56ec8f426d20a19ac2364f83b030e6d03f59b1a",
+      "bytes": 17207
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/6/0/-1.avif": {
+      "sha256": "cd6f9cf188aa72367d718b4ad6833559b269531f4d30f5c6173d232370c9b944",
+      "bytes": 26794
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/6/0/0.avif": {
+      "sha256": "ec73fef504bb91632ade787d048912d40ca4da073313542d537a2577582a80ed",
+      "bytes": 17160
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/-1/-1.avif": {
+      "sha256": "240f109b2fb77d67a9b72e157a0be6e1d2e051aee2f91f340d099f3b2ec07ccb",
+      "bytes": 29043
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/-1/-2.avif": {
+      "sha256": "3c9e98efe211e4988d03ecf295fc7b67887a182262a494159f1d0ac6704d6987",
+      "bytes": 34065
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/-1/0.avif": {
+      "sha256": "c7c8fa265b4bf29363eedef7f45ca8e8101f61670ee0a2b00946d5660dc67548",
+      "bytes": 31446
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/-2/-1.avif": {
+      "sha256": "1d91bf2588c84c82acfac0df91a26c4bdcad7497f4048a7bf01c546ece04e351",
+      "bytes": 29640
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/-2/0.avif": {
+      "sha256": "3ae8826e6467cd2147bdc6d4533c2ee0a36b9965615f6b9298f498a00b728402",
+      "bytes": 30198
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/0/-1.avif": {
+      "sha256": "c5412b87afad0246fa23416e6daa756078115915049f32329d0293059831cdfe",
+      "bytes": 30037
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/0/-2.avif": {
+      "sha256": "5309580e25adb375b82218a48aded12560b7c4b1ac3c0fd176f8bd7d53163354",
+      "bytes": 33414
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/0/0.avif": {
+      "sha256": "b23b56b28198a755b10b64171f880f91f9fd947ddc3a2f12ed40f375e5f76314",
+      "bytes": 30293
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/1/-1.avif": {
+      "sha256": "51799ed6eda91cb5f6d30d7219918c9490ade9c48fe91035951b64b624e08c04",
+      "bytes": 32145
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/7/1/0.avif": {
+      "sha256": "96eb8defe42446999c27810a71c73bb717c613c2cec1b082a1f44ac970c7153b",
+      "bytes": 31021
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-1/-1.avif": {
+      "sha256": "0a83dca42a661f272bfac88e67c37addb78230b716767f24ce177debcabb4102",
+      "bytes": 15813
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-1/-2.avif": {
+      "sha256": "b234bc669b0684758d48e4dd703a183cd5e9723231e1af1f85f9c0239d5df892",
+      "bytes": 22341
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-1/-3.avif": {
+      "sha256": "09457aacf86b88edc6a177d99d80aa80a097e0d5388348b9ecf4248bb562c0d9",
+      "bytes": 25575
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-1/-4.avif": {
+      "sha256": "c56d424b86cfd043edee24241861cb09096e97d363956fe11ae7964edd75d4a5",
+      "bytes": 26932
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-1/0.avif": {
+      "sha256": "400bda8222a0de57f351c936f64283c1ccc53e1dbeefbcb3600f5ba986ae198b",
+      "bytes": 22407
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-1/1.avif": {
+      "sha256": "cacad5a5a6612d787c390e1464a275504fc31023b07f66dd2f33841974b2fab5",
+      "bytes": 23092
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-2/-1.avif": {
+      "sha256": "11eea3160f3468c0049bdb41dc860988d5cb114ba7854f3e793ea50c759da8cf",
+      "bytes": 23046
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-2/-2.avif": {
+      "sha256": "200b046f58edc5e0b7e3a82e59ea1f86530d6d684405402f9c6cd975ac557ebf",
+      "bytes": 24353
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-2/-3.avif": {
+      "sha256": "997b57095bbc001000ec0c64789ac56e9b989595c55f6b4d156aecd2591ce77f",
+      "bytes": 24753
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-2/-4.avif": {
+      "sha256": "d27f3ed9cef7bc3fc1a672c494621d4187fded2e50ef0c7c863b9d322f63ac14",
+      "bytes": 25208
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-2/0.avif": {
+      "sha256": "9213c598f34c446419a00dfd7ae5fb58913ef11e8e1c4a8532b42b7985b81ef6",
+      "bytes": 23154
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-2/1.avif": {
+      "sha256": "aa716fb64e718971d9e8352ecb2beab0dc575091e612eb1f30ac14eec91e6bc4",
+      "bytes": 24325
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-3/-1.avif": {
+      "sha256": "c862e75c3d9aed6e06ee1ccd75d239239d28425e35935733830faca6d7e82755",
+      "bytes": 22808
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-3/-2.avif": {
+      "sha256": "ca339df5b9385c7f21834a1caea7297c74812090d94d234653166035a7bb4b28",
+      "bytes": 22281
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-3/0.avif": {
+      "sha256": "2d9e7e311353dd9120db8da07a637e8ca5dc94dee8f5dbffbc55ce0624c0a899",
+      "bytes": 23235
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-3/1.avif": {
+      "sha256": "215dbb73b51e2582cacd32493fb115ae0c7b5b6b48d7aaadbef29de0ec2251a5",
+      "bytes": 20243
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-4/-1.avif": {
+      "sha256": "4411a607ec5fc21494ef157f04251b963b678aac2302fd3c5fb75aabd90224c6",
+      "bytes": 21343
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-4/-2.avif": {
+      "sha256": "3763de4cf08ff39b635cd0ded041e14283da7922b912e31f9ad162d52c5e2b99",
+      "bytes": 20991
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-4/0.avif": {
+      "sha256": "a9f8de6bde42f38485a899824a84ad002c5559e853e073a32a4599e1d37173fe",
+      "bytes": 23326
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/-4/1.avif": {
+      "sha256": "2570a02ffce81a5c892f35b3dbc6ca7e4e5e362dcd05d5aadafa2eb84bfdb33b",
+      "bytes": 23230
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/0/-1.avif": {
+      "sha256": "2ceba1be588c1614c2291cf9e71825aa3164a654d99ba767019bb009ab4f8a57",
+      "bytes": 20129
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/0/-2.avif": {
+      "sha256": "4f96166b19c46d44fa0272e2a13307507e0767706a5dd820f324ca5121768b67",
+      "bytes": 22464
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/0/-3.avif": {
+      "sha256": "40d4b5a1dfc669efcfac5c5fabd71ad1c4d8e45ab9c43ea702987d1e402879df",
+      "bytes": 24509
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/0/-4.avif": {
+      "sha256": "65d239073e24e24b10a6a48f519337855ffacc3a1dce377ad8d8f8e3e76d7263",
+      "bytes": 26675
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/0/0.avif": {
+      "sha256": "b2b0384d02f613cf1a5eb0db3b850b4a86cfde4d0f114b0cdd0df992e4df946c",
+      "bytes": 22956
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/0/1.avif": {
+      "sha256": "9588c548532877e62ec265fe352f47d888ca1b98b7bbebf850574ad1ebd9014c",
+      "bytes": 23380
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/1/-1.avif": {
+      "sha256": "fadcc711ddd0635b94e54828e49c1121f66b1a0b1952c38450366d8fc42327ca",
+      "bytes": 24252
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/1/-2.avif": {
+      "sha256": "cf01103d20e37894363506fb298865d4e9a8cfd159bf8e0942a0dde499648f37",
+      "bytes": 23803
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/1/-3.avif": {
+      "sha256": "f1faa4e8e442197cf1b1d82e8bb5b40cc33265020f8efd1349389d7b1c1ca06b",
+      "bytes": 23750
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/1/-4.avif": {
+      "sha256": "d53b509b554753fc5a3405323a72084047a904067eda461569764a9a38919453",
+      "bytes": 25250
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/1/0.avif": {
+      "sha256": "af32bb1504563514c87f3e845687e318cb0bb5852193708fb6e16d067118e751",
+      "bytes": 24313
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/1/1.avif": {
+      "sha256": "90a7083ec6b320f2a1b04885c64ad1773ecc8cb13ee6c758681c92666bea3172",
+      "bytes": 21375
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/2/-1.avif": {
+      "sha256": "d3d16d898862132deaa8087999c80b3e08c806cdd6aa9feb3692c1e732c7786c",
+      "bytes": 23557
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/2/-2.avif": {
+      "sha256": "f55d4b4efdf8ab6e236a8cd9b748aae104d05484a12fab0388c9a80a892fae24",
+      "bytes": 25323
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/2/0.avif": {
+      "sha256": "3bf0ad585da375c03f8ba9991a1fd2f5cb5b61e3f3d283ae656946f25041a618",
+      "bytes": 23350
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/2/1.avif": {
+      "sha256": "f7892ceeff9d6459539bec27a7a5c706db86dd4da3e02afc88ca78150605428a",
+      "bytes": 23480
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/3/-1.avif": {
+      "sha256": "1809737540c4212b3ced113a3582bddbbe538e5127976381fb1f95f60832da0a",
+      "bytes": 23052
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/3/-2.avif": {
+      "sha256": "90e3331746c5d8a4d9c47a83b51778dcd13bf8b43308a9d18350f82c3383c755",
+      "bytes": 23987
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/3/0.avif": {
+      "sha256": "2a8ef6701adde4e1ed179a0e3b3603bc3fa573f7d96b33ab456e8ddd0f1abad5",
+      "bytes": 22109
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/map/8/3/1.avif": {
+      "sha256": "97f26b000eb40620e4356384906571768cda0772abde71e647cb57ee87cd1945",
+      "bytes": 24265
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/2/-1/-1.avif": {
+      "sha256": "9773636a67b035d91db4bf741f0c6382b3a3b243bd9f0b619396ebf574e1f009",
+      "bytes": 522
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/2/-1/0.avif": {
+      "sha256": "74028b033648eee7c18a0463ae7fb64a09ec154939c8bb486f5074bffb7ef85b",
+      "bytes": 457
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/2/0/-1.avif": {
+      "sha256": "38c978f197006de82440ebbdb19d9062a174990425497ccfccf331e4b21a2dcf",
+      "bytes": 502
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/2/0/0.avif": {
+      "sha256": "5814c697a2de697d1099da73814ac3dcb27dd65978799286a732c25b8c2f95e1",
+      "bytes": 434
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/3/-1/-1.avif": {
+      "sha256": "0dfe1b47ea0ff549928c5c9fa9a8bd751d6e0d75f0d611208be5b20217f348d3",
+      "bytes": 834
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/3/-1/0.avif": {
+      "sha256": "f7d637094f479cc890204ecba9223bf330ba75b1f7d37786e1a4f21d5cad572c",
+      "bytes": 687
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/3/0/-1.avif": {
+      "sha256": "ce3d2357be5a76a36788a78f2ee51c457beb96e4711ed637ec85bb8e53daa327",
+      "bytes": 824
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/3/0/0.avif": {
+      "sha256": "428bebb4af7755585db7222d29150d75640fe11cdad85dcfe1ba2125e20e0b20",
+      "bytes": 666
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/4/-1/-1.avif": {
+      "sha256": "5f20d7c79547e798a89d1a74488290ec77543f9fc77b654c9f2062eecb695b33",
+      "bytes": 2212
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/4/-1/0.avif": {
+      "sha256": "f57011e9df88b45774aa123841a149b6372f8683014f9722b9bdf3d6e7c3fb7f",
+      "bytes": 1599
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/4/0/-1.avif": {
+      "sha256": "09b5b4fd17f5f750db0fa8e8b6648eed93efa6f80c903e1b6185ea2e81ee4ee4",
+      "bytes": 2208
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/4/0/0.avif": {
+      "sha256": "00025de4ae6505a185dc95eaadc7e3f284634824b9505784d15c22bdccad3b1e",
+      "bytes": 1546
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/5/-1/-1.avif": {
+      "sha256": "388795efe97ef02de9630c5c00c01841c7b72b260a89a5718350a8ef60cc9468",
+      "bytes": 7065
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/5/-1/0.avif": {
+      "sha256": "76541418c3813032377d82cbf919f8f3a546d8858b96f7736f4f2c4f5e6dc867",
+      "bytes": 4869
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/5/0/-1.avif": {
+      "sha256": "3c2535bfb57fb7a847cbc31e696de7e6e12b5f2f53752e25b28483f6bcbb6b1b",
+      "bytes": 6959
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/5/0/0.avif": {
+      "sha256": "8056f25ad49cab82d98f5ce6f1b501dc4ddbcfc40d4988e8897f90515cc61530",
+      "bytes": 4820
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/6/-1/-1.avif": {
+      "sha256": "0fa4562ec0990c501b49dcf233f005d9812b6a478514115f76547d472d751a5d",
+      "bytes": 26732
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/6/-1/0.avif": {
+      "sha256": "8cfe93708a675d1ed8a457e6d56ec8f426d20a19ac2364f83b030e6d03f59b1a",
+      "bytes": 17207
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/6/0/-1.avif": {
+      "sha256": "cd6f9cf188aa72367d718b4ad6833559b269531f4d30f5c6173d232370c9b944",
+      "bytes": 26794
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/6/0/0.avif": {
+      "sha256": "ec73fef504bb91632ade787d048912d40ca4da073313542d537a2577582a80ed",
+      "bytes": 17160
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/-1/-1.avif": {
+      "sha256": "240f109b2fb77d67a9b72e157a0be6e1d2e051aee2f91f340d099f3b2ec07ccb",
+      "bytes": 29043
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/-1/-2.avif": {
+      "sha256": "3c9e98efe211e4988d03ecf295fc7b67887a182262a494159f1d0ac6704d6987",
+      "bytes": 34065
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/-1/0.avif": {
+      "sha256": "c7c8fa265b4bf29363eedef7f45ca8e8101f61670ee0a2b00946d5660dc67548",
+      "bytes": 31446
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/-2/-1.avif": {
+      "sha256": "1d91bf2588c84c82acfac0df91a26c4bdcad7497f4048a7bf01c546ece04e351",
+      "bytes": 29640
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/-2/0.avif": {
+      "sha256": "3ae8826e6467cd2147bdc6d4533c2ee0a36b9965615f6b9298f498a00b728402",
+      "bytes": 30198
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/0/-1.avif": {
+      "sha256": "c5412b87afad0246fa23416e6daa756078115915049f32329d0293059831cdfe",
+      "bytes": 30037
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/0/-2.avif": {
+      "sha256": "5309580e25adb375b82218a48aded12560b7c4b1ac3c0fd176f8bd7d53163354",
+      "bytes": 33414
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/0/0.avif": {
+      "sha256": "b23b56b28198a755b10b64171f880f91f9fd947ddc3a2f12ed40f375e5f76314",
+      "bytes": 30293
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/1/-1.avif": {
+      "sha256": "51799ed6eda91cb5f6d30d7219918c9490ade9c48fe91035951b64b624e08c04",
+      "bytes": 32145
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/7/1/0.avif": {
+      "sha256": "96eb8defe42446999c27810a71c73bb717c613c2cec1b082a1f44ac970c7153b",
+      "bytes": 31021
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-1/-1.avif": {
+      "sha256": "0a83dca42a661f272bfac88e67c37addb78230b716767f24ce177debcabb4102",
+      "bytes": 15813
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-1/-2.avif": {
+      "sha256": "b234bc669b0684758d48e4dd703a183cd5e9723231e1af1f85f9c0239d5df892",
+      "bytes": 22341
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-1/-3.avif": {
+      "sha256": "09457aacf86b88edc6a177d99d80aa80a097e0d5388348b9ecf4248bb562c0d9",
+      "bytes": 25575
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-1/-4.avif": {
+      "sha256": "c56d424b86cfd043edee24241861cb09096e97d363956fe11ae7964edd75d4a5",
+      "bytes": 26932
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-1/0.avif": {
+      "sha256": "400bda8222a0de57f351c936f64283c1ccc53e1dbeefbcb3600f5ba986ae198b",
+      "bytes": 22407
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-1/1.avif": {
+      "sha256": "cacad5a5a6612d787c390e1464a275504fc31023b07f66dd2f33841974b2fab5",
+      "bytes": 23092
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-2/-1.avif": {
+      "sha256": "11eea3160f3468c0049bdb41dc860988d5cb114ba7854f3e793ea50c759da8cf",
+      "bytes": 23046
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-2/-2.avif": {
+      "sha256": "200b046f58edc5e0b7e3a82e59ea1f86530d6d684405402f9c6cd975ac557ebf",
+      "bytes": 24353
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-2/-3.avif": {
+      "sha256": "997b57095bbc001000ec0c64789ac56e9b989595c55f6b4d156aecd2591ce77f",
+      "bytes": 24753
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-2/-4.avif": {
+      "sha256": "d27f3ed9cef7bc3fc1a672c494621d4187fded2e50ef0c7c863b9d322f63ac14",
+      "bytes": 25208
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-2/0.avif": {
+      "sha256": "9213c598f34c446419a00dfd7ae5fb58913ef11e8e1c4a8532b42b7985b81ef6",
+      "bytes": 23154
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-2/1.avif": {
+      "sha256": "aa716fb64e718971d9e8352ecb2beab0dc575091e612eb1f30ac14eec91e6bc4",
+      "bytes": 24325
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-3/-1.avif": {
+      "sha256": "c862e75c3d9aed6e06ee1ccd75d239239d28425e35935733830faca6d7e82755",
+      "bytes": 22808
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-3/-2.avif": {
+      "sha256": "ca339df5b9385c7f21834a1caea7297c74812090d94d234653166035a7bb4b28",
+      "bytes": 22281
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-3/0.avif": {
+      "sha256": "2d9e7e311353dd9120db8da07a637e8ca5dc94dee8f5dbffbc55ce0624c0a899",
+      "bytes": 23235
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-3/1.avif": {
+      "sha256": "215dbb73b51e2582cacd32493fb115ae0c7b5b6b48d7aaadbef29de0ec2251a5",
+      "bytes": 20243
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-4/-1.avif": {
+      "sha256": "4411a607ec5fc21494ef157f04251b963b678aac2302fd3c5fb75aabd90224c6",
+      "bytes": 21343
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-4/-2.avif": {
+      "sha256": "3763de4cf08ff39b635cd0ded041e14283da7922b912e31f9ad162d52c5e2b99",
+      "bytes": 20991
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-4/0.avif": {
+      "sha256": "a9f8de6bde42f38485a899824a84ad002c5559e853e073a32a4599e1d37173fe",
+      "bytes": 23326
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/-4/1.avif": {
+      "sha256": "2570a02ffce81a5c892f35b3dbc6ca7e4e5e362dcd05d5aadafa2eb84bfdb33b",
+      "bytes": 23230
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/0/-1.avif": {
+      "sha256": "2ceba1be588c1614c2291cf9e71825aa3164a654d99ba767019bb009ab4f8a57",
+      "bytes": 20129
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/0/-2.avif": {
+      "sha256": "4f96166b19c46d44fa0272e2a13307507e0767706a5dd820f324ca5121768b67",
+      "bytes": 22464
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/0/-3.avif": {
+      "sha256": "40d4b5a1dfc669efcfac5c5fabd71ad1c4d8e45ab9c43ea702987d1e402879df",
+      "bytes": 24509
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/0/-4.avif": {
+      "sha256": "65d239073e24e24b10a6a48f519337855ffacc3a1dce377ad8d8f8e3e76d7263",
+      "bytes": 26675
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/0/0.avif": {
+      "sha256": "b2b0384d02f613cf1a5eb0db3b850b4a86cfde4d0f114b0cdd0df992e4df946c",
+      "bytes": 22956
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/0/1.avif": {
+      "sha256": "9588c548532877e62ec265fe352f47d888ca1b98b7bbebf850574ad1ebd9014c",
+      "bytes": 23380
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/1/-1.avif": {
+      "sha256": "fadcc711ddd0635b94e54828e49c1121f66b1a0b1952c38450366d8fc42327ca",
+      "bytes": 24252
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/1/-2.avif": {
+      "sha256": "cf01103d20e37894363506fb298865d4e9a8cfd159bf8e0942a0dde499648f37",
+      "bytes": 23803
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/1/-3.avif": {
+      "sha256": "f1faa4e8e442197cf1b1d82e8bb5b40cc33265020f8efd1349389d7b1c1ca06b",
+      "bytes": 23750
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/1/-4.avif": {
+      "sha256": "d53b509b554753fc5a3405323a72084047a904067eda461569764a9a38919453",
+      "bytes": 25250
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/1/0.avif": {
+      "sha256": "af32bb1504563514c87f3e845687e318cb0bb5852193708fb6e16d067118e751",
+      "bytes": 24313
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/1/1.avif": {
+      "sha256": "90a7083ec6b320f2a1b04885c64ad1773ecc8cb13ee6c758681c92666bea3172",
+      "bytes": 21375
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/2/-1.avif": {
+      "sha256": "d3d16d898862132deaa8087999c80b3e08c806cdd6aa9feb3692c1e732c7786c",
+      "bytes": 23557
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/2/-2.avif": {
+      "sha256": "f55d4b4efdf8ab6e236a8cd9b748aae104d05484a12fab0388c9a80a892fae24",
+      "bytes": 25323
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/2/0.avif": {
+      "sha256": "3bf0ad585da375c03f8ba9991a1fd2f5cb5b61e3f3d283ae656946f25041a618",
+      "bytes": 23350
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/2/1.avif": {
+      "sha256": "f7892ceeff9d6459539bec27a7a5c706db86dd4da3e02afc88ca78150605428a",
+      "bytes": 23480
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/3/-1.avif": {
+      "sha256": "1809737540c4212b3ced113a3582bddbbe538e5127976381fb1f95f60832da0a",
+      "bytes": 23052
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/3/-2.avif": {
+      "sha256": "90e3331746c5d8a4d9c47a83b51778dcd13bf8b43308a9d18350f82c3383c755",
+      "bytes": 23987
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/3/0.avif": {
+      "sha256": "2a8ef6701adde4e1ed179a0e3b3603bc3fa573f7d96b33ab456e8ddd0f1abad5",
+      "bytes": 22109
+    },
+    "release/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/r2-public/releases/bo-early-20261123-bo008a-umami-4ca560d09b00-r1/regions/bologna/tiles/photo/8/3/1.avif": {
+      "sha256": "97f26b000eb40620e4356384906571768cda0772abde71e647cb57ee87cd1945",
+      "bytes": 24265
+    },
+    "plans/BO-008B-umami-release-codex-task.md": {
+      "sha256": "3b3501670d914ad9cb2e628a772ec44052c83bc72a1cae11c58c76e377a42855",
+      "bytes": 16780
+    },
+    "docs/bo-008b-production-acceptance.md": {
+      "sha256": "fc6160c06f5458dcc5f0a4d7c09099a63d97cd8d3b0b0a27762ccae12506d457",
+      "bytes": 1909
+    },
+    "docs/bo-008b-production-acceptance.json": {
+      "sha256": "8089c7ee5e8bc15807e63b3ba047d7c212e5dcefe21b5fb128ebcfb06b32f79f",
+      "bytes": 1752
+    },
+    "docs/bo-008b-checksums.json": {
+      "sha256": "ca912919600f86b2cab3859ad159e0e8b72ac4e8941454d6e66d9957826e7ca0",
+      "bytes": 62768
+    },
+    "data/bo-008b-production-acceptance/bo-008b-operator-handoff.md": {
+      "sha256": "bac380b58e227fdf4802004682a4fd275951305008139ab599fb07504bf72dd6",
+      "bytes": 14789
+    },
+    "data/bo-008b-production-acceptance/bo-008b-qa.json": {
+      "sha256": "d1f71fdb43a7c4193168a0cd0f79a0a28ca3de2c224ee6a78246ddc86fcf6117",
+      "bytes": 11714
+    },
+    "data/bo-008b-production-acceptance/bo-008b-checksums.json": {
+      "sha256": "ca912919600f86b2cab3859ad159e0e8b72ac4e8941454d6e66d9957826e7ca0",
+      "bytes": 62768
+    }
+  },
+  "excludesSelf": true
+}

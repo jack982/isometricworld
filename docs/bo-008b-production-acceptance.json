@@ -1,0 +1,40 @@
+{
+  "task": "BO-008B",
+  "status": "PRODUCTION_ACCEPTED",
+  "acceptanceDate": "2026-11-23",
+  "timezone": "Europe/Rome",
+  "recordedAt": "2026-11-23T22:41:02+01:00",
+  "releaseId": "bo-early-20261123-bo008a-umami-4ca560d09b00-r1",
+  "releaseManifestSha256": "64d863370ac73bfc37678dcab70ab9af48ee088510a046aecac1d24b83f188c8",
+  "site": "https://bolognaisometrica.jacopopenazzi.it/bologna/",
+  "confirmedBy": "operator",
+  "source": "Explicit operator instruction in this conversation",
+  "operatorStatement": "mark as PRODUCTION_ACCEPTED with data, release ID and test Umami completed in the documentation for BO-008B",
+  "umamiProductionTest": {
+    "status": "COMPLETED",
+    "confirmedBy": "operator",
+    "confirmationDate": "2026-11-23",
+    "script": "https://analytics.cutero.app/script.js",
+    "websiteId": "86da8e95-c5e5-451b-98d0-3c5534f6e659",
+    "independentlyTestedByCodex": false,
+    "note": "Operator-confirmed completion. No exact test time, event counts or dashboard evidence were supplied."
+  },
+  "previousLocalStatus": "READY_FOR_OPERATOR_MANUAL_DEPLOYMENT",
+  "historicalEvidence": {
+    "data/bo-008b-production-acceptance/bo-008b-operator-handoff.md": {
+      "sha256": "bac380b58e227fdf4802004682a4fd275951305008139ab599fb07504bf72dd6",
+      "bytes": 14789
+    },
+    "data/bo-008b-production-acceptance/bo-008b-qa.json": {
+      "sha256": "d1f71fdb43a7c4193168a0cd0f79a0a28ca3de2c224ee6a78246ddc86fcf6117",
+      "bytes": 11714
+    },
+    "data/bo-008b-production-acceptance/bo-008b-checksums.json": {
+      "sha256": "ca912919600f86b2cab3859ad159e0e8b72ac4e8941454d6e66d9957826e7ca0",
+      "bytes": 62768
+    }
+  },
+  "releaseArtifactsModified": false,
+  "remoteActionsByCodexForThisUpdate": 0,
+  "automaticCommits": 0
+}
