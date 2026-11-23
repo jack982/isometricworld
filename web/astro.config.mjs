@@ -5,10 +5,14 @@ import { defineConfig } from 'astro/config';
 import { HOSTING } from '../pipeline/src/hosting.ts';
 import { CITIES } from '../pipeline/src/places.ts';
 import { mapCache, regionAsset } from './local-map.ts';
+import { releaseConfig, BOLOGNA_SITE } from './bologna-release.ts';
 
 // hosting settings (TILES_ORIGIN, SITE_DOMAIN) live in the repo-root .env, never in git
 const ENV = fileURLToPath(new URL('../.env', import.meta.url));
-if (existsSync(ENV)) process.loadEnvFile(ENV);
+// Bologna builds use only explicit public config and a pinned local metadata input.
+if (!process.env.PUBLIC_BOLOGNA_RELEASE_ID && !process.env.PUBLIC_BOLOGNA_TILES_ORIGIN && existsSync(ENV)) process.loadEnvFile(ENV);
+const BOLOGNA = releaseConfig(process.env);
+if (BOLOGNA && process.env.LOCAL_MAP_ROOT) throw new Error('Production Bologna must not use LOCAL_MAP_ROOT');
 
 /**
  * Map data is not in web/public. In dev, /regions/* is served from the export cache
@@ -67,6 +71,7 @@ const cityRedirects = () => ({
 		'astro:build:done': ({ dir }) => {
 			const lines = [];
 			for (const [slug, city] of Object.entries(CITIES)) {
+				if (BOLOGNA && slug !== "bologna") continue;
 				const titleCase = slug.replace(/(^|-)([a-z])/g, (_, s, c) => s + c.toUpperCase());
 				const fromTitle = city.title.trim().replace(/\s+/g, '-');
 				for (const from of new Set([titleCase, fromTitle, slug.toUpperCase()])) {
@@ -80,12 +85,14 @@ const cityRedirects = () => ({
 
 // https://astro.build/config
 export default defineConfig({
+	output: 'static',
+	...(BOLOGNA ? { publicDir: fileURLToPath(new URL('./bologna-public/', import.meta.url)) } : {}),
 	integrations: [cityRedirects(), localOnlyGuard()],
 	devToolbar: { enabled: !LOCAL_ONLY }, // keep attribution unobscured in the local end-user spike
-	site: process.env.SITE_DOMAIN ? `https://${process.env.SITE_DOMAIN}` : undefined,
+	site: BOLOGNA ? BOLOGNA_SITE : process.env.SITE_DOMAIN ? `https://${process.env.SITE_DOMAIN}` : undefined,
 	vite: {
 		// the browser has no process.env: bake the tile origin into the viewer
-		define: { __TILES_ORIGIN__: JSON.stringify(LOCAL_ONLY ? '' : HOSTING.origin), __WEB_CACHE__: JSON.stringify(CACHE), __LOCAL_MAP_ONLY__: JSON.stringify(LOCAL_ONLY) },
+		define: { __TILES_ORIGIN__: JSON.stringify(BOLOGNA?.origin ?? (LOCAL_ONLY ? '' : HOSTING.origin)), __WEB_CACHE__: JSON.stringify(CACHE), __LOCAL_MAP_ONLY__: JSON.stringify(LOCAL_ONLY), __BOLOGNA_RELEASE__: JSON.stringify(BOLOGNA) },
 		server: { strictPort: LOCAL_ONLY },
 		// pre-bundle the viewer so the dev server never serves a stale dependency
 		optimizeDeps: { include: ['openseadragon'] },

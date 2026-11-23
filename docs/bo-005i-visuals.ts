@@ -1,0 +1,10 @@
+/** Deterministic proof composition only; no renderer/image-provider invocation. */
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync,writeFileSync} from 'node:fs';
+import sharp from 'sharp';
+import {DEFAULT_RELEASE_ID} from '../web/bologna-release.ts';
+import {ROOT,read} from './bo-005i-common.ts';
+const q=read(ROOT+'/browser-'+DEFAULT_RELEASE_ID+'-final.json');assert(q.passed);
+const svg=(h:number,lines:string[])=>Buffer.from(`<svg width="1440" height="${h}"><rect width="100%" height="100%" fill="white"/>${lines.map((s,i)=>`<text x="12" y="${20+i*20}" font-size="13" font-family="sans-serif">${s.replaceAll('&','&amp;').replaceAll('<','&lt;')}</text>`).join('')}</svg>`);
+const parts:any[]=[];for(let i=0;i<3;i++){const name=['overview','medium','close'][i],prior='docs/bologna-materials-viewer-'+name+'.png',current=q.screenshots.find((s:any)=>s.path.endsWith('-'+name+'.png')).path;parts.push({input:svg(40,[`${name}: LEFT approved BO-006P1 local viewer; RIGHT genuine static production build with explicit local R2 fixtures. Measured map-interior MAE = 0.`]),left:0,top:i*540});for(const[p,x]of[[prior,0],[current,720]]as const)parts.push({input:await sharp(readFileSync(p)).resize(720,500).png().toBuffer(),left:x,top:i*540+40});}
+parts.push({input:svg(100,['© OpenStreetMap contributors (ODbL) · Comune di Bologna – SIT / Settore Ambiente e Verde CC BY 4.0 (modified)', '© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved','BO-003F appearance: Zairon / Congolandia.g / Raffacossa CC BY-SA 4.0; existing project style Dmytro Krasun CC BY 4.0.','No AI tile; same approved source bytes, camera, geography and AVIFs. Public DNS/R2/TLS/VPS remain operator-only tests.']),left:0,top:1620});const path='docs/bo-005i-production-final-comparison.jpg';assert(!existsSync(path));writeFileSync(path,await sharp({create:{width:1440,height:1720,channels:3,background:'white'}}).composite(parts).jpeg({quality:93}).toBuffer(),{flag:'wx'});

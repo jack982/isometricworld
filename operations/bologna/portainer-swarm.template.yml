@@ -1,0 +1,32 @@
+# Separate Swarm template; requires existing Traefik Swarm provider and shared/pinned storage.
+version: "3.8"
+services:
+  bolognaisometrica:
+    image: nginx:stable-alpine
+    read_only: true
+    volumes:
+      - /srv/bolognaisometrica/releases/__RELEASE_ID__/dist:/usr/share/nginx/html:ro
+      - /srv/bolognaisometrica/releases/__RELEASE_ID__/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+      - /tmp
+    networks:
+      - traefik
+    deploy:
+      placement:
+        constraints:
+          - node.labels.bolognaisometrica.release == __RELEASE_ID__
+      labels:
+        - traefik.enable=true
+        - traefik.swarm.network=${TRAEFIK_NETWORK:?Set existing external overlay network}
+        - traefik.http.routers.bolognaisometrica.rule=Host(`bolognaisometrica.jacopopenazzi.it`)
+        - traefik.http.routers.bolognaisometrica.entrypoints=websecure
+        - traefik.http.routers.bolognaisometrica.tls=true
+        - traefik.http.routers.bolognaisometrica.tls.certresolver=${TRAEFIK_CERT_RESOLVER:?Set existing resolver}
+        - traefik.http.routers.bolognaisometrica.service=bolognaisometrica
+        - traefik.http.services.bolognaisometrica.loadbalancer.server.port=80
+networks:
+  traefik:
+    external: true
+    name: ${TRAEFIK_NETWORK:?Set existing external overlay network}

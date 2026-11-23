@@ -1,0 +1,9 @@
+[
+  {
+    "AllowedOrigins": ["https://bolognaisometrica.jacopopenazzi.it"],
+    "AllowedMethods": ["GET", "HEAD"],
+    "AllowedHeaders": [],
+    "ExposeHeaders": ["ETag", "Content-Length", "Cache-Control"],
+    "MaxAgeSeconds": 3600
+  }
+]

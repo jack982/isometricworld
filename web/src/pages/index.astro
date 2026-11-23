@@ -1,6 +1,8 @@
 ---
 /** / opens the default city. */
+import { releaseConfig } from "../../bologna-release.ts";
 import MapPage from "../components/MapPage.astro";
 import { DEFAULT_CITY } from "../../../pipeline/src/places.ts";
+const bologna = releaseConfig(process.env);
 ---
-<MapPage city={DEFAULT_CITY} home />
+{bologna ? <html lang="it"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>Isometric Bologna · Early Preview</title></head><body><a href="/bologna/">Early Preview · Piazza Maggiore e dintorni</a><script is:inline>location.replace("/bologna/"+location.search+location.hash);</script></body></html> : <MapPage city={DEFAULT_CITY} home />}

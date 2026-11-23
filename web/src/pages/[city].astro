@@ -1,10 +1,11 @@
 ---
 /** /<city-slug>, e.g. /tel-aviv-yafo: the city's region, opened centred on the city. */
 import MapPage from "../components/MapPage.astro";
+import { releaseConfig } from "../../bologna-release.ts";
 import { CITIES } from "../../../pipeline/src/places.ts";
 
 export function getStaticPaths() {
-  return Object.keys(CITIES).map((city) => ({ params: { city }, props: { city } }));
+  return (releaseConfig(process.env) ? ["bologna"] : Object.keys(CITIES)).map((city) => ({ params: { city }, props: { city } }));
 }
 const { city } = Astro.props;
 ---

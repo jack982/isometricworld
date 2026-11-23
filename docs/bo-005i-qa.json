@@ -1,0 +1,1216 @@
+{
+  "status": "READY_FOR_OPERATOR_MANUAL_DEPLOYMENT",
+  "releaseId": "bo-early-20261121-p1-68dcf8b97751-r3",
+  "package": "release/bo-early-20261121-p1-68dcf8b97751-r3",
+  "packageManifest": {
+    "sha256": "8e1e0da514e8faa40fe709895f231f9909cc4eeb940625dacfeb7ea9afc2a5a6",
+    "bytes": 100745
+  },
+  "packagePinsVerified": 171,
+  "publicFilesScanned": 17,
+  "approvedP1HandoffPinsUnchanged": 351,
+  "protectedFilesUnchanged": 2524,
+  "intentionalSourceChanges": [
+    ".gitignore",
+    "web/astro.config.mjs",
+    "web/src/components/MapPage.astro",
+    "web/src/pages/index.astro",
+    "web/src/pages/[city].astro",
+    "web/src/scripts/map.ts"
+  ],
+  "counts": {
+    "tileAvif": 140,
+    "previewAvif": 2,
+    "json": 4,
+    "total": 146
+  },
+  "publicBytes": 2765060,
+  "frontendBytes": 403505,
+  "browserChecks": 11,
+  "browser": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "built static route and slash redirect",
+        "status": "PASS",
+        "details": {
+          "firstLoadedMs": 2635.6759840000004,
+          "url": "http://127.0.0.1:38393/bologna/#@0,-512,10.92"
+        }
+      },
+      {
+        "name": "overview medium close and unchanged approved AVIFs",
+        "status": "PASS",
+        "details": [
+          {
+            "name": "overview",
+            "interiorBox": {
+              "left": 40,
+              "top": 220,
+              "width": 1360,
+              "height": 440
+            },
+            "rgbMae": 0,
+            "limitation": "Same viewport/pose; UI notice intentionally differs, AVIF/source bytes independently identical"
+          },
+          {
+            "name": "medium",
+            "interiorBox": {
+              "left": 40,
+              "top": 220,
+              "width": 1360,
+              "height": 440
+            },
+            "rgbMae": 0,
+            "limitation": "Same viewport/pose; UI notice intentionally differs, AVIF/source bytes independently identical"
+          },
+          {
+            "name": "close",
+            "interiorBox": {
+              "left": 40,
+              "top": 220,
+              "width": 1360,
+              "height": 440
+            },
+            "rgbMae": 0,
+            "limitation": "Same viewport/pose; UI notice intentionally differs, AVIF/source bytes independently identical"
+          }
+        ]
+      },
+      {
+        "name": "mouse pan and wheel zoom",
+        "status": "PASS"
+      },
+      {
+        "name": "hash deep-link reload",
+        "status": "PASS"
+      },
+      {
+        "name": "root redirects preserve query and hash",
+        "status": "PASS"
+      },
+      {
+        "name": "outside sparse coverage shows notice without missing tile requests",
+        "status": "PASS"
+      },
+      {
+        "name": "credits static layers and no other-city fallback",
+        "status": "PASS"
+      },
+      {
+        "name": "actual local cross-origin HTTP allows configured origin and rejects missing CORS",
+        "status": "PASS"
+      },
+      {
+        "name": "emulated touch pinch pan and portrait layout",
+        "status": "PASS"
+      },
+      {
+        "name": "failed or wrong-region world metadata shows error with static credits and no fallback",
+        "status": "PASS"
+      },
+      {
+        "name": "multiple zoom levels, no analytics, no unexpected external requests or errors",
+        "status": "PASS",
+        "details": {
+          "levels": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      }
+    ],
+    "network": [
+      {
+        "url": "http://127.0.0.1:38393/bologna",
+        "status": 308,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/bologna/",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/world.json",
+        "mockedR2": true,
+        "bytes": 3288
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/tiles-map.248896e2d2.json",
+        "mockedR2": true,
+        "bytes": 1448
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/borders.97d170e155.json",
+        "mockedR2": true,
+        "bytes": 2
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/preview/bologna-land.77029a1b8e.avif",
+        "mockedR2": true,
+        "bytes": 21384
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/MapPage.astro_astro_type_script_index_0_lang.DrfCUpwW.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/preload-helper.DygEbaNj.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/camera.DPcHs_DR.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/map.Cnh31YhT.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/-1.avif?v=6145662b7a",
+        "mockedR2": true,
+        "bytes": 524
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/-1.avif?v=21319aa01a",
+        "mockedR2": true,
+        "bytes": 497
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/0.avif?v=0fbe1d322e",
+        "mockedR2": true,
+        "bytes": 452
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/0.avif?v=6c00d74f37",
+        "mockedR2": true,
+        "bytes": 435
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/-1.avif?v=19a1e27236",
+        "mockedR2": true,
+        "bytes": 843
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/-1.avif?v=66071bfb4e",
+        "mockedR2": true,
+        "bytes": 820
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/0.avif?v=786cdf4343",
+        "mockedR2": true,
+        "bytes": 687
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/0.avif?v=c8fe893a0e",
+        "mockedR2": true,
+        "bytes": 667
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/-1.avif?v=2a5fce634f",
+        "mockedR2": true,
+        "bytes": 2197
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/-1.avif?v=dbbc4b1038",
+        "mockedR2": true,
+        "bytes": 2201
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/0.avif?v=d9af67c0d3",
+        "mockedR2": true,
+        "bytes": 1589
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/0.avif?v=5e1d101d8e",
+        "mockedR2": true,
+        "bytes": 1547
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/-1.avif?v=afb85a81a6",
+        "mockedR2": true,
+        "bytes": 7037
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/-1.avif?v=1a303f0f0f",
+        "mockedR2": true,
+        "bytes": 6988
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/0.avif?v=bb9a27bebb",
+        "mockedR2": true,
+        "bytes": 4841
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/0.avif?v=5c026378a2",
+        "mockedR2": true,
+        "bytes": 4741
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/-1.avif?v=9359fe5852",
+        "mockedR2": true,
+        "bytes": 26737
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/-1.avif?v=74e97bfe74",
+        "mockedR2": true,
+        "bytes": 26610
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/0.avif?v=0424c44d3c",
+        "mockedR2": true,
+        "bytes": 17181
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/0.avif?v=7117af36ce",
+        "mockedR2": true,
+        "bytes": 17152
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/-1.avif?v=ca1ef48d1f",
+        "mockedR2": true,
+        "bytes": 29052
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/0/-1.avif?v=d679fc5b92",
+        "mockedR2": true,
+        "bytes": 30082
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/0.avif?v=f13d966755",
+        "mockedR2": true,
+        "bytes": 31271
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/0/0.avif?v=0f4bb7edca",
+        "mockedR2": true,
+        "bytes": 30208
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-2/-1.avif?v=df18a9139b",
+        "mockedR2": true,
+        "bytes": 29537
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-2/0.avif?v=160d3d0114",
+        "mockedR2": true,
+        "bytes": 30099
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-1/-1.avif?v=f6f2dc0745",
+        "mockedR2": true,
+        "bytes": 15813
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-1/0.avif?v=668ebcb9ee",
+        "mockedR2": true,
+        "bytes": 22429
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-2/-1.avif?v=6f472ae2e0",
+        "mockedR2": true,
+        "bytes": 23046
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-2/0.avif?v=10940dbc1b",
+        "mockedR2": true,
+        "bytes": 23101
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/0/-1.avif?v=8df60274e3",
+        "mockedR2": true,
+        "bytes": 20129
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/0/0.avif?v=374c4cb065",
+        "mockedR2": true,
+        "bytes": 22956
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/bologna/",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/world.json",
+        "mockedR2": true,
+        "bytes": 3288
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/tiles-map.248896e2d2.json",
+        "mockedR2": true,
+        "bytes": 1448
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/borders.97d170e155.json",
+        "mockedR2": true,
+        "bytes": 2
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/preview/bologna-land.77029a1b8e.avif",
+        "mockedR2": true,
+        "bytes": 21384
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/MapPage.astro_astro_type_script_index_0_lang.DrfCUpwW.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/preload-helper.DygEbaNj.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/camera.DPcHs_DR.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/map.Cnh31YhT.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/-1.avif?v=6145662b7a",
+        "mockedR2": true,
+        "bytes": 524
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/0.avif?v=0fbe1d322e",
+        "mockedR2": true,
+        "bytes": 452
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/-1.avif?v=19a1e27236",
+        "mockedR2": true,
+        "bytes": 843
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/0.avif?v=786cdf4343",
+        "mockedR2": true,
+        "bytes": 687
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/-1.avif?v=2a5fce634f",
+        "mockedR2": true,
+        "bytes": 2197
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/0.avif?v=d9af67c0d3",
+        "mockedR2": true,
+        "bytes": 1589
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/-1.avif?v=afb85a81a6",
+        "mockedR2": true,
+        "bytes": 7037
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/0.avif?v=bb9a27bebb",
+        "mockedR2": true,
+        "bytes": 4841
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/-1.avif?v=9359fe5852",
+        "mockedR2": true,
+        "bytes": 26737
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/0.avif?v=0424c44d3c",
+        "mockedR2": true,
+        "bytes": 17181
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/-1.avif?v=ca1ef48d1f",
+        "mockedR2": true,
+        "bytes": 29052
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/0.avif?v=f13d966755",
+        "mockedR2": true,
+        "bytes": 31271
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-1/-1.avif?v=f6f2dc0745",
+        "mockedR2": true,
+        "bytes": 15813
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-2/-1.avif?v=6f472ae2e0",
+        "mockedR2": true,
+        "bytes": 23046
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-1/0.avif?v=668ebcb9ee",
+        "mockedR2": true,
+        "bytes": 22429
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/8/-2/0.avif?v=10940dbc1b",
+        "mockedR2": true,
+        "bytes": 23101
+      },
+      {
+        "url": "http://127.0.0.1:38393/?at=44.4938,11.343,0.5",
+        "status": 308,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/bologna/?at=44.4938,11.343,0.5",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/world.json",
+        "mockedR2": true,
+        "bytes": 3288
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/tiles-map.248896e2d2.json",
+        "mockedR2": true,
+        "bytes": 1448
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/borders.97d170e155.json",
+        "mockedR2": true,
+        "bytes": 2
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/preview/bologna-land.77029a1b8e.avif",
+        "mockedR2": true,
+        "bytes": 21384
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/MapPage.astro_astro_type_script_index_0_lang.DrfCUpwW.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/preload-helper.DygEbaNj.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/camera.DPcHs_DR.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/map.Cnh31YhT.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/-1.avif?v=21319aa01a",
+        "mockedR2": true,
+        "bytes": 497
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/-1.avif?v=6145662b7a",
+        "mockedR2": true,
+        "bytes": 524
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/0.avif?v=6c00d74f37",
+        "mockedR2": true,
+        "bytes": 435
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/0.avif?v=0fbe1d322e",
+        "mockedR2": true,
+        "bytes": 452
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/-1.avif?v=19a1e27236",
+        "mockedR2": true,
+        "bytes": 843
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/-1.avif?v=66071bfb4e",
+        "mockedR2": true,
+        "bytes": 820
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/0.avif?v=786cdf4343",
+        "mockedR2": true,
+        "bytes": 687
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/0.avif?v=c8fe893a0e",
+        "mockedR2": true,
+        "bytes": 667
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/-1.avif?v=2a5fce634f",
+        "mockedR2": true,
+        "bytes": 2197
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/-1.avif?v=dbbc4b1038",
+        "mockedR2": true,
+        "bytes": 2201
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/0.avif?v=d9af67c0d3",
+        "mockedR2": true,
+        "bytes": 1589
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/0.avif?v=5e1d101d8e",
+        "mockedR2": true,
+        "bytes": 1547
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/-1.avif?v=afb85a81a6",
+        "mockedR2": true,
+        "bytes": 7037
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/-1.avif?v=1a303f0f0f",
+        "mockedR2": true,
+        "bytes": 6988
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/0.avif?v=bb9a27bebb",
+        "mockedR2": true,
+        "bytes": 4841
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/0.avif?v=5c026378a2",
+        "mockedR2": true,
+        "bytes": 4741
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/-1.avif?v=74e97bfe74",
+        "mockedR2": true,
+        "bytes": 26610
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/-1.avif?v=9359fe5852",
+        "mockedR2": true,
+        "bytes": 26737
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/0.avif?v=0424c44d3c",
+        "mockedR2": true,
+        "bytes": 17181
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/0.avif?v=7117af36ce",
+        "mockedR2": true,
+        "bytes": 17152
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/0/-1.avif?v=d679fc5b92",
+        "mockedR2": true,
+        "bytes": 30082
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/-1.avif?v=ca1ef48d1f",
+        "mockedR2": true,
+        "bytes": 29052
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/0/0.avif?v=0f4bb7edca",
+        "mockedR2": true,
+        "bytes": 30208
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/0.avif?v=f13d966755",
+        "mockedR2": true,
+        "bytes": 31271
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/0/-2.avif?v=a30721a22b",
+        "mockedR2": true,
+        "bytes": 33320
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-1/-2.avif?v=28e9adbc4b",
+        "mockedR2": true,
+        "bytes": 34034
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-2/-1.avif?v=df18a9139b",
+        "mockedR2": true,
+        "bytes": 29537
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/1/-1.avif?v=317b4661db",
+        "mockedR2": true,
+        "bytes": 31994
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/-2/0.avif?v=160d3d0114",
+        "mockedR2": true,
+        "bytes": 30099
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/7/1/0.avif?v=5e82a987c0",
+        "mockedR2": true,
+        "bytes": 31122
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/bologna/",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/world.json",
+        "mockedR2": true,
+        "bytes": 3288
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/tiles-map.248896e2d2.json",
+        "mockedR2": true,
+        "bytes": 1448
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/borders.97d170e155.json",
+        "mockedR2": true,
+        "bytes": 2
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/preview/bologna-land.77029a1b8e.avif",
+        "mockedR2": true,
+        "bytes": 21384
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/MapPage.astro_astro_type_script_index_0_lang.DrfCUpwW.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/preload-helper.DygEbaNj.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/camera.DPcHs_DR.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "http://127.0.0.1:38393/_astro/map.Cnh31YhT.js",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/-1.avif?v=6145662b7a",
+        "mockedR2": true,
+        "bytes": 524
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/-1.avif?v=21319aa01a",
+        "mockedR2": true,
+        "bytes": 497
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/0.avif?v=0fbe1d322e",
+        "mockedR2": true,
+        "bytes": 452
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/0.avif?v=6c00d74f37",
+        "mockedR2": true,
+        "bytes": 435
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/-1.avif?v=19a1e27236",
+        "mockedR2": true,
+        "bytes": 843
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/-1.avif?v=66071bfb4e",
+        "mockedR2": true,
+        "bytes": 820
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/0.avif?v=786cdf4343",
+        "mockedR2": true,
+        "bytes": 687
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/0.avif?v=c8fe893a0e",
+        "mockedR2": true,
+        "bytes": 667
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/-1.avif?v=2a5fce634f",
+        "mockedR2": true,
+        "bytes": 2197
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/-1.avif?v=dbbc4b1038",
+        "mockedR2": true,
+        "bytes": 2201
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/0.avif?v=d9af67c0d3",
+        "mockedR2": true,
+        "bytes": 1589
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/0.avif?v=5e1d101d8e",
+        "mockedR2": true,
+        "bytes": 1547
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/-1.avif?v=afb85a81a6",
+        "mockedR2": true,
+        "bytes": 7037
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/-1.avif?v=1a303f0f0f",
+        "mockedR2": true,
+        "bytes": 6988
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/0.avif?v=bb9a27bebb",
+        "mockedR2": true,
+        "bytes": 4841
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/0.avif?v=5c026378a2",
+        "mockedR2": true,
+        "bytes": 4741
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/-1.avif?v=9359fe5852",
+        "mockedR2": true,
+        "bytes": 26737
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/-1.avif?v=74e97bfe74",
+        "mockedR2": true,
+        "bytes": 26610
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/0.avif?v=0424c44d3c",
+        "mockedR2": true,
+        "bytes": 17181
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/0.avif?v=7117af36ce",
+        "mockedR2": true,
+        "bytes": 17152
+      },
+      {
+        "url": "http://127.0.0.1:38393/favicon.svg",
+        "status": 200,
+        "mockedR2": false
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/world.json",
+        "mockedR2": true,
+        "bytes": 3288
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/tiles-map.248896e2d2.json",
+        "mockedR2": true,
+        "bytes": 1448
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/data/borders.97d170e155.json",
+        "mockedR2": true,
+        "bytes": 2
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/preview/bologna-land.77029a1b8e.avif",
+        "mockedR2": true,
+        "bytes": 21384
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/-1.avif?v=6145662b7a",
+        "mockedR2": true,
+        "bytes": 524
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/-1.avif?v=21319aa01a",
+        "mockedR2": true,
+        "bytes": 497
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/-1/0.avif?v=0fbe1d322e",
+        "mockedR2": true,
+        "bytes": 452
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/2/0/0.avif?v=6c00d74f37",
+        "mockedR2": true,
+        "bytes": 435
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/-1.avif?v=19a1e27236",
+        "mockedR2": true,
+        "bytes": 843
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/-1.avif?v=66071bfb4e",
+        "mockedR2": true,
+        "bytes": 820
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/-1/0.avif?v=786cdf4343",
+        "mockedR2": true,
+        "bytes": 687
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/3/0/0.avif?v=c8fe893a0e",
+        "mockedR2": true,
+        "bytes": 667
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/-1.avif?v=2a5fce634f",
+        "mockedR2": true,
+        "bytes": 2197
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/-1.avif?v=dbbc4b1038",
+        "mockedR2": true,
+        "bytes": 2201
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/-1/0.avif?v=d9af67c0d3",
+        "mockedR2": true,
+        "bytes": 1589
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/4/0/0.avif?v=5e1d101d8e",
+        "mockedR2": true,
+        "bytes": 1547
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/-1.avif?v=afb85a81a6",
+        "mockedR2": true,
+        "bytes": 7037
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/-1.avif?v=1a303f0f0f",
+        "mockedR2": true,
+        "bytes": 6988
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/-1/0.avif?v=bb9a27bebb",
+        "mockedR2": true,
+        "bytes": 4841
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/5/0/0.avif?v=5c026378a2",
+        "mockedR2": true,
+        "bytes": 4741
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/-1.avif?v=9359fe5852",
+        "mockedR2": true,
+        "bytes": 26737
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/-1.avif?v=74e97bfe74",
+        "mockedR2": true,
+        "bytes": 26610
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/-1/0.avif?v=0424c44d3c",
+        "mockedR2": true,
+        "bytes": 17181
+      },
+      {
+        "url": "https://tiles.bolognaisometrica.jacopopenazzi.it/releases/bo-early-20261121-p1-68dcf8b97751-r3/regions/bologna/tiles/map/6/0/0.avif?v=7117af36ce",
+        "mockedR2": true,
+        "bytes": 17152
+      }
+    ],
+    "external": [],
+    "errors": [],
+    "screenshots": [
+      {
+        "path": "docs/bo-005i-bo-early-20261121-p1-68dcf8b97751-r3-final-overview.png",
+        "sha256": "47b6647cf9ee8b6649b7f7822e2cf575f22fcb931ec65640e834f64b950c5bb5",
+        "bytes": 1451076
+      },
+      {
+        "path": "docs/bo-005i-bo-early-20261121-p1-68dcf8b97751-r3-final-medium.png",
+        "sha256": "ebb34bc893465cdd4f56b02f7765c03d8ae3c0fcc82ec94b0d3e8f3db78d22d3",
+        "bytes": 1865203
+      },
+      {
+        "path": "docs/bo-005i-bo-early-20261121-p1-68dcf8b97751-r3-final-close.png",
+        "sha256": "7cfdd913c8d194ec57e6e2805367a4589ad2ccbc025d5a01ff21096f93ad3f1b",
+        "bytes": 1067535
+      },
+      {
+        "path": "docs/bo-005i-bo-early-20261121-p1-68dcf8b97751-r3-final-touch.png",
+        "sha256": "96da249deb0b896d8138ee930a97614cab6e8853d95367fe39f39316c9ef0da7",
+        "bytes": 422495
+      }
+    ],
+    "comparisons": [
+      {
+        "name": "overview",
+        "interiorBox": {
+          "left": 40,
+          "top": 220,
+          "width": 1360,
+          "height": 440
+        },
+        "rgbMae": 0,
+        "limitation": "Same viewport/pose; UI notice intentionally differs, AVIF/source bytes independently identical"
+      },
+      {
+        "name": "medium",
+        "interiorBox": {
+          "left": 40,
+          "top": 220,
+          "width": 1360,
+          "height": 440
+        },
+        "rgbMae": 0,
+        "limitation": "Same viewport/pose; UI notice intentionally differs, AVIF/source bytes independently identical"
+      },
+      {
+        "name": "close",
+        "interiorBox": {
+          "left": 40,
+          "top": 220,
+          "width": 1360,
+          "height": 440
+        },
+        "rgbMae": 0,
+        "limitation": "Same viewport/pose; UI notice intentionally differs, AVIF/source bytes independently identical"
+      }
+    ],
+    "staticHTTP": true,
+    "devServer": false,
+    "fixture": "Explicit public R2 URL response mocks; real second localhost server for positive/negative CORS. No R2/DNS/TLS/VPS live test.",
+    "physicalDevice": "NOT_TESTED; CDP emulation only",
+    "preservedFiles": 2524,
+    "releaseId": "bo-early-20261121-p1-68dcf8b97751-r3"
+  },
+  "engineeringPath": "data/bo-005i-local/checks/2026-11-21T22-09-34.119Z/engineering.json",
+  "engineering": {
+    "results": [
+      {
+        "name": "pipeline-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 427.0041269999999,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit",
+          "-p",
+          "pipeline"
+        ],
+        "log": "data/bo-005i-local/checks/2026-11-21T22-09-34.119Z/pipeline-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "passedTests": null
+      },
+      {
+        "name": "web-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 323.49394100000006,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit",
+          "-p",
+          "web"
+        ],
+        "log": "data/bo-005i-local/checks/2026-11-21T22-09-34.119Z/web-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "passedTests": null
+      },
+      {
+        "name": "release-tools-typescript",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 250.051427,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit",
+          "--target",
+          "es2022",
+          "--module",
+          "esnext",
+          "--moduleResolution",
+          "bundler",
+          "--allowImportingTsExtensions",
+          "--strict",
+          "--skipLibCheck",
+          "--types",
+          "node",
+          "--lib",
+          "ES2023,DOM,DOM.Iterable",
+          "docs/bo-005i-browser.ts",
+          "docs/bo-005i-check.ts",
+          "docs/bo-005i-common.ts",
+          "docs/bo-005i-package.ts",
+          "docs/bo-005i-prepare.ts",
+          "docs/bo-005i-visuals.ts",
+          "docs/bo-005i.test.ts"
+        ],
+        "log": "data/bo-005i-local/checks/2026-11-21T22-09-34.119Z/release-tools-typescript.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "passedTests": null
+      },
+      {
+        "name": "regressions-and-release",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 14813.598387,
+        "command": [
+          "/home/jacopo/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "--test",
+          "--test-reporter=spec",
+          "--test-skip-pattern=^(new manifest and staged references validate; dry-run cannot start Codex|new execution validates without changing or reopening prior evidence|canonical preflight revalidates four source images and all old pins without HTTP|read-only preflight validates all preservation pins and does not mutate input files|preflight runs with Node filesystem writes and child-process execution forbidden|even hash-matched approval cannot bypass unverified native tool-call cap|all historical source, painting and production artifacts remain pinned|prior data and all unrelated protected sources remain unchanged)$",
+          "pipeline/src/bologna.test.ts",
+          "pipeline/src/bologna-architecture.test.ts",
+          "pipeline/src/bologna-fidelity.test.ts",
+          "docs/bologna-coverage-qa.test.ts",
+          "docs/bologna-architecture-qa.test.ts",
+          "docs/bologna-viewer.test.ts",
+          "docs/bologna-paint.test.ts",
+          "docs/bologna-paint-api.test.ts",
+          "docs/bologna-paint-codex.test.ts",
+          "docs/bologna-paint-codex-recovery.test.ts",
+          "docs/bologna-paint-offline-qa.test.ts",
+          "docs/bologna-roof-qa.test.ts",
+          "docs/bologna-materials.test.ts",
+          "docs/bo-005i.test.ts"
+        ],
+        "log": "data/bo-005i-local/checks/2026-11-21T22-09-34.119Z/regressions-and-release.log",
+        "sha256": "516421ba9f9903bfb9cc39bf97fe2b47585a721ef0675fd499e6f212a385fb21",
+        "bytes": 15792,
+        "passedTests": 177
+      },
+      {
+        "name": "diff-check",
+        "status": "PASS",
+        "exitCode": 0,
+        "ms": 6.582846999999674,
+        "command": [
+          "git",
+          "diff",
+          "--check"
+        ],
+        "log": "data/bo-005i-local/checks/2026-11-21T22-09-34.119Z/diff-check.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "passedTests": null
+      }
+    ],
+    "exemptions": [
+      "new manifest and staged references validate; dry-run cannot start Codex",
+      "new execution validates without changing or reopening prior evidence",
+      "canonical preflight revalidates four source images and all old pins without HTTP",
+      "read-only preflight validates all preservation pins and does not mutate input files",
+      "preflight runs with Node filesystem writes and child-process execution forbidden",
+      "even hash-matched approval cannot bypass unverified native tool-call cap",
+      "all historical source, painting and production artifacts remain pinned",
+      "prior data and all unrelated protected sources remain unchanged"
+    ],
+    "reasons": [
+      "Two consumed one-shot positive tests cannot be rerun; safety-negative cases remain selected.",
+      "Five prior whole-code checkpoint tests require pre-P1 source bytes; source/data history is preserved, not rewritten.",
+      "One P1 whole-source assertion requires previous web bytes; six explicit web/gitignore changes are intentional here. Current 2530-pin preservation replaces that assertion without changing baseline GIS/render/paint data."
+    ],
+    "preservedFiles": 2524,
+    "historicalP1RootUnchanged": true,
+    "remoteCommandsExecuted": 0
+  },
+  "visualAcceptance": "ACCEPT_FOR_EARLY_PREVIEW recorded by operator in v2 task; previous review unchanged",
+  "historicalPainting": "FAILED_NO_RETRY unchanged",
+  "metadataFailureBehavior": "Explicit error, static credits retained, no alternate-region fallback",
+  "previewAlpha": "Inherited approved landscape AVIF alpha minimum 254; all 140 tile AVIFs strictly opaque. Bytes preserved.",
+  "productionCORS": "NOT_TESTED; local real positive/negative CORS and explicit R2 fixtures only",
+  "nginxRuntime": "NOT_TESTED; binary absent. Compose config and YAML validated locally; no container started.",
+  "liveInfrastructure": "NOT_TESTED / OPERATOR ONLY",
+  "physicalDevice": "NOT_TESTED; Chromium CDP touch passed",
+  "remoteCommandsExecuted": 0,
+  "paidGenerationCalls": 0,
+  "commits": 0
+}

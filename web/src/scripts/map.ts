@@ -1,4 +1,7 @@
 import OpenSeadragon from "openseadragon";
+import { bolognaAnalytics } from "./bologna-analytics.ts";
+import type { BolognaRelease } from "../../bologna-release.ts";
+declare const __BOLOGNA_RELEASE__: BolognaRelease | null;
 // traffic, cats and sky are loaded after the first view (loadAnimations): not in the first script
 import type { Traffic } from "./traffic.ts";
 import type { Trains } from "./trains.ts";
@@ -16,7 +19,7 @@ interface World {
   origin: [number, number];                     // global px of image (0, 0)
   size: [number, number];
   enu2px: number[][];
-  camera: { headingDeg: number; origin: { lat: number; lon: number } };
+  camera: { region?:string; headingDeg: number; origin: { lat: number; lon: number } };
   airport: Airport | null;
   areas: Array<{ id: string; title?: string }>;
   layers: { photo: number; art: number };
@@ -33,9 +36,12 @@ interface Border { id: number; name: string; name_en?: string; rings: Array<Arra
 // the page says which city it is; the city's region is one flat map under /regions/<region>/
 const city = CITIES[document.body.dataset.city!], REGION = document.body.dataset.region!;
 // map data lives on R2; the dev server serves /regions from the export cache, falling back to R2
-const BASE = `${import.meta.env.DEV ? "" : __TILES_ORIGIN__}/regions/${REGION}`;
+const release = __BOLOGNA_RELEASE__;
+if(release && REGION!=="bologna") throw new Error("Bologna release region mismatch");
+const analytics = bolognaAnalytics(release?.analytics ?? null);
+const BASE = release?.base ?? `${import.meta.env.DEV ? "" : __TILES_ORIGIN__}/regions/${REGION}`;
 useRegion(REGION);
-const json = <T>(file: string) => fetch(`${BASE}/data/${file}`).then((r) => r.json() as Promise<T>);
+const json = <T>(file: string) => fetch(`${BASE}/data/${file}`).then((r) => { if(!r.ok) throw new Error("Map data unavailable"); return r.json() as Promise<T>; });
 // the page preloads the data files named in world.json at build time (MapPage.astro); world.json is
 // the truth (a publish after the build renames them; those preloads then go unused)
 const worldReady = json<World>("world.json");
@@ -47,6 +53,8 @@ const avifReady = new Promise<boolean>((done) => {
   img.src = "data:image/avif;base64,AAAAHGZ0eXBhdmlmAAAAAG1pZjFhdmlmbWlhZgAAANZtZXRhAAAAAAAAACFoZGxyAAAAAAAAAABwaWN0AAAAAAAAAAAAAAAAAAAAACJpbG9jAAAAAERAAAEAAQAAAAAA+gABAAAAAAAAAB0AAAAjaWluZgAAAAAAAQAAABVpbmZlAgAAAAABAABhdjAxAAAAAA5waXRtAAAAAAABAAAAVmlwcnAAAAA4aXBjbwAAAAxhdjFDgSACAAAAABRpc3BlAAAAAAAAAAEAAAABAAAAEHBpeGkAAAAAAwgICAAAABZpcG1hAAAAAAAAAAEAAQOBAgMAAAAlbWRhdBIACgc4AAaQENBpMhAdgmLE4AAWAACQNY48fpPA";
 });
 const [world, avif] = await Promise.all([worldReady, avifReady]);
+if(release && (world.camera.region!=="bologna" || world.layers.art!==0 || world.features?.animations!==false)) throw new Error("Unapproved release metadata");
+if(release && !avif) throw new Error("This Early Preview requires AVIF support");
 const COPERNICUS_CREDIT = "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved";
 if (REGION === "bologna") {
   const activeMunicipal = world.attributions.filter(s => s.includes("Comune di Bologna") || s.includes("opendata.comune.bologna.it") || s.includes("BO-003F appearance references"));
@@ -108,6 +116,10 @@ const viewer = OpenSeadragon({
   preserveImageSizeOnResize: true,
 });
 Object.assign(window as object, { __viewer: viewer, OpenSeadragon, __world: world });
+if(release){
+  viewer.addHandler("zoom",()=>analytics.zoom());
+  viewer.addHandler("viewport-change",()=>{const item=viewer.world.getItemAt(0),notice=document.getElementById("coverage-status");if(!item||!notice)return;const c=item.viewportToImageCoordinates(viewer.viewport.getCenter(true));const key=`${Math.floor((c.x+ox)/TS)}_${Math.floor((c.y+oy)/TS)}`;notice.hidden=Boolean(mapIndex[NZ]?.[key]);});
+}
 
 // ---- coordinate helpers (global art px <-> canvas px) -----------------------------------------
 const canvas = document.createElement("canvas");
@@ -280,7 +292,7 @@ if (preview) {
 //   #metro              the whole region with borders
 //   otherwise           the page's city (centre + width from places.ts)
 viewer.addOnceHandler("open", () => {
-  base().addOnceHandler("fully-loaded-change", () => { loadAnimations(); hidePreview(false); }); // first view's tiles are drawn
+  base().addOnceHandler("fully-loaded-change", () => { loadAnimations(); hidePreview(false); if(release) analytics.loaded(); }); // first view's tiles are drawn
   const [[y0, x0], [y1, x1]] = world.bounds;
   // never zoom out past the whole metro (all city borders) with a small margin
   let mx0 = x0, my0 = y0, mx1 = x1, my1 = y1;
