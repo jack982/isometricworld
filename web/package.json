@@ -12,10 +12,12 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/check": "^0.9.12",
     "astro": "^7.4.7",
     "openseadragon": "^6.1.1"
   },
   "devDependencies": {
-    "@types/openseadragon": "^5.0.2"
+    "@types/openseadragon": "^5.0.2",
+    "typescript": "6.0.3"
   }
 }
